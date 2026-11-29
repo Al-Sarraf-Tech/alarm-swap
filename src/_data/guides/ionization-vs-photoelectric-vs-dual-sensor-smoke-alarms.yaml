@@ -134,8 +134,8 @@ sections:
         checked: "2026-11-24"
   - heading: "Which type is each hardwired model on this site?"
     body: >-
-      One card per model, from that model's maker page or data sheet. None of
-      these models is a dual-sensor alarm according to its maker source.
+      One card per model, from that model's maker page or data sheet. Only the
+      Kidde Pi2010 is a dual-sensor alarm according to its maker source.
     rows:
       - brand: Kidde i12020
         facts:
@@ -161,6 +161,21 @@ sections:
             source_title: "Kidde — DETECT Series Model 20SAR Product Data Sheet (PDF)"
             checked: "2026-11-24"
         models: [kidde-20sar]
+      - brand: Kidde Pi2010
+        facts:
+          - id: pi2010-type
+            label: Sensor
+            value: "Dual sensor: the product page and data sheet list both an ionization and a photoelectric sensor"
+            source_url: https://www.kidde.com/products/smoke-alarms/dual-sensor-ac-hardwired-interconnect-smoke-alarm
+            source_title: "Kidde — Dual Sensor AC Hardwired Interconnect Smoke Alarm Pi2010 (product page)"
+            checked: "2026-11-29"
+          - id: pi2010-upgrade
+            label: Named upgrade
+            value: "The page's \"Upgrade to\" link goes to the 20SAR, which is photoelectric only, so following Kidde's upgrade drops the ionization sensor"
+            source_url: https://www.kidde.com/products/smoke-alarms/dual-sensor-ac-hardwired-interconnect-smoke-alarm
+            source_title: "Kidde — Dual Sensor AC Hardwired Interconnect Smoke Alarm Pi2010 (product page)"
+            checked: "2026-11-29"
+        models: [kidde-pi2010]
       - brand: First Alert 9120B
         facts:
           - id: 9120b-type
@@ -212,7 +227,7 @@ sections:
   - heading: "Where do dual-sensor alarms fit?"
     facts:
       - id: fa-dual
-        value: "First Alert says that to get both sensing types in one unit you can install dual-sensor smoke alarms that use both technologies. The article does not name a hardwired dual-sensor model, and this page does not either."
+        value: "First Alert says that to get both sensing types in one unit you can install dual-sensor smoke alarms that use both technologies. The article does not name a hardwired dual-sensor model; the Kidde Pi2010 card above comes from Kidde's own page."
         source_url: https://www.firstalert.com/blogs/safety-corner/ionization-vs-photoelectric-smoke-alarms
         source_title: "First Alert — Ionization vs. Photoelectric Smoke Alarms/Detectors"
         checked: "2026-11-24"

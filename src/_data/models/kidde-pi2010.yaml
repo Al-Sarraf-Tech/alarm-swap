@@ -1,0 +1,192 @@
+slug: kidde-pi2010
+brand: Kidde
+model: Pi2010
+aliases: [PI2010]
+kind: Hardwired smoke alarm
+title: "Kidde Pi2010: dual-sensor hardwired smoke alarm, expiry and what replaces it"
+description: "Kidde Pi2010 dual-sensor (ionization + photoelectric) hardwired smoke alarm: 9 V backup, date code, ten-year replacement, Hush and LED meanings, the 20SAR upgrade and the 20-9003 adapter."
+published: "2026-11-29"
+summary: >-
+  The Pi2010 is a Kidde 120 V hardwired smoke alarm with both an ionization
+  and a photoelectric sensor, a 9 V alkaline backup battery and a Hush button.
+  Replace it ten years after the date code on its back; its guide describes no
+  end-of-life warning. Kidde's Pi2010 page shows the 20SAR under "Upgrade to",
+  which is photoelectric only, and the 20-9003 adapter lists the Pi2010
+  harness.
+facts:
+  - id: status
+    label: Status
+    value: "Kidde's Pi2010 page is still up and shows the 20SAR under \"Upgrade to\". The page did not use the word \"discontinued\" when we checked, so this page does not claim it either way"
+    source_url: https://www.kidde.com/products/smoke-alarms/dual-sensor-ac-hardwired-interconnect-smoke-alarm
+    source_title: "Kidde — Dual Sensor AC Hardwired Interconnect Smoke Alarm Pi2010 (product page)"
+    checked: "2026-11-29"
+  - id: sensor
+    label: Sensor type
+    value: "Dual sensor: one ionization and one photoelectric sensor in the same alarm. Kidde's page says ionization may pick up flaming fires sooner and photoelectric may pick up smoldering fires sooner"
+    source_url: https://www.kidde.com/products/smoke-alarms/dual-sensor-ac-hardwired-interconnect-smoke-alarm
+    source_title: "Kidde — Dual Sensor AC Hardwired Interconnect Smoke Alarm Pi2010 (product page)"
+    checked: "2026-11-29"
+  - id: nfpa-dual
+    label: What NFPA says about dual sensor
+    value: "NFPA calls ionization alarms generally quicker on flaming fires and photoelectric alarms quicker on smoldering ones, and for the best protection recommends either both types or combination ionization-photoelectric (dual-sensor) alarms"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-11-29"
+  - id: radioactive
+    label: Ionization source
+    value: "The guide says the ionization side holds 0.9 microcurie of americium-241, sealed in the sensing chamber, and tells owners not to try to repair the alarm themselves"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz house wiring (80 mA maximum) with a 9 V backup battery included. The guide says the circuit must not be switchable or on a ground-fault interrupter, and that the alarm will not work if the battery is removed and AC power is also lost"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: battery-types
+    label: Which 9 V battery
+    value: "Alkaline only, from the guide's list (for example Energizer 522, Duracell MN1604 or MX1604, Gold Peak 1604A, or the Panasonic 6AM6 family). The guide says not to use lithium and expects a fresh battery to last about a year. A battery reminder tab stops the door from closing, the plug from attaching and the alarm from going back on its ring when no battery is fitted"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: date-location
+    label: Where the date is
+    value: "The guide says the model number and the date code are both on the back of the alarm"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: lifespan
+    label: When to replace
+    value: "Ten years from the date code. The guide attributes that interval to both NFPA and the manufacturer"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: low-battery
+    label: Low-battery chirp
+    value: "The guide says the alarm chirps about every 45 seconds for at least seven days when the battery runs low, with the chirp landing at the same time as a red LED flash. The data sheet gives the interval as every 30–40 seconds instead. Neither describes a way to quiet the low-battery chirp"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: end-of-life-signal
+    label: End-of-life signal
+    value: "Not stated by the maker. Neither the guide nor the data sheet describes a ten-year end-of-life warning, so go by the date code. The guide says a chirp that falls between red LED flashes, rather than with one, means a part of the sensing chamber has failed"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: leds
+    label: Lights (LEDs)
+    value: "A steady green LED (under the Hush button) means AC power is on. Per the guide, the red LED under the Test button flashes about every 45 seconds in standby, once a second in alarm (only on the unit that sensed smoke or is being tested) and every 10 seconds in Hush. Kidde's product page and data sheet put the standby flash at every 30–40 seconds, so the sources do not match"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: hush-guide
+    label: Hush time (user guide)
+    value: "About 10 minutes, after which the alarm resets and sounds again if smoke is still there. Hush can be pressed again as often as needed, and dense smoke overrides it"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: hush-datasheet
+    label: Hush time (data sheet)
+    value: "The data sheet (revised 03/2018) says about 7 minutes and describes a chirp every 30–40 seconds during Hush, where the guide describes a red LED flash every 10 seconds. The two Kidde documents disagree; the guide is the one packed with the alarm"
+    source_url: https://brand.kidde.com/m/25514d756623bccb/original/PDS_Pi2010.pdf
+    source_title: "Kidde — Pi2010 Dual Sensor 120V AC Smoke Alarm Product Data Sheet (PDF)"
+    checked: "2026-11-29"
+  - id: alarm-memory
+    label: Alarm memory
+    value: "The data sheet lists an alarm-memory feature that marks which alarm started an interconnected alarm. The product page and the user guide do not describe an alarm-memory signal, so we cannot say how it shows"
+    source_url: https://brand.kidde.com/m/25514d756623bccb/original/PDS_Pi2010.pdf
+    source_title: "Kidde — Pi2010 Dual Sensor 120V AC Smoke Alarm Product Data Sheet (PDF)"
+    checked: "2026-11-29"
+  - id: testing
+    label: Testing
+    value: "Hold the Test button for at least 5 seconds; the guide asks for a weekly test and says not to test with an open flame. NFPA's page asks for at least a monthly test with the button, so the Kidde guide is the stricter of the two"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: interconnect
+    label: Interconnect
+    value: "Up to 24 Kidde/Lifesaver devices on one wired loop, of which no more than 18 should be alarms and no more than 12 smoke alarms (the NFPA limit Kidde cites); the other 6 can be remote signals or relay modules. All units must share one circuit and the run between first and last unit is capped at 1,000 ft"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: interconnect-list
+    label: On Kidde's tested list?
+    value: "Kidde's interconnect article says Kidde alarms link with all Kidde-branded alarms, then lists other tested models. Its lists include the Pi2000 but not the Pi2010. The Pi2010 guide says Kidde alarms connect only to other Kidde gear and the brands and models Kidde specifies"
+    source_url: https://www.kidde.com/support/smoke-alarms/kidde-interconnectivity
+    source_title: "Kidde — What Other Products Will Kidde Alarms Interconnect With?"
+    checked: "2026-11-29"
+  - id: inverter
+    label: Off-grid power
+    value: "The guide warns that square-wave, modified square-wave and modified sine-wave inverters, which it says some solar or wind homes use, will damage the alarm"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: tamper
+    label: Tamper resist
+    value: "Optional. The guide has you snap off four posts on the trim ring so a tab locks the alarm on; pressing that tab releases it again"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+  - id: specs-conflict
+    label: Weight and numbers
+    value: "The product page lists the weight as 0.40 lb and the data sheet as 1 lb. The page shows ordering number 21007915; the data sheet shows 21007915-N, and its spec-table UPC (0-25417-12000-4) differs from its ordering-table UPC (0-47871-27130-6). Both agree on 85 dB at 10 ft and 5.75 in across by 1.8 in deep"
+    source_url: https://brand.kidde.com/m/25514d756623bccb/original/PDS_Pi2010.pdf
+    source_title: "Kidde — Pi2010 Dual Sensor 120V AC Smoke Alarm Product Data Sheet (PDF)"
+    checked: "2026-11-29"
+  - id: warranty
+    label: Warranty
+    value: "10-year limited on the alarm (not the battery). The product page, data sheet and guide agree; the guide counts the ten years from the date of purchase"
+    source_url: https://brand.kidde.com/m/351da7b85efc7a53/original/UG_P12010-EN.pdf
+    source_title: "Kidde — PI2010 Smoke Alarm User Guide, 820-0905 Rev. D (PDF)"
+    checked: "2026-11-29"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "Kidde's Pi2010 page lists the 20SAR under \"Upgrade to\""
+    source_url: https://www.kidde.com/products/smoke-alarms/dual-sensor-ac-hardwired-interconnect-smoke-alarm
+    source_title: "Kidde — Dual Sensor AC Hardwired Interconnect Smoke Alarm Pi2010 (product page)"
+    checked: "2026-11-29"
+  - id: replacement-differs
+    label: How the 20SAR differs
+    value: "The 20SAR's data sheet lists a photoelectric sensor only, so following Kidde's upgrade drops the ionization sensor. It runs on two replaceable AA backup batteries instead of a 9 V, also bans lithium, beeps for end of life ten years after it is powered, and has a Hush of about 8–10 minutes plus alarm memory"
+    source_url: https://brand.kidde.com/m/2e898ca3eaa4d696/original/PDS_20SAR.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR Product Data Sheet (PDF)"
+    checked: "2026-11-29"
+  - id: keep-both-types
+    label: If you want both sensor types
+    value: "Kidde's Pi2010 page names no dual-sensor successor, only the photoelectric 20SAR. NFPA recommends either both sensor types or dual-sensor alarms for the best protection. The Kidde pages we read do not say how to keep both types covered after this swap"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-11-29"
+  - id: replacement-page
+    label: 20SAR product page
+    value: "The 20SAR page says to change its AA batteries every six months or when the low-battery chirp starts"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-hardwired-with-aa-backup-battery
+    source_title: "Kidde — Smoke Alarm, Hardwired with AA Backup Battery 20SAR (product page)"
+    checked: "2026-11-29"
+  - id: adapter
+    label: Keep the old wiring plug
+    value: "The 20-9003 adapter guide lists the Pi2010 (and the Canadian Pi2010CA) among older Kidde harnesses that a new-connector Kidde alarm can plug into without rewiring. If the ceiling harness matches none of its pictured harnesses, the guide says the adapter will not work"
+    source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+    source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+    checked: "2026-11-29"
+  - id: adapter-not-universal
+    label: Check the pairing first
+    value: "Kidde's 20-9003 page also lists the Pi2010 but says the adapter works only with the old and new model pairings in its user or compatibility guide, so confirm both numbers before buying"
+    source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-hardwired-smoke-carbon-monoxide-alarms
+    source_title: "Kidde — Quick Connect Adapter 20-9003 (product page)"
+    checked: "2026-11-29"
+  - id: ka-b2
+    label: Old First Alert/BRK plug
+    value: "The KA-B2 guide lists the Pi2010 among Kidde alarms tested with that adapter on pre-June 2003 First Alert/BRK harnesses, but Kidde's KA-B2 page marks it discontinued and we did not find a successor named there"
+    source_url: https://www.kidde.com/products/safety-accessories/quick-convert-adapter-ka-b2
+    source_title: "Kidde — Quick Convert Adapter KA-B2 (product page)"
+    checked: "2026-11-29"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check, so this page states no recall either way"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-11-29"
+related: [kidde-p12040, kidde-20sar, kidde-20-9003, kidde-i12040]
