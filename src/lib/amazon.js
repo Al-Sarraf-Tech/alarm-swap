@@ -56,6 +56,7 @@ const pages = {
   "first-alert-sc9120b-sc9120lbl-replacement": ["first-alert-smico100-ac", "first-alert-smico105-ac"],
   "firex-i4618ac-replacement": ["kidde-20sar", "kidde-20-9003", "first-alert-adf"],
   "mix-brands-interconnected-alarms": ["kidde-20-9003", "kidde-ka-b3"],
+  "which-kidde-adapter-20-9003-ka-f2-ka-b2-ka-b3": ["kidde-20-9003", "kidde-ka-b3"],
   "combo-smoke-co-vs-separate-co-alarm": ["kidde-30cua10", "kidde-kn-cob-ic", "first-alert-smico100-ac"],
 };
 

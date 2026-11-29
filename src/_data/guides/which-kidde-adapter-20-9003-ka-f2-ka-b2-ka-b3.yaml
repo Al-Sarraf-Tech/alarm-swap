@@ -1,0 +1,226 @@
+# Guide pages: prose lives in `intro`/`body` (no numbers or claims that aren't
+# backed by a fact on the same page); every factual statement is a `facts` item
+# with its own source. `npm run check` enforces source_url/source_title/checked.
+slug: which-kidde-adapter-20-9003-ka-f2-ka-b2-ka-b3
+title: "Which Kidde adapter do I need: 20-9003, KA-F2, KA-B2 or KA-B3?"
+short_title: "Which Kidde adapter?"
+description: "Kidde's four wiring adapters side by side: which old Kidde, Firex, First Alert or BRK plug each one takes, which two are discontinued, and where Kidde's pages disagree."
+published: "2026-11-28"
+intro: >-
+  Kidde has made four plug adapters that let a new Kidde alarm go onto a
+  wiring plug left in the ceiling by an older alarm. Two are still sold and
+  two are marked discontinued, and each one is tied to a particular old brand
+  and, for the older two, a short list of old models. Pick by the brand and
+  model number printed on the alarm you are taking down, then check the list
+  for that adapter. Every line below comes from a Kidde or NFPA page opened on
+  the date shown. This page is not wiring advice, and it does not repeat the
+  general old-plug guide linked at the bottom.
+related_guides:
+  - old-smoke-alarm-plug-fit
+  - firex-i4618ac-replacement
+  - mix-brands-interconnected-alarms
+  - kidde-20sa10-vs-20sar-vs-30cua10
+sections:
+  - heading: "The short answer"
+    body: >-
+      Start with the brand on the old alarm, not with the shape of the plug.
+    facts:
+      - id: split-current
+        value: "Kidde's product pages split its two current adapters by the old brand: the KA-B3 is for select First Alert or BRK alarms being replaced by a Kidde, and the 20-9003 is for select Kidde or Firex alarms being replaced by a Kidde. Both end in a new Kidde alarm, and Kidde says to confirm by exact model number."
+        source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-select-first-alert-brk-hardwired-smoke-smoke-carbon-monoxide-alarms
+        source_title: "Kidde — Quick Connect Adapter KA-B3 (product page)"
+        checked: "2026-11-28"
+      - id: split-old
+        value: "The two older Quick Convert adapters are both marked \"This product has been Discontinued\" on their Kidde pages: the KA-F2 (for Firex wire-in alarms) and the KA-B2 (for First Alert and BRK wire-in alarms)."
+        source_url: https://www.kidde.com/products/safety-accessories/quick-convert-adapter-ka-b2
+        source_title: "Kidde — Quick Convert Adapter KA-B2 (product page)"
+        checked: "2026-11-28"
+      - id: not-universal
+        value: "Kidde says its adapters are not universal. Each one works only with the old-and-new model pairs in its user guide or compatibility guide, and Kidde warns against judging fit by the connector's shape, the alarm's picture or the brand alone."
+        source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-hardwired-smoke-carbon-monoxide-alarms
+        source_title: "Kidde — Quick Connect Adapter 20-9003 (product page)"
+        checked: "2026-11-28"
+      - id: nfpa-electrician
+        value: "NFPA says only qualified electricians should install hardwired smoke alarms. This page compares what Kidde lists for each adapter; it does not give wiring steps."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+        source_title: "NFPA — Smoke Alarm Information"
+        checked: "2026-11-28"
+  - heading: "Adapter by adapter"
+    body: >-
+      One card per adapter, from that adapter's own Kidde page and printed
+      guide. A list printed for one adapter is not a list for the others.
+    rows:
+      - brand: Kidde 20-9003 (current)
+        facts:
+          - id: k9003-old
+            label: Old plug it takes
+            value: "Legacy Kidde wiring harnesses. The guide pictures three harness styles and says that if yours matches none of them the adapter will not work and the harness packed with the new Kidde alarm has to be wired in instead"
+            source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+            source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+          - id: k9003-list
+            label: Old models listed
+            value: "A long list that includes the i12020, i12040, i12060 and i12080 families, the Firex i4618, i4618A and i4618AC, PE120, P12040, Pi2000, Pi2010, the KN-COSM-I family, KN-COPE-I, i12010S, i12010SCO, the HD135F heat alarm and a range of P4010 and 3050 models"
+            source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+            source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+          - id: k9003-new
+            label: New alarms it fits
+            value: "Not named by model in the guide. It says the adapter is for new Kidde models that use the new-style connector; the data sheet says to see Kidde.com for the complete list"
+            source_url: https://brand.kidde.com/m/2caad305511367a7/original/PDS_20-9003_En.pdf
+            source_title: "Kidde — 20-9003 AC Hardwired Alarm Adapter data sheet (PDF)"
+            checked: "2026-11-28"
+          - id: k9003-specs
+            label: Loop limit and warranty
+            value: "Up to 12 Kidde smoke alarms on the interconnect (the NFPA 72 limit, per the specs) and a 10-year limited warranty"
+            source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-hardwired-smoke-carbon-monoxide-alarms
+            source_title: "Kidde — Quick Connect Adapter 20-9003 (product page)"
+            checked: "2026-11-28"
+        models: [kidde-20-9003]
+      - brand: Kidde KA-B3 (current)
+        facts:
+          - id: kab3-old
+            label: Old plug it takes
+            value: "Existing First Alert and BRK wiring harnesses. The end with no printing goes into the old harness; if the old harness does not match the adapter, the guide says to wire in the harness that came with the new Kidde alarm"
+            source_url: https://brand.kidde.com/asset/66d9b85d-47b0-4ac5-bc19-ea325d79668e/UG_KA-B3.pdf
+            source_title: "Kidde — KA-B3 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+          - id: kab3-list
+            label: Old models listed
+            value: "None. The guide, data sheet and product page we read name no specific First Alert or BRK model numbers and no manufacture-date cutoff; the data sheet shows the compatible harness shape in a figure"
+            source_url: https://brand.kidde.com/asset/494a6b20-7363-4736-bd99-c6567c30f6bb/PDS_KA-B3_En.pdf
+            source_title: "Kidde — KA-B3 BRK to Kidde Wiring Adapter data sheet (PDF)"
+            checked: "2026-11-28"
+          - id: kab3-new
+            label: New alarms it fits
+            value: "Not named by model. The product page and data sheet say to see Kidde.com for the complete list of compatible Kidde alarms"
+            source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-select-first-alert-brk-hardwired-smoke-smoke-carbon-monoxide-alarms
+            source_title: "Kidde — Quick Connect Adapter KA-B3 (product page)"
+            checked: "2026-11-28"
+          - id: kab3-specs
+            label: Loop limit, listings and warranty
+            value: "Up to 12 Kidde smoke alarms on the interconnect, a 10-year limited warranty, and the data sheet says it conforms to UL 217 and UL 2034 and is ETL listed"
+            source_url: https://brand.kidde.com/asset/494a6b20-7363-4736-bd99-c6567c30f6bb/PDS_KA-B3_En.pdf
+            source_title: "Kidde — KA-B3 BRK to Kidde Wiring Adapter data sheet (PDF)"
+            checked: "2026-11-28"
+        models: [kidde-20-9003]
+      - brand: Kidde KA-F2 (discontinued)
+        facts:
+          - id: kaf2-old
+            label: Old plug it takes
+            value: "Firex wiring harnesses, and only when replacing the Firex FADC, ADC or AD. The guide says that if the harness in the ceiling does not match its photo, this is the wrong adapter"
+            source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+            source_title: "Kidde — KA-F2 / KA-B2 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+          - id: kaf2-new
+            label: Kidde alarms it was tested with
+            value: "Older Kidde models only, such as the 1235, 1275, 1276, 1285, i12020, i12040, i12060 and i12080 (some with the A suffix), the i4618 family, PE120, Pi2000, KN-COSM-I family, KN-COPE-I, i12010S, i12010SCO and several P4010 models. No current DETECT model such as the 20SAR, 20SA10 or 30CUA10 is on it"
+            source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+            source_title: "Kidde — KA-F2 / KA-B2 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+          - id: kaf2-bracket
+            label: Bracket
+            value: "The old Firex mounting plate comes off and the plate supplied with the new Kidde alarm goes up; the harness packed with the new alarm is not used"
+            source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+            source_title: "Kidde — KA-F2 / KA-B2 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+          - id: kaf2-specs
+            label: Loop limit and warranty
+            value: "No more than 12 smoke alarms on the interconnect (the NFPA limit the guide cites) and a five-year limited warranty"
+            source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+            source_title: "Kidde — KA-F2 / KA-B2 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+        models: [kidde-ka-f2]
+      - brand: Kidde KA-B2 (discontinued)
+        facts:
+          - id: kab2-old
+            label: Old plug it takes
+            value: "First Alert and BRK plug-in harnesses, and only when replacing the First Alert SA4121B or the BRK 4120, 4919, 5919 or 86RAC made before June 1, 2003. The product page and the guide give the same list and date"
+            source_url: https://www.kidde.com/products/safety-accessories/quick-convert-adapter-ka-b2
+            source_title: "Kidde — Quick Convert Adapter KA-B2 (product page)"
+            checked: "2026-11-28"
+          - id: kab2-wire
+            label: Harness check
+            value: "The guide says the old connector must have an orange interconnect wire, and that if the harness does not match its photo this is the wrong adapter"
+            source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+            source_title: "Kidde — KA-F2 / KA-B2 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+          - id: kab2-new
+            label: Kidde alarms it was tested with
+            value: "The KA-F2 list plus i12040A, i12080A, RF-SM-ACDC, P12040, Pi2010 and KN-COPE-IC. Like the KA-F2 list, it names no current DETECT model such as the 20SAR, 20SA10 or 30CUA10"
+            source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+            source_title: "Kidde — KA-F2 / KA-B2 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+          - id: kab2-specs
+            label: Loop limit and warranty
+            value: "No more than 12 smoke alarms on the interconnect and a five-year limited warranty, per the shared guide"
+            source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+            source_title: "Kidde — KA-F2 / KA-B2 Wiring Adapter User Guide (PDF)"
+            checked: "2026-11-28"
+        models: []
+  - heading: "Where Kidde's own pages disagree or say nothing"
+    body: >-
+      These gaps matter most if your exact model is near the edge of a list.
+      When two Kidde pages differ, ask Kidde before buying.
+    facts:
+      - id: list-9003-differs
+        value: "The 20-9003 product page and data sheet list KN-SMFM-I, P4010ACLEDS, P4010ACLEDSCO, P4010ACS-WF and P4010ACSAQ-WF, which the printed guide does not. The guide lists the Firex i4618 (no suffix), KN-COPE-IC and KN-COP-IC, which the product page does not."
+        source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-hardwired-smoke-carbon-monoxide-alarms
+        source_title: "Kidde — Quick Connect Adapter 20-9003 (product page)"
+        checked: "2026-11-28"
+      - id: no-compat-guide-link
+        value: "Both current adapter pages tell readers to check a \"Compatibility Guide\", but neither page linked one when we checked; the only files linked were each adapter's user guide and data sheet."
+        source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-select-first-alert-brk-hardwired-smoke-smoke-carbon-monoxide-alarms
+        source_title: "Kidde — Quick Connect Adapter KA-B3 (product page)"
+        checked: "2026-11-28"
+      - id: no-successor
+        value: "Neither discontinued page names a replacement adapter. Kidde does not say on the pages we read whether the KA-B3 takes over from the KA-B2, or whether it fits the pre-June 2003 harnesses the KA-B2 was for."
+        source_url: https://www.kidde.com/products/safety-accessories/quick-convert-adapter-ka-b2
+        source_title: "Kidde — Quick Convert Adapter KA-B2 (product page)"
+        checked: "2026-11-28"
+      - id: firex-not-9003
+        value: "The Firex FADC, ADC and AD named for the KA-F2 do not appear on the 20-9003's old-model list, which covers the Firex i4618 family instead."
+        source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+        source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+        checked: "2026-11-28"
+      - id: firex-buy-kaf2
+        value: "Kidde's Firex support article still says to purchase and install a KA-F2 when replacing certain pre-2009 Firex alarms, while the KA-F2 page says it is discontinued. The same article gives the other route: change the mounting bracket, then change the wiring harness."
+        source_url: https://www.kidde.com/support/smoke-alarms/firex-interconnectivity
+        source_title: "Kidde — What Products Will Firex Alarms Interconnect With?"
+        checked: "2026-11-28"
+      - id: firex-replace-all
+        value: "That Firex article also says that when you change one of these older Firex alarms, every device on the interconnect line has to be replaced. The KA-F2 guide instead says the Kidde and Firex models it lists were tested as interconnect-compatible with or without the adapter. The two do not match; the support article's rule is the more cautious one."
+        source_url: https://www.kidde.com/support/smoke-alarms/firex-interconnectivity
+        source_title: "Kidde — What Products Will Firex Alarms Interconnect With?"
+        checked: "2026-11-28"
+      - id: interconnect-page
+        value: "Kidde's interconnect article lists the First Alert and BRK models it tested with Kidde alarms, with or without a Kidde wiring harness adapter. It starts with SA4121B, 4120, 4919, 5919 and 86 RAC, the same five the KA-B2 names, and says a unit not on its list is not compatible with Kidde alarms."
+        source_url: https://www.kidde.com/support/smoke-alarms/kidde-interconnectivity
+        source_title: "Kidde — What Other Products Will Kidde Alarms Interconnect With?"
+        checked: "2026-11-28"
+  - heading: "My old alarm is not on any adapter's list. What now?"
+    facts:
+      - id: faq-not-listed
+        value: "Kidde says not to assume an adapter will work from the connector's shape, picture or brand, and to contact Kidde customer support for a replacement path. Its current adapter guides say that when the old harness does not match, the harness packed with the new Kidde alarm has to be wired in."
+        source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-hardwired-smoke-carbon-monoxide-alarms
+        source_title: "Kidde — Quick Connect Adapter 20-9003 (product page)"
+        checked: "2026-11-28"
+  - heading: "Does an adapter replace the wiring harness or keep my alarms interconnected?"
+    facts:
+      - id: faq-harness-interconnect
+        value: "No, it does not replace the harness: Kidde says it joins a compatible new Kidde alarm to the supported old harness. It can carry the hardwired interconnect with compatible alarms and correct AC wiring, but different models may pass smoke, CO or both signals, so Kidde says to check each alarm's user guide."
+        source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-select-first-alert-brk-hardwired-smoke-smoke-carbon-monoxide-alarms
+        source_title: "Kidde — Quick Connect Adapter KA-B3 (product page)"
+        checked: "2026-11-28"
+  - heading: "What should I check after fitting any of them?"
+    facts:
+      - id: faq-test
+        value: "All four guides say the same thing: once power is back on, make sure the new alarm's AC power light is on, then press test on each alarm and confirm every interconnected alarm sounds."
+        source_url: https://brand.kidde.com/asset/66d9b85d-47b0-4ac5-bc19-ea325d79668e/UG_KA-B3.pdf
+        source_title: "Kidde — KA-B3 Wiring Adapter User Guide (PDF)"
+        checked: "2026-11-28"
+      - id: faq-recalls
+        value: "Before reusing any old alarm on a loop, search CPSC's recall list for its exact model. CPSC's site returned an error to this run, so this page states no recall."
+        source_url: https://www.cpsc.gov/Recalls
+        source_title: "CPSC — Recalls & Product Safety Warnings"
+        checked: "2026-11-28"
