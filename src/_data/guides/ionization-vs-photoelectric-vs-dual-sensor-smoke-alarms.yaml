@@ -152,6 +152,21 @@ sections:
             source_title: "Kidde — Hardwired Smoke Alarm i12020"
             checked: "2026-11-24"
         models: [kidde-i12020]
+      - brand: Firex i5000
+        facts:
+          - id: i5000-type
+            label: Sensor
+            value: "Ionization (the product page and data sheet list an ionization sensor)"
+            source_url: https://www.kidde.com/products/smoke-alarms/firex-ac-hardwired-smoke-alarm-ten-year-warranty
+            source_title: "Kidde — Firex 120V AC Wire-in Smoke Alarm i5000 (product page)"
+            checked: "2026-11-29"
+          - id: i5000-upgrade
+            label: Named upgrade
+            value: "The page's \"Upgrade to\" link goes to the 20SAR, which is photoelectric, so following Kidde's upgrade changes the sensor type"
+            source_url: https://www.kidde.com/products/smoke-alarms/firex-ac-hardwired-smoke-alarm-ten-year-warranty
+            source_title: "Kidde — Firex 120V AC Wire-in Smoke Alarm i5000 (product page)"
+            checked: "2026-11-29"
+        models: [firex-i5000]
       - brand: Kidde 20SAR
         facts:
           - id: 20sar-type

@@ -1,0 +1,180 @@
+slug: firex-i5000
+brand: Firex
+model: i5000
+aliases: [i5000A, i5000AC]
+kind: Hardwired smoke alarm
+title: "Firex i5000: ionization hardwired smoke alarm, expiry and what replaces it"
+description: "Firex i5000 (i5000AC series) 120 V ionization smoke alarm: 9 V backup, chirp and LED meanings, ten-year replacement, Kidde's 20SAR upgrade, and why no Kidde adapter lists it."
+published: "2026-11-29"
+summary: >-
+  The i5000 is a 120 V wire-in ionization smoke alarm sold under the Firex name
+  and now hosted on Kidde's site, with a 9 V backup battery and a Hush button.
+  Kidde's i5000 page shows the 20SAR under "Upgrade to", which is photoelectric.
+  Neither the 20-9003 nor the KA-F2 adapter lists the i5000, so Kidde names no
+  way to keep its old wiring plug. NFPA says to replace any smoke alarm ten
+  years after it was made; the i5000 guide does not say where the date is printed.
+facts:
+  - id: status
+    label: Status
+    value: "Kidde still hosts an i5000 page, and it shows the 20SAR under \"Upgrade to\". Unlike Kidde's KA-F2 page, the i5000 page had no \"discontinued\" banner when we checked, so this page does not claim it either way"
+    source_url: https://www.kidde.com/products/smoke-alarms/firex-ac-hardwired-smoke-alarm-ten-year-warranty
+    source_title: "Kidde — Firex 120V AC Wire-in Smoke Alarm i5000 (product page)"
+    checked: "2026-11-29"
+  - id: firex-owners
+    label: Kidde's advice to Firex owners
+    value: "Kidde says it bought the maker of Firex alarms in 2009, that the former maker no longer makes or supports Firex products, and that owners should replace them with a current Kidde model"
+    source_url: https://www.kidde.com/support/smoke-alarms/firex-interconnectivity
+    source_title: "Kidde — What Products Will Firex Alarms Interconnect With?"
+    checked: "2026-11-29"
+  - id: names
+    label: Model names
+    value: "The page title says Firex, while the page body and the data sheet call it the Kidde i5000. The user guide covers the \"i5000AC Series\" and lists i5000A and i5000AC; it does not print a bare \"i5000\""
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: sensor
+    label: Sensor type
+    value: "Ionization only. The guide says the sensing chamber holds 0.9 microcurie of americium-241"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz (80 mA maximum), with a 9 V backup battery. The guide warns the alarm will not work without a battery fitted, and the battery door will not shut if the battery is missing or in backwards"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: battery-types
+    label: Backup battery
+    value: "The product page and data sheet say 9 V alkaline. The guide says a 9 V carbon-zinc battery, with alkaline also allowed, lists approved carbon-zinc and alkaline part numbers (for example Energizer 522 or Duracell MN1604), and says not to use lithium. It expects a fresh battery to last about a year"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: low-battery
+    label: Low-battery chirp
+    value: "A chirp roughly every 30–40 seconds for at least seven days means the battery is low or missing; replace it. Pressing Test/Hush quiets the low-battery chirp for about 13 hours"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: fault
+    label: Sensor-fault chirp
+    value: "A chirp about 20 seconds after the red LED flashes means the sensing chamber is not working normally, and the guide says to replace the alarm"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: hush
+    label: Hush
+    value: "Pressing Test/Hush during a nuisance alarm desensitizes the alarm for about 8 minutes; dense smoke overrides it. The guide and the data sheet agree on the 8 minutes"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: lights
+    label: Lights (user guide)
+    value: "Green on means AC power. Red flashes once a second in alarm (only on the alarm that sensed smoke); a 1.5-second red glow every 16–20 seconds is alarm memory, which clears with Test/Hush or after 11–13 hours; every 8–10 seconds means Hush; a flash every 40 seconds is normal standby"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: lights-conflict
+    label: Where the data sheet differs
+    value: "The data sheet (rev. 01-2009) gives slightly different red-LED timings: standby every 30–40 seconds, memory every 16 seconds and Hush every 8 seconds. The two Kidde documents disagree; the guide is the one written for the alarm in your hand"
+    source_url: https://brand.kidde.com/m/4e2b6f777a127fe0/original/PDS_i5000.pdf
+    source_title: "Kidde — Model i5000 120V AC Wire-In Smoke Alarm Data Sheet (PDF)"
+    checked: "2026-11-29"
+  - id: testing
+    label: Testing
+    value: "Hold Test/Hush for at least 5 seconds. The i5000 guide says weekly testing is required"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: nfpa-testing
+    label: NFPA on testing
+    value: "NFPA's general advice is to test every smoke alarm at least once a month, which is less often than the i5000 guide asks"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-11-29"
+  - id: date-code
+    label: Where the date is
+    value: "Not stated by the maker. Neither the i5000 guide, the data sheet nor the product page says where the manufacture date is printed, and none describes an end-of-life signal"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: lifespan
+    label: When to replace
+    value: "NFPA says every smoke alarm must be replaced 10 years after its manufacturing date"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-11-29"
+  - id: interconnect
+    label: Interconnect
+    value: "Up to 24 Kidde and/or Firex devices on one loop, within NFPA's limit of 18 initiating devices of which 12 may be smoke alarms, plus up to 6 strobes or relay modules; at most 1,000 ft of wire from first to last unit, all on one circuit"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: interconnect-list
+    label: Kidde's compatibility list
+    value: "Kidde's interconnect article says a model not on its list is not compatible, and its Firex list names the i4618 but not the i5000. The i5000's own guide lists i5000A and i5000AC among Kidde and Firex models that can share a loop. The two Kidde sources disagree; ask Kidde before mixing an i5000 with a new alarm"
+    source_url: https://www.kidde.com/support/smoke-alarms/kidde-interconnectivity
+    source_title: "Kidde — What Other Products Will Kidde Alarms Interconnect With?"
+    checked: "2026-11-29"
+  - id: old-accessories
+    label: Older Kidde accessories
+    value: "The guide says this alarm does not work with Kidde CO relays and strobes made before November 1, 2011"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: warranty
+    label: Warranty (as sold)
+    value: "Ten-year limited for the i5000AC series (the same guide gives the i4618AC and i4718AC five years). The product page and data sheet also say 10-year limited"
+    source_url: https://brand.kidde.com/m/3a0be371fcc801d5/original/UG_FireX_SmokeAla.pdf
+    source_title: "Kidde — Smoke Alarm User Guide, i4618AC / i4718AC / i5000AC Series (PDF)"
+    checked: "2026-11-29"
+  - id: packs
+    label: How it was sold
+    value: "The data sheet lists one ordering number (21007582) as a six-unit cut case and says it was not sold as a single unit. UPC 0-47871-07582-9; 85 dB at 10 ft; 5.6 in across by 1.8 in deep"
+    source_url: https://brand.kidde.com/m/4e2b6f777a127fe0/original/PDS_i5000.pdf
+    source_title: "Kidde — Model i5000 120V AC Wire-In Smoke Alarm Data Sheet (PDF)"
+    checked: "2026-11-29"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The i5000 page shows the 20SAR (Smoke Alarm, Hardwired with AA Backup Battery) under \"Upgrade to\""
+    source_url: https://www.kidde.com/products/smoke-alarms/firex-ac-hardwired-smoke-alarm-ten-year-warranty
+    source_title: "Kidde — Firex 120V AC Wire-in Smoke Alarm i5000 (product page)"
+    checked: "2026-11-29"
+  - id: replacement-differs
+    label: How the 20SAR differs
+    value: "The 20SAR is photoelectric, not ionization, runs on 120 V AC with two replaceable AA batteries instead of a 9 V, and beeps to signal replacement 10 years after it is powered. Kidde does not name an ionization successor on the i5000 page"
+    source_url: https://brand.kidde.com/m/2e898ca3eaa4d696/original/PDS_20SAR.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR Product Data Sheet (PDF)"
+    checked: "2026-11-29"
+  - id: sensor-advice
+    label: Choosing a sensor type
+    value: "NFPA says ionization alarms respond more to flaming fires and photoelectric to smoldering ones, and recommends both types or dual-sensor alarms for the best protection"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-11-29"
+  - id: adapter-none
+    label: Keep the old wiring plug?
+    value: "Not stated by the maker. The 20-9003 adapter's product page and user guide list many older Kidde and Firex harnesses, but not the i5000 (they do list the i4618A and i4618AC). Kidde says to confirm both models on those lists before buying"
+    source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-hardwired-smoke-carbon-monoxide-alarms
+    source_title: "Kidde — Quick Connect Adapter 20-9003 (product page)"
+    checked: "2026-11-29"
+  - id: adapter-guide
+    label: If the plug is not listed
+    value: "Kidde's 20-9003 guide says that if the harness wired into the ceiling does not match one of the three it pictures, the adapter will not work and the harness that comes with the new Kidde alarm has to be wired in instead. This site gives no wiring steps"
+    source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+    source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+    checked: "2026-11-29"
+  - id: ka-f2
+    label: Not the KA-F2
+    value: "Kidde's discontinued KA-F2 adapter is only for the Firex FADC, ADC and AD, so it does not cover the i5000"
+    source_url: https://www.kidde.com/products/safety-accessories/quick-convert-adapter-ka-f2
+    source_title: "Kidde — Quick Convert Adapter KA-F2 (product page)"
+    checked: "2026-11-29"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check, so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-11-29"
+related: [firex-i4618, kidde-20sar, kidde-20-9003, kidde-ka-f2]
