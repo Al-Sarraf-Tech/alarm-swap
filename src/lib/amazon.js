@@ -28,6 +28,7 @@ const extras = {
 const pages = {
   "firex-i4618": ["kidde-20sar", "kidde-20-9003"],
   "firex-i5000": ["kidde-20sar"],
+  "firex-i4718": ["kidde-20sar"],
   "first-alert-9120b": ["first-alert-smi100-ac"],
   "first-alert-adf": ["first-alert-adf", "kidde-20sar", "first-alert-adk-12"],
   "first-alert-adk-12": ["first-alert-adk-12", "first-alert-adf", "kidde-20-9003"],

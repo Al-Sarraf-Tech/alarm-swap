@@ -167,6 +167,21 @@ sections:
             source_title: "Kidde — Firex 120V AC Wire-in Smoke Alarm i5000 (product page)"
             checked: "2026-11-29"
         models: [firex-i5000]
+      - brand: Firex i4718
+        facts:
+          - id: i4718-type
+            label: Sensor
+            value: "Ionization (the product page and data sheet both list an ionization sensor)"
+            source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-with-led
+            source_title: "Kidde — 120V AC Wire-In Smoke Alarm i4718 (product page)"
+            checked: "2026-11-30"
+          - id: i4718-upgrade
+            label: Named upgrade
+            value: "Its \"Upgrade to\" link also goes to the photoelectric 20SAR, so taking Kidde's upgrade swaps an ionization sensor for a photoelectric one"
+            source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-with-led
+            source_title: "Kidde — 120V AC Wire-In Smoke Alarm i4718 (product page)"
+            checked: "2026-11-30"
+        models: [firex-i4718]
       - brand: Kidde 20SAR
         facts:
           - id: 20sar-type
