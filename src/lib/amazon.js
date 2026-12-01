@@ -43,6 +43,7 @@ const pages = {
   "kidde-20sa10-v": ["kidde-20sa10-v", "kidde-20sa10"],
   "kidde-20sar": ["kidde-20sar"],
   "kidde-30cua10": ["kidde-30cua10"],
+  "kidde-30cua10-v": ["kidde-30cua10-v", "kidde-30cua10"],
   "kidde-30cuar": ["kidde-30cuar"],
   "kidde-i12010s": ["kidde-20sa10"],
   "kidde-i12020": ["kidde-20sar", "kidde-20-9003"],
