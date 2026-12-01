@@ -40,6 +40,7 @@ const pages = {
   "first-alert-smico105-ac": ["first-alert-sc2-w10", "first-alert-smico105-ac"],
   "kidde-20-9003": ["kidde-20-9003", "kidde-ka-b3", "first-alert-adk-12"],
   "kidde-20sa10": ["kidde-20sa10"],
+  "kidde-20sa10-v": ["kidde-20sa10-v", "kidde-20sa10"],
   "kidde-20sar": ["kidde-20sar"],
   "kidde-30cua10": ["kidde-30cua10"],
   "kidde-30cuar": ["kidde-30cuar"],
