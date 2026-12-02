@@ -1,0 +1,194 @@
+slug: kidde-30cuar-v
+brand: Kidde
+model: 30CUAR-V
+aliases: []
+kind: Hardwired smoke + CO combo alarm (AA battery backup, voice)
+title: "Kidde 30CUAR-V: voice smoke + CO alarm with AA backup, expiry and what replaces it"
+description: "Kidde DETECT 30CUAR-V: 120 V photoelectric smoke + CO alarm with 2 AA backup batteries and spoken alerts. Batteries, chirps, expiry, interconnect limits."
+published: "2026-12-01"
+summary: >-
+  The 30CUAR-V is the talking version of Kidde's DETECT 30CUAR: a 120 V
+  alarm with a photoelectric smoke sensor, an electrochemical carbon monoxide
+  sensor and two AA batteries you change yourself. Besides beeping it says
+  "Fire!" or "Warning! Carbon Monoxide", and it asks to be replaced ten years
+  after it is first powered. It is a current model and Kidde's pages name no
+  successor. Kidde's own documents disagree on how often to swap the AA
+  batteries (every 6 months versus at least once a year); both are shown
+  below.
+facts:
+  - id: sensor
+    label: Sensors
+    value: "A photoelectric smoke sensor and an electrochemical CO sensor in one 5-inch unit"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, 42 mA maximum, with two AA batteries as backup. The data sheet and product page say the batteries come in the box"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: batteries
+    label: Approved batteries
+    value: "Energizer E91, Gold Peak 15A or Golden Power GLR6A. Both the data sheet and the guide say not to use lithium batteries, and the guide adds: do not mix old with new, or alkaline with standard or rechargeable cells"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: battery-interval-page
+    label: How often to change the AA batteries (product page and data sheet)
+    value: "The product page and the data sheet both say to change the batteries every 6 months, or when you hear the low-battery chirp"
+    source_url: https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-aa-backup-battery-and-voice-alerts
+    source_title: "Kidde — Combo Smoke + CO Alarm, Hardwired with AA Backup Battery and Voice Alerts 30CUAR-V (product page)"
+    checked: "2026-12-01"
+  - id: battery-interval-guide
+    label: Where the guide differs
+    value: "The user guide says fresh batteries should last at least a year under normal conditions and calls changing them at least once a year (or when clocks change for daylight saving time) a good safety habit. That is a looser schedule than the 6 months on the product page and data sheet. Kidde does not explain the gap; the shorter interval is the safer one to follow"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: battery-access
+    label: Getting to the batteries
+    value: "The cover is sealed and does not come off. Twist the alarm off its bracket and press the tab to release the wiring harness to reach the battery compartment. If either battery is missing, the alarm will not mount back on its bracket"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: low-battery
+    label: Low-battery warning
+    value: "The data sheet gives one chirp and one amber LED flash per minute. The guide adds that voice models also say \"Low Battery\" each time, dropping to once every 15 minutes after the first hour. Test/Hush silences it for 24 hours; seven days after it starts it can no longer be silenced, and the guide says to replace the batteries within those 7 days"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: false-low
+    label: Talking right after install
+    value: "If AC power is connected before the battery pull tab is removed, or a battery is missing, it chirps and says \"Activate Battery\" every 60 seconds with an amber blink. The guide's fix for AA models is to pull the tab or install the batteries"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: voice-family
+    label: How it differs from the 30CUAR and 30CUA10-V
+    value: "The guide's model table lists the 30CUAR and 30CUAR-V the same way (smoke/CO, 120 V AC, AA backup, no sealed battery) except that only the -V has voice. The 30CUA10-V is the voice combo with a sealed 10-year battery instead of AAs. The table shows no other difference"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: voice-alarms
+    label: What it says in an alarm
+    value: "Smoke: three long beeps with \"Fire!\", a 1.5-second pause, then the pattern repeats. If smoke and CO are both present, the smoke alarm takes precedence. CO: four quick beeps with \"Warning! Carbon Monoxide\", repeating every 5 seconds. The product page sums it up as beeping, a red blink and those two phrases"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: voice-other
+    label: Other things it says
+    value: "Per the guide's tables for voice models: \"Smoke previously detected\" or \"Carbon monoxide previously detected\" for alarm memory, \"Hush Mode Activated\" or \"Too much smoke, alarm cannot be hushed\" at the Hush button, \"Low Battery\", \"Activate Battery\", \"Smoke Sensor Error\", and \"Replace Alarm\" for a CO fault, a fatal fault and end of life. After the first hour, trouble messages are spoken only once every 15 minutes"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: co-response
+    label: CO response times
+    value: "60 to 240 minutes at 70 ppm, 10 to 50 minutes at 150 ppm, and 4 to 15 minutes at 400 ppm. The data sheet notes that people with medical conditions may want devices that signal below 30 ppm"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: alarm-memory
+    label: Alarm memory
+    value: "For 24 hours after an alarm, the red LED blinks once every 15 seconds if it sensed smoke and twice every 15 seconds if it sensed CO"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: leds
+    label: The three LED colors
+    value: "Green is steady on AC power and flashes every 60 seconds on battery only. Amber means a fault. Red flashes with the alarm pattern and also shows alarm memory"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: date-location
+    label: Where the date is
+    value: "The guide's support box asks for the date code \"on back\" of the alarm. A label on the side has room for the install date and a replace-by date ten years after first power-up"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: lifespan
+    label: When to replace
+    value: "Ten years after it is powered it enters End of Unit Life: two chirps and two amber LED blinks every 60 seconds, plus \"Replace Alarm\". Test/Hush silences it for 24 hours, but only during the first 7 days. Kidde gives one ten-year life for the whole unit and states no separate life for the CO sensor."
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: two-vs-three
+    label: Two chirps or three
+    value: "Two chirps every minute means end of life. Three chirps means a fault: a smoke sensor error (one amber blink), a CO fault (two amber blinks) or a fatal fault (three amber blinks). For a fault, press Test/Hush once to try a reset; if it continues, the guide says to remove the AA batteries and replace the alarm"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: hush
+    label: Hush for cooking smoke
+    value: "Hush silences a nuisance smoke alarm for about 8 to 10 minutes, with the red LED flashing every 2 seconds, then resets on its own"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: interconnect
+    label: Interconnect
+    value: "Up to 24 Kidde devices on one hardwired system, at most 1,000 feet of 18-gauge or heavier wire, all on one continuous, non-switched circuit that is not GFCI-protected. The data sheet puts the NFPA cap at 18 initiating devices, 12 of which may be smoke alarms, plus up to 6 strobes or relay modules"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: compatible
+    label: Alarms it can share a line with
+    value: "The guide's list of models that pass both smoke and CO signals includes the 30CUAR, 30CUA10, 30CUA10-V, 20SAR, 20SA10, 20SA10-V, i12010S, i12010SCO, P4010ACSCO, KN-COSM-IBA and KN-COB-IC. Older smoke-only models such as the i12040, i12060, i4618AC, P12040 and Pi2010 pass smoke only, not CO. The data sheet says it is not designed for other makers' alarms unless stated, and the list names no other brand. The list spells two Firex combos CUAFEX and CUAFEX-V while the guide's model table calls them CUACFEX and CUACFEX-V"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: self-test
+    label: Self-testing and the push test
+    value: "The data sheet calls the alarm self-testing but says that is no substitute for pressing the test button once a week. It adds that the test button simulates smoke and CO and puts the unit through both alarm modes"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: nfpa-testing
+    label: NFPA on testing smoke alarms
+    value: "NFPA's general advice is to test smoke alarms at least once a month, a looser schedule than Kidde's weekly one, and to keep interconnected alarms from the same manufacturer"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-01"
+  - id: nfpa-co
+    label: NFPA on CO alarms
+    value: "NFPA says to put CO alarms in a central spot outside each sleeping area and on every level, to interconnect them, to test them at least monthly, and to replace them as the maker instructs"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide
+    source_title: "NFPA — Carbon monoxide safety"
+    checked: "2026-12-01"
+  - id: size
+    label: Size and sound
+    value: "5 x 5 x 2 inches, 0.86 lb, 85 dB at 10 feet. Rated for 40 to 100 degrees F and 10 to 95% non-condensing humidity. Mounts on a single-gang box up to a 4-inch octagon box"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: warranty
+    label: Warranty
+    value: "10-year limited warranty on the alarm; the data sheet and the guide both exclude the AA batteries"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The 30CUAR-V is a current model. Its product page showed no discontinued notice and no \"Upgrade to\" model when we checked, and the data sheet and guide name no successor. At ten years the guide simply says to replace the unit"
+    source_url: https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-aa-backup-battery-and-voice-alerts
+    source_title: "Kidde — Combo Smoke + CO Alarm, Hardwired with AA Backup Battery and Voice Alerts 30CUAR-V (product page)"
+    checked: "2026-12-01"
+  - id: same-family
+    label: Same alarm without voice, or with a sealed battery
+    value: "The guide's model table shows the 30CUAR as the same AA-backup smoke/CO alarm without voice, and the 30CUA10-V as a voice smoke/CO model with a sealed 10-year battery instead of AAs. The same table lists a Firex CUACFEX-V with the same features as the 30CUAR-V (smoke/CO, AA backup, voice), but does not say the two are the same product"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, covers 30CUAR-V (PDF)"
+    checked: "2026-12-01"
+  - id: adapter
+    label: Wiring adapter
+    value: "The data sheet lists AC wiring with a plug-in quick connector and the included twist-and-click bracket, and names no retrofit adapter. For an older Kidde ceiling plug, see the 20-9003 adapter page"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-01"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-01"
+related: [kidde-30cuar, kidde-30cua10-v, kidde-30cua10, kidde-kn-cosm-iba, kidde-20sa10-v, kidde-p4010acsco, kidde-20-9003]
