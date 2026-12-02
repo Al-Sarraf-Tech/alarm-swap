@@ -1,0 +1,232 @@
+slug: first-alert-smco110v-ac
+brand: First Alert
+model: SMCO110V-AC
+aliases: []
+kind: Hardwired smoke + CO alarm (sealed 10-year backup, voice)
+title: "First Alert SMCO110V-AC: sealed 10-year voice smoke + CO alarm, expiry and what it replaces"
+description: "First Alert SMCO110V-AC wired photoelectric smoke + CO alarm with a sealed 10-year battery and voice: chirp codes, interconnect list, expiry and the SC7010LBLV it replaces."
+published: "2026-12-02"
+summary: >-
+  The SMCO110V-AC is First Alert's wired 2-in-1 alarm with a sealed 10-year
+  lithium backup: a photoelectric smoke sensor and a carbon monoxide sensor in
+  one unit that speaks the danger and the room you set. Unlike the
+  SMCO100V-AC, its battery cannot be changed; at the end-of-life signal or ten
+  years, whichever comes first, the whole alarm is replaced. First Alert's
+  specifications say it replaces the SC7010LBLV, though that model is not on
+  the manual's compatibility list. Its manual names a much longer list of First
+  Alert and BRK models it can share an interconnect wire with than the
+  SMCO100V-AC manual does. When we checked, First Alert's own store showed it
+  as sold out, without calling it discontinued.
+facts:
+  - id: sensor
+    label: Sensor type
+    value: "The specifications list the smoke sensor as photoelectric and the alarm as a combination smoke and carbon monoxide alarm; the page also lists First Alert's Precision Detection. Neither the product page nor the manual names the CO sensor technology (First Alert's SMCO100V-AC page calls that model's CO sensor electrochemical, but nothing we read says the same for the SMCO110V-AC)"
+    source_url: https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts
+    source_title: "First Alert — Hardwire Smoke & Carbon Monoxide Alarm with 10-Year Battery Backup & Voice Alerts SMCO110V-AC (product page)"
+    checked: "2026-12-02"
+  - id: power
+    label: Power
+    value: "Wired to a 24-hour 120 V AC, 60 Hz pure sine wave circuit that no switch, dimmer or ground fault circuit interrupter can turn off. The manual says a licensed electrician must do the wiring, and warns that most battery UPS units and square or 'quasi sine' wave inverters will damage it"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: battery-types
+    label: Backup battery
+    value: "A sealed 10-year lithium metal battery that is not replaceable, per the specifications. The manual says the battery switches on when you twist the alarm onto its mounting bracket"
+    source_url: https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts
+    source_title: "First Alert — Hardwire Smoke & Carbon Monoxide Alarm with 10-Year Battery Backup & Voice Alerts SMCO110V-AC (product page)"
+    checked: "2026-12-02"
+  - id: battery-wording-conflict
+    label: Leftover battery wording in the manual
+    value: "Parts of the manual still read as if the batteries can be removed: it mentions a battery drawer that resists closing without a battery, a lock for the battery compartment, programming 'when changing batteries', and checking that 'the batteries are correctly installed'. The same manual and the product page say the battery is sealed and not replaceable. We could not tell from First Alert's documents whether those lines are carried over from a replaceable-battery model; treat the unit as sealed"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: no-battery
+    label: Power cut
+    value: "If AC power fails, the manual says the backup lets the alarm sound for at least 4 minutes, and protection should last at least 7 days even with a weak battery. With AC off and the battery dead, the alarm cannot work. On a mixed loop, only units with battery backup keep sending and receiving the interconnect signal during an outage"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: voice
+    label: Voice and location
+    value: "When first powered it asks you to pick a room by holding the test button as the list is read out: Basement, Hallway, Office, Child's Bedroom, Kitchen, Utility Room, Dining Room, Living Room, Family Room, Master Bedroom, Guest Bedroom, or No Location (11 rooms plus none). Five quick taps of the test button reopen the menu later. The alarm then names smoke or carbon monoxide and the room in its warnings"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: alarm-patterns
+    label: Smoke vs CO horn
+    value: "Smoke is 3 beeps and a pause with the red Power/Smoke light flashing. Carbon monoxide is 4 fast beeps and a pause with the separate red CO light flashing; after 15 minutes of CO alarm the pause between cycles grows to one minute. Each is followed by a spoken 'evacuate' warning naming the room"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: co-memory
+    label: CO peak memory
+    value: "During a CO alarm it also says the highest CO level reached. Afterward, once the home has been aired out and the alarm is back to normal, holding the test button replays that peak reading in ppm, and you can then clear it or leave it stored"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: silence
+    label: Silence times
+    value: "Holding the test/silence button for 3–5 seconds quiets a smoke alarm for up to 15 minutes and a CO alarm for up to 4 minutes; either sounds again if the smoke or CO is still there. The manual says not to use silence in a real emergency"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: plug
+    label: Wiring plug
+    value: "Comes with a hardwire quick-connect plug (black hot, white neutral, orange interconnect) and a bracket for junction boxes up to 4 inches. The product page says it can replace existing hardwired alarms with no rewiring, but neither the page nor the manual says which older plugs it fits"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: date-location
+    label: Where the date is
+    value: "First Alert says to look at the manufacture date on the back of its smoke and CO alarms and replace any that are 10 years old or older. The SMCO110V-AC manual itself does not say where the date is printed; it gives a card for writing the install date"
+    source_url: https://www.firstalert.com/pages/10year
+    source_title: "First Alert — 10-Year Battery Alarms (How to check your alarms)"
+    checked: "2026-12-02"
+  - id: lifespan
+    label: When to replace
+    value: "Replace it 10 years after installation, or sooner if the end-of-life or low-power warning starts, whichever comes first. The manual gives one life for the whole unit and no separate life for the CO sensor"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: low-battery
+    label: Low-battery signal
+    value: "The manual's tables give 5 chirps a minute, a green flash about once a minute (the signal table adds 'if AC power is off'), and the voice saying 'Detector error in' plus the room every 5 hours, and say to replace the whole alarm right away. Its 'Low Battery Latch' paragraph describes it differently: a chirp about once a minute and a green light 2 seconds on, 2 seconds off. The product page says the sealed battery means no low-battery chirps. Those three descriptions do not match; any repeating chirp on this model means checking the manual's table and replacing the unit"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: no-chirps-claim
+    label: Product page on chirps
+    value: "The product page says the 10-year sealed battery removes low-battery chirps and battery changes for the life of the alarm. It does not mention the end-of-life or malfunction chirps the manual describes"
+    source_url: https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts
+    source_title: "First Alert — Hardwire Smoke & Carbon Monoxide Alarm with 10-Year Battery Backup & Voice Alerts SMCO110V-AC (product page)"
+    checked: "2026-12-02"
+  - id: end-of-life
+    label: End-of-life signal
+    value: "5 chirps a minute with 5 green flashes and the voice saying 'Detector error in' plus the room every 5 hours, about 10 years after installation. A press of the button hushes the chirp for about 2 days at a time, but not after 14 days from the first signal. The manual says not to unplug or deactivate the old alarm until the new one is in hand"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: deactivate
+    label: Retiring the old unit
+    value: "To take it out of service you score the label and push out a deactivation tab, which drains the sealed battery. After that it cannot be switched back on and will not sit on its bracket, so the manual says to install a new alarm right away"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: malfunction
+    label: Malfunction signal
+    value: "3 chirps a minute with 3 green flashes and the same 'Detector error' voice message. The manual says the alarm is not working and must be replaced, through First Alert consumer support if it is still under warranty"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: dirty
+    label: Needs cleaning
+    value: "Two green flashes a minute with a silent horn means it needs cleaning (soft vacuum brush on the outside, no water or cleaners). If the light keeps flashing after cleaning, the manual says to replace it or call consumer support"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: latch
+    label: Which alarm went off
+    value: "The unit that sensed alarm levels of smoke or CO keeps flashing its red light 2 seconds on, 2 off until you clear it, while the others on the loop show green. The manual says this latch works only on AC power"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: interconnect
+    label: Interconnect limits
+    value: "Up to 18 compatible units on one loop, no more than 12 of them smoke alarms, all on the same fuse or breaker, with less than 1,000 feet of interconnect wire in total, and only inside one single-family home. The product page words the same limit as 12 other First Alert or BRK alarms plus 6 other compatible devices"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: compatible
+    label: What it links with
+    value: "The manual lists First Alert and BRK smoke alarms 7010, 9120, 3120B, 7010B, 7010BSL, 7020B, 7020BSL, 9120B, SA520, SMI100-AC, SMI105-AC, SM100V-AC, SM300-AC, SM110V-AC and SM110LED-AC; smoke/CO alarms SC7010B, SC7010BV, SC9120B, 1039102, 7030BSL, SMICO100-AC, SMICO105-AC, SMCO100V-AC, SMCO110V-AC and SMCO110LED-AC; CO alarms CO5120BN and CO5120PDBN; the HD6135FB heat alarm; and the RM4 relay, plus the SLED177 strobe through an RM4. No Kidde model is listed"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: smart-interconnect
+    label: CO signal on a mixed loop
+    value: "The manual says the alarm has 'Smart Interconnect': smoke sets off the smoke pattern on every linked alarm, but a CO event only sounds the CO pattern on other Smart Interconnect alarms, and alarms without that feature stay silent during a CO alarm. The manual does not say which listed models have Smart Interconnect"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: compatible-other-way
+    label: Lists that leave it out
+    value: "The SMCO100V-AC manual's compatible list does not include the SMCO110V-AC (it names only the SMI100-AC, SMCO100V-AC and older BRK models), even though the SMCO110V-AC manual lists the SMCO100V-AC. The two manuals also spell the BRK heat alarm differently (HD6135F vs HD6135FB). Before mixing them, check the manual of every alarm on the loop or ask First Alert"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10002/M08-179720.pdf
+    source_title: "First Alert — SMCO100V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location (PDF)"
+    checked: "2026-12-02"
+  - id: sc5-app
+    label: SC5 and app mentions
+    value: "The product page shows 'Works with Resideo Connect App' and 'Works with SC5 Smart Alarm', and suggests adding one SC5 alarm for phone alerts. The manual's compatible list does not name the SC5 (SMCO600NV-AC), and neither source explains how the link works. Check the SC5's own instructions before relying on it"
+    source_url: https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts
+    source_title: "First Alert — Hardwire Smoke & Carbon Monoxide Alarm with 10-Year Battery Backup & Voice Alerts SMCO110V-AC (product page)"
+    checked: "2026-12-02"
+  - id: testing
+    label: Testing
+    value: "The manual says to test it every week by holding the test/silence button until it says 'Testing' (usually 3–5 seconds), and to test each unit on an interconnected loop one at a time"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: nfpa-testing
+    label: NFPA on testing
+    value: "NFPA's general advice is to test smoke alarms at least once a month with the test button, a looser schedule than First Alert's weekly one, and to use alarms from the same manufacturer when interconnecting"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-02"
+  - id: nfpa-co
+    label: NFPA on CO alarms
+    value: "NFPA says to put CO alarms in a central spot outside each sleeping area and on every level, to interconnect them, to test them at least monthly, and to replace them as the maker instructs"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide
+    source_title: "NFPA — Carbon monoxide safety"
+    checked: "2026-12-02"
+  - id: sound
+    label: Horn loudness
+    value: "85 dB at 10 feet on the product page; the manual says 85 dB minimum at 10 feet (3 meters). Size is listed as 5.02 x 5.02 x 1.9 inches"
+    source_url: https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts
+    source_title: "First Alert — Hardwire Smoke & Carbon Monoxide Alarm with 10-Year Battery Backup & Voice Alerts SMCO110V-AC (product page)"
+    checked: "2026-12-02"
+  - id: standards
+    label: Standards
+    value: "The specifications list UL 217 9th Edition (smoke) and UL 2034 (CO), and the manual says it conforms to UL 217 and UL 2034. The manual says it is for single-family homes, not boats or RVs, and that it will not alert people who are hard of hearing"
+    source_url: https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts
+    source_title: "First Alert — Hardwire Smoke & Carbon Monoxide Alarm with 10-Year Battery Backup & Voice Alerts SMCO110V-AC (product page)"
+    checked: "2026-12-02"
+  - id: availability
+    label: Maker's store
+    value: "The one listed variant (SKU 1046790) showed as sold out on First Alert's own product page when we checked, with a backorder note. The page did not say the model is discontinued, and its 'View Replacement Products' link was hidden"
+    source_url: https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts
+    source_title: "First Alert — Hardwire Smoke & Carbon Monoxide Alarm with 10-Year Battery Backup & Voice Alerts SMCO110V-AC (product page)"
+    checked: "2026-12-02"
+  - id: warranty
+    label: Warranty
+    value: "10-year limited, from the date of first retail purchase, for the original buyer, with proof of purchase. The manual says First Alert gives no warranty on the battery"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+replacement:
+  - id: replaces
+    label: What it replaces
+    value: "First Alert's specifications list the SC7010LBLV as the model the SMCO110V-AC replaces. The manual's compatible list names the SC7010B and SC7010BV but not the SC7010LBLV, and a search of firstalert.com for SC7010LBLV returned no results, so this page cannot say whether the two share an interconnect"
+    source_url: https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts
+    source_title: "First Alert — Hardwire Smoke & Carbon Monoxide Alarm with 10-Year Battery Backup & Voice Alerts SMCO110V-AC (product page)"
+    checked: "2026-12-02"
+  - id: what-replaces-it
+    label: If you need one now
+    value: "The page's 'You May Also Like' card showed only the SC5 hardwire smart smoke and CO alarm (SMCO600NV-AC), marked unavailable. First Alert did not call that a replacement for the SMCO110V-AC, so this page does not either"
+    source_url: https://www.firstalert.com/products/smco110v-ac-hardwire-smoke-carbon-monoxide-alarm-with-10-year-battery-backup-voice-alerts
+    source_title: "First Alert — Hardwire Smoke & Carbon Monoxide Alarm with 10-Year Battery Backup & Voice Alerts SMCO110V-AC (product page)"
+    checked: "2026-12-02"
+  - id: adapters
+    label: Adapter plugs
+    value: "Neither the product page nor the manual names an adapter for the SMCO110V-AC, so this page does not say whether First Alert's ADK-12 or ADF works with it"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10007/M08-0601-000.pdf
+    source_title: "First Alert — SMCO110V-AC User's Manual, Smoke & Carbon Monoxide Alarm, AC Powered with Voice & Location and 10-Year Sealed Battery Backup (PDF, M08-0601-000 09/24)"
+    checked: "2026-12-02"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-02"
+related: [first-alert-smco100v-ac, first-alert-smico105-ac, first-alert-smico100-ac, first-alert-sm100v-ac, first-alert-smi105-ac, first-alert-smi100-ac]

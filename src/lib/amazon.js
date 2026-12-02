@@ -36,6 +36,7 @@ const pages = {
   "first-alert-smi105-ac": ["first-alert-smi105-ac"],
   "first-alert-sm100v-ac": ["first-alert-sm100v-ac"],
   "first-alert-smco100v-ac": ["first-alert-smco100v-ac"],
+  "first-alert-smco110v-ac": ["first-alert-smco110v-ac"],
   "first-alert-smico100-ac": ["first-alert-smico100-ac"],
   "first-alert-smico105-ac": ["first-alert-sc2-w10", "first-alert-smico105-ac"],
   "kidde-20-9003": ["kidde-20-9003", "kidde-ka-b3", "first-alert-adk-12"],
