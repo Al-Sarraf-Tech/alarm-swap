@@ -1,0 +1,207 @@
+slug: kidde-kn-cope-ic
+brand: Kidde
+model: KN-COPE-IC
+aliases: [KN-COPE-I]
+kind: Hardwired smoke + CO combo alarm (9V backup, voice, Firex brand)
+title: "Kidde KN-COPE-IC (Firex): smoke + CO alarm age, expiry and what replaces it"
+description: "Kidde/Firex KN-COPE-IC wired-in photoelectric smoke + CO alarm with 9V front-load battery and voice: 7- vs 10-year life, chirps, interconnect and the 30CUAR-V upgrade."
+published: "2026-12-03"
+summary: >-
+  The KN-COPE-IC is a 120 V Kidde alarm sold under the Firex name that
+  senses both smoke (photoelectric) and carbon monoxide, runs on a 9V backup
+  battery loaded from the front, and speaks "Fire! Fire!" or "Warning!
+  Carbon Monoxide!". Kidde's product page lists the 30CUAR-V under "Upgrade
+  to". Kidde's documents disagree on how long it lasts: the 2010 data sheet
+  says it chirps for replacement seven years after first power, the 2021 user
+  guide says ten years, and the product page warns that units built before
+  2013 do not have a 10-year life. They also disagree on warranty, hush time
+  and current draw; each conflict is shown below.
+facts:
+  - id: sensor
+    label: Sensors
+    value: "A photoelectric smoke sensor and an electrochemical CO sensor in one unit. The guide says the two sensors work independently, and if smoke and CO are both present the smoke alarm takes precedence"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: brand-name
+    label: Kidde or Firex?
+    value: "The product page is headed \"Firex AC Hardwired Combination Carbon Monoxide & Photoelectric Smoke Alarm\" and says Kidde sells it under the Firex brand. The guide calls it a Kidde alarm throughout"
+    source_url: https://www.kidde.com/products/combo-alarms/firex-photoelectric-combo-alarm
+    source_title: "Kidde — Firex AC Hardwired Combination Carbon Monoxide & Photoelectric Smoke Alarm KN-COPE-IC (product page)"
+    checked: "2026-12-03"
+  - id: model-numbers
+    label: Model and part numbers
+    value: "The product page and the user guide use KN-COPE-IC. The data sheet (rev. 5-2010) prints the model as KN-COPE-I with part number 21007624 in its headings and spec table, while its written specification paragraph gives part number 900-0213. Kidde does not explain why two part numbers appear"
+    source_url: https://brand.kidde.com/m/7bce7d8a5b57f60a/original/PDS_KN-COPE-IC.pdf
+    source_title: "Kidde — KN-COPE-I (part 21007624) Product Data Sheet, rev. 5-2010 (PDF)"
+    checked: "2026-12-03"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, with a 9V battery as backup during short outages; the product page says the battery is included. The guide and data sheet do not agree on current: the data sheet and product page say 25 mA maximum per alarm, the guide says 75 mA maximum. The guide warns that power from square-wave or modified-sine-wave inverters (used in some off-grid solar or wind homes) will damage the alarm"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: batteries
+    label: Approved 9V batteries
+    value: "Duracell MN1604 or MX1604, Energizer 522, or Gold Peak 1604A. The guide warns that other batteries may harm the alarm. It expects a fresh battery to last about a year and suggests changing it at least once a year, for example when the clocks change"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: battery-door
+    label: Changing the battery
+    value: "The product page and data sheet describe a front-loading battery door, so the alarm does not need to come off the ceiling, and say the door will not close if the battery is in wrong. The guide's battery section does start by explaining how to unplug the wiring harness, and if the battery-carrier tamper lock (a slide switch on the back label) has been switched on, the alarm must come off its bracket and be unplugged to unlock it. The cover itself is sealed"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: low-battery
+    label: Low-battery warning
+    value: "One chirp, a red LED flash and the words \"Low Battery\" every minute for the first hour; after that the chirp and red flash continue every minute but the voice speaks only every 15 minutes, for at least seven days. The product page says the Test/Reset button can silence a low-battery chirp for up to 12 hours; the guide does not mention a low-battery hush"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: malfunction
+    label: Chirp every 30 seconds with no voice
+    value: "The guide says a chirp with a red flash every 30 seconds that is not followed by \"Low Battery\" means the unit has malfunctioned, and to call Kidde at 1-800-880-6788 about returning it"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: voice-alarms
+    label: What it says in an alarm
+    value: "Smoke: three long beeps, then \"Fire! Fire!\", repeating until the smoke clears. CO: four short beeps, then \"Warning! Carbon Monoxide!\"; the guide adds that after four minutes the pattern sounds once a minute until the unit is reset or the CO is gone. The red LED flashes in both"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: voice-other
+    label: Other things it says
+    value: "\"Hush Mode Activated\" and \"Hush Mode Cancelled\", \"Caution, Carbon Monoxide Previously Detected\" after it has seen 100 ppm or more, and \"Push Test Button\" when it is first powered up"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: leds
+    label: The two LEDs
+    value: "Green is steady on AC power and flashes every 30 seconds on battery only. It flashes every second on the alarm that actually sensed the hazard (if it is not, another alarm on the line started it), every 2 seconds in Hush, and once every 16 seconds for alarm memory. Red flashes with every alarm, low-battery chirp and error chirp. There is no amber LED"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: peak-memory
+    label: Peak level memory
+    value: "After a CO alarm or any reading of 100 ppm or more, pressing Test/Reset makes it say \"Caution, carbon monoxide previously detected\". After a smoke alarm it gives three rapid beeps and no voice. Pressing the button again or cutting power clears the memory"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: hush
+    label: Hush for cooking smoke
+    value: "The guide says Hush desensitizes the smoke sensor for about 10 minutes; the data sheet's specification says about 8 minutes. Dense smoke overrides Hush either way, and the product page notes smoke must already be present before Hush works"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: co-response
+    label: CO response times
+    value: "60 to 240 minutes at 70 ppm, 10 to 50 minutes at 150 ppm, and 4 to 15 minutes at 400 ppm. The data sheet says it will not alarm below 30 ppm, and the guide suggests people with medical conditions consider devices that signal below 30 ppm. After a CO reset it will sound again within 6 minutes if 70 ppm or more is still there (product page)"
+    source_url: https://brand.kidde.com/m/7bce7d8a5b57f60a/original/PDS_KN-COPE-IC.pdf
+    source_title: "Kidde — KN-COPE-I (part 21007624) Product Data Sheet, rev. 5-2010 (PDF)"
+    checked: "2026-12-03"
+  - id: date-location
+    label: Where the date is
+    value: "The guide's hotline box says both the model number and the date of manufacture are on the back of the alarm. A label on the side has a \"Replace by\" space; the guide says to write in a date ten years after first power-up"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: lifespan-guide
+    label: When to replace (2021 user guide)
+    value: "Ten years after first power-up it chirps twice every 30 seconds. Pressing Test/Reset silences that end-of-life chirp for two days at a time, but only during the first 30 days; after that it cannot be hushed and the guide says to replace it immediately. The guide's features list describes the same signal as a single chirp every 30 seconds, which is also how the guide describes a malfunction, so the double chirp is the one to go by"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: lifespan-older
+    label: Where the data sheet and product page differ
+    value: "The 2010 data sheet and the product page's feature list say the end-of-life chirp (twice every 30 seconds) starts seven years after first power, not ten. The product page also says a CO alarm made before 2013 does not have a 10-year life. Kidde does not reconcile these; read the date of manufacture on the back, and if it is before 2013 plan on seven years"
+    source_url: https://www.kidde.com/products/combo-alarms/firex-photoelectric-combo-alarm
+    source_title: "Kidde — Firex AC Hardwired Combination Carbon Monoxide & Photoelectric Smoke Alarm KN-COPE-IC (product page)"
+    checked: "2026-12-03"
+  - id: interconnect
+    label: Interconnect limits
+    value: "Up to 24 Kidde devices on one line, within the NFPA cap of 18 alarms of which 12 may be smoke alarms; this combo counts as a smoke alarm. Up to 6 remote signaling devices (such as strobes) or relay modules can be added on top. All units on one continuous, non-switched circuit that is not GFCI-protected, at most 1,000 feet of wire from first to last unit, and interconnect wiring of 10 ohms or less. It is not compatible with Kidde CO relays or strobes made before November 1, 2011"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: compatible
+    label: Alarms it can share a line with
+    value: "The guide approves only Kidde, Nighthawk, Kidde/Fyrnetics and Kidde/FireX products and says it is not approved with any other brand. Its list includes the 1235, 1275, 1276, 1285, i12020, i12040, i12060, i4618, PE120, P12040, Pi2000, Pi2010 and i12010S smoke alarms, the KN-COB-IC, KN-COP-IC and KN-COPF-I CO alarms, the KN-COSM-I, KN-COSM-IB and i12010SCO combos, the HD135F heat alarm, SM120X and CO120X relays and SL177i/SLED177i strobes. Smoke and heat alarms on the line pass smoke alarms only, not CO"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: detect-list
+    label: On a newer DETECT line
+    value: "The current DETECT user guide lists KN-COPE-I among the models that pass both remote smoke and remote CO alarms, alongside the 30CUAR, 30CUAR-V and 30CUA10. Kidde's general interconnect article, by contrast, lists the Firex KN-COP-IC and KN-COB-IC but not the KN-COPE-IC; it does not say the combo is excluded"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide, lists KN-COPE-I (PDF)"
+    checked: "2026-12-03"
+  - id: self-test
+    label: Weekly test
+    value: "The guide says weekly testing is required. A good test plays beeps, \"Fire! Fire!\", two more sets of beeps, \"Warning! Carbon Monoxide!\" and four short beeps. It also says to vacuum or blow out the vents monthly and to replace the alarm if cleaning does not fix it"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: nfpa-testing
+    label: NFPA on testing smoke alarms
+    value: "NFPA says to test smoke alarms at least once a month (looser than Kidde's weekly), to follow the maker's instructions, and that interconnected alarms should all come from the same manufacturer"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-03"
+  - id: nfpa-co
+    label: NFPA on CO alarms
+    value: "NFPA says to put CO alarms in a central spot outside each sleeping area and on every level, to interconnect them, to test them at least monthly, and to replace them as the maker instructs"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide
+    source_title: "NFPA — Carbon monoxide safety"
+    checked: "2026-12-03"
+  - id: where-not
+    label: Where not to put it
+    value: "Not in garages, kitchens, furnace rooms or bathrooms, at least 5 feet from any fuel-burning or cooking appliance, at least 3 feet from kitchen or bathroom doors, supply ducts and fans, and not in RVs or boats. The guide also rules out spots below 40 or above 100 degrees F"
+    source_url: https://brand.kidde.com/m/1c77d9bc56e5f198/original/UG_KN-COPE-IC.pdf
+    source_title: "Kidde — User Guide for Model KN-COPE-IC, P/N 2540-7201-04 Rev. A (PDF)"
+    checked: "2026-12-03"
+  - id: size
+    label: Size, sound and humidity
+    value: "5.79 inches across, 1.85 inches deep, 0.7 lb, 85 dB at 10 feet, 40 to 100 degrees F. Humidity limits differ: the spec table and product page say 5 to 95%, the data sheet's written specification says 5 to 85%, and the guide says not to install below 10% or above 95%. Mounts on a single-gang box up to a 4-inch octagon box"
+    source_url: https://brand.kidde.com/m/7bce7d8a5b57f60a/original/PDS_KN-COPE-IC.pdf
+    source_title: "Kidde — KN-COPE-I (part 21007624) Product Data Sheet, rev. 5-2010 (PDF)"
+    checked: "2026-12-03"
+  - id: warranty
+    label: Warranty
+    value: "The product page and the 2021 guide give a 10-year limited warranty (the guide excludes the battery). The 2010 data sheet says 7 years. Removing the front cover voids it"
+    source_url: https://www.kidde.com/products/combo-alarms/firex-photoelectric-combo-alarm
+    source_title: "Kidde — Firex AC Hardwired Combination Carbon Monoxide & Photoelectric Smoke Alarm KN-COPE-IC (product page)"
+    checked: "2026-12-03"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The KN-COPE-IC product page lists the 30CUAR-V under \"Upgrade to\". The page was still live and showed no discontinued notice when we checked; the guide and data sheet name no successor"
+    source_url: https://www.kidde.com/products/combo-alarms/firex-photoelectric-combo-alarm
+    source_title: "Kidde — Firex AC Hardwired Combination Carbon Monoxide & Photoelectric Smoke Alarm KN-COPE-IC (product page)"
+    checked: "2026-12-03"
+  - id: upgrade-differences
+    label: How the 30CUAR-V differs
+    value: "Like the KN-COPE-IC it is a 120 V alarm with a photoelectric smoke sensor, an electrochemical CO sensor and voice alerts, but its backup is two AA batteries instead of one 9V. Its data sheet says to change those batteries every 6 months or at the low-battery chirp. See the 30CUAR-V page for its own chirps and limits"
+    source_url: https://brand.kidde.com/m/96e80f2109b7392/original/PDS_30CUAR-V.pdf
+    source_title: "Kidde — DETECT Series Model 30CUAR-V Product Data Sheet (PDF)"
+    checked: "2026-12-03"
+  - id: adapter
+    label: Wiring adapter
+    value: "Kidde's 20-9003 quick-connect adapter page lists KN-COPE-I among the harnesses it lets a new Kidde alarm plug into without rewiring. The KN-COPE-IC pages themselves name no adapter"
+    source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-hardwired-smoke-carbon-monoxide-alarms
+    source_title: "Kidde — Quick Connect Adapter 20-9003 (product page)"
+    checked: "2026-12-03"
+  - id: firex-note
+    label: Kidde's note to Firex owners
+    value: "Kidde's interconnect article says Kidde bought the maker of Firex products in 2009, that Invensys Controls no longer makes or supports them, and that Firex products should be replaced with a current Kidde model. It does not name the KN-COPE-IC specifically"
+    source_url: https://www.kidde.com/support/smoke-alarms/kidde-interconnectivity
+    source_title: "Kidde — What Other Products Will Kidde Alarms Interconnect With?"
+    checked: "2026-12-03"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site returned HTTP 403 during this check and we read no CPSC notice for the KN-COPE-IC, so this page states no recall status"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-03"
+related: [kidde-30cuar-v, kidde-30cuar, kidde-kn-cop-ic, kidde-kn-cob-ic, kidde-kn-cosm-iba, kidde-20-9003]

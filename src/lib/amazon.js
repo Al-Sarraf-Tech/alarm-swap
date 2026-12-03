@@ -56,6 +56,7 @@ const pages = {
   "kidde-i12060": ["kidde-20-9003"],
   "kidde-kn-cob-ic": ["kidde-kn-cob-ic"],
   "kidde-kn-cop-ic": ["kidde-kn-cop-ic"],
+  "kidde-kn-cope-ic": ["kidde-30cuar-v", "kidde-20-9003"],
   "kidde-kn-cosm-iba": ["kidde-30cuar", "kidde-20-9003"],
   "kidde-p4010acs": ["kidde-20sa10", "kidde-20sa10-v"],
   "kidde-p4010acsco": ["kidde-30cua10"],
