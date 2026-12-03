@@ -1,0 +1,194 @@
+slug: kidde-p4010acs
+brand: Kidde
+model: P4010ACS
+aliases: []
+kind: Hardwired smoke alarm (sealed 10-year battery, voice)
+title: "Kidde P4010ACS: voice hardwired smoke alarm, expiry and what replaces it"
+description: "Kidde P4010ACS: discontinued 120 V photoelectric smoke alarm with voice and a sealed 10-year battery. Date code, chirps, interconnect, and the 20SA10 upgrade."
+published: "2026-12-02"
+summary: >-
+  The P4010ACS is a discontinued Kidde 120 V smoke alarm with a photoelectric
+  sensor, a sealed lithium backup battery that is never changed, and spoken
+  alerts such as "Fire!" and "Replace alarm". Kidde says to replace it ten years
+  from the date code on its back; at end of life it chirps twice every 30
+  seconds. Kidde's product page points to the DETECT 20SA10 as the upgrade,
+  which its own pages do not describe as having voice alerts. The talking
+  DETECT model, the 20SA10-V, exists but Kidde does not name it as this
+  alarm's replacement.
+facts:
+  - id: status
+    label: Status
+    value: "Discontinued. Kidde's product page carries a \"This product has been Discontinued\" banner and an \"Upgrade to\" box"
+    source_url: https://www.kidde.com/products/smoke-alarms/ac-hardwired-photoelectric-smoke-alarm
+    source_title: "Kidde — AC Hardwired Photoelectric Smoke Alarm P4010ACS (product page)"
+    checked: "2026-12-02"
+  - id: sensor
+    label: Sensor type
+    value: "Photoelectric smoke sensor only. The user guide says it is not a CO alarm, but it will pass along a CO alarm signal, with the \"Warning! Carbon Monoxide\" voice message, from an interconnected CO or smoke/CO alarm"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, 53 mA maximum, through a plug-in quick connector, with a sealed lithium backup battery. The data sheet says the battery is sealed in to prevent removal or tampering, and the guide says nothing needs installing or replacing for the life of the alarm"
+    source_url: https://brand.kidde.com/m/1141b24722902c7b/original/PDS_P4010ACS.pdf
+    source_title: "Kidde — Model P4010ACS Product Data Sheet (PDF, rev. 11-2017)"
+    checked: "2026-12-02"
+  - id: battery-activation
+    label: Backup battery activation
+    value: "The backup battery switches on when the alarm is twisted onto its mounting bracket, and Kidde calls this a one-time step: once on, it stays on even if the alarm is taken down, until you deliberately discharge it. If AC power is on before the alarm is mounted, it gives low-battery trouble chirps, so the guide says to mount it soon after power is applied"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: full-life
+    label: Keeping the 10-year life
+    value: "The guide says AC power has to stay connected to get the full ten years of battery and unit life, and that constant very high or low humidity or temperature may shorten the battery's life"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: date-location
+    label: Where the date is
+    value: "The guide's support box asks for the date code \"on back\" of the alarm. A label on the side has spaces for the install date and a replace-by date, which the guide says to fill in before mounting"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: ten-years-from-what
+    label: Ten years from what?
+    value: "The same guide gives two starting points. Its front page says Kidde and NFPA recommend replacing the alarm ten years from the date code on the back; its introduction says the alarm itself starts End of Unit Life ten years after it was installed, and that the replace-by date is ten years from first power-up. If the alarm sat in a box before it was installed, the date code is the earlier, safer date to go by"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: end-of-life
+    label: End-of-life signal
+    value: "Two chirps every 30 seconds. For the first 5 minutes it also says \"Replace alarm, press button to temporarily silence\" every 30 seconds. Pressing Test/Hush silences the chirps for 24 hours and it says \"Temporarily Silenced\"; seven days after the chirps begin they can no longer be silenced"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: low-battery
+    label: Low-battery signal
+    value: "One chirp every 60 seconds, with the voice saying \"Replace alarm\" every 30 seconds for the first 5 minutes. Low-battery chirps cannot be silenced. Because the battery is sealed, the guide's only fix is to discharge and replace the whole alarm, within 7 days of the first warning"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: two-signals
+    label: One chirp or two
+    value: "Both signals ask you to \"Replace alarm\", so the chirp count is what tells them apart: one chirp a minute is a low battery, two chirps every 30 seconds is end of life. A fault is a single chirp every 30 seconds with the message \"Error, see trouble shooting guide\"; the guide says to press Test/Hush once to try a reset and to clean the alarm. The guide's trouble table shows an amber LED blinking every 5 seconds alongside these trouble signals"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: night-delay
+    label: Why it may wait until morning to chirp
+    value: "An ambient light sensor tries to learn a day/night cycle and holds low-battery and end-of-life chirps until daytime. If the alarm sits somewhere always dark or always lit, it cannot learn the cycle and the chirps are not delayed. In the dark the green LED ring fades out and blinks about once a minute instead"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: voice-alarm
+    label: What it says in an alarm
+    value: "Smoke: three long beeps, \"Fire!\", a 1.5-second pause, then repeat, with the red LED blinking along. Relayed CO from another alarm: four quick beeps and \"Warning! Carbon Monoxide\" every 5 seconds. The horn is rated 85 dB at 10 feet"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: hush-guide
+    label: Hush length (user guide)
+    value: "Pressing the button on the alarm that started the alarm (its green LED flashes once a second) silences it and the interconnected alarms for 8 to 10 minutes, and it says \"Hush Mode Activated\". Dense smoke overrides Hush, and it says \"Too Much Smoke, Alarm cannot be Hushed\". Pressing a smoke alarm's button does not silence an interconnected CO alarm"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: hush-sheet
+    label: Where the data sheet differs on Hush
+    value: "The data sheet says Hush silences nuisance alarms for \"up to 10 minutes\", without the guide's 8-minute lower end. The two do not contradict each other on the maximum; the guide is the more specific of the two"
+    source_url: https://brand.kidde.com/m/1141b24722902c7b/original/PDS_P4010ACS.pdf
+    source_title: "Kidde — Model P4010ACS Product Data Sheet (PDF, rev. 11-2017)"
+    checked: "2026-12-02"
+  - id: interconnect-limits
+    label: Interconnect limits
+    value: "Up to 24 Kidde devices on one hardwired system, all on a single non-switched circuit that is not GFCI-protected. The guide says to stay within NFPA's limit of 12 smoke alarms or 18 alarms in total, with up to 6 more remote signaling devices or relay modules, and a maximum of 1000 feet of wire between the first and last unit"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: interconnect-models
+    label: Models it can be wired with (its own guide)
+    value: "The P4010ACS guide's interconnect list includes older Kidde and Firex models such as the 1275, i12010S, i12040, i12060, i4618AC, Pi2010 and KN-COSM-IBA, plus the P4010ACSCO, the SM120X and CO120X relay modules and the HD135F heat alarm. It was printed before the DETECT range and does not list the 20SA10 or 20SA10-V"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: interconnect-detect
+    label: Can it share a line with DETECT alarms?
+    value: "The current DETECT user guide lists the P4010ACS among the models that can share its standard AC interconnect, in the group that passes both remote smoke and remote CO alarms"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide (PDF)"
+    checked: "2026-12-02"
+  - id: connector
+    label: Plug
+    value: "The P4010ACS guide shows both the quick connector shipped with the alarm and an \"existing Kidde AC connector\" and says either one can be used with this model. It does not say which older Kidde plugs count as the existing connector"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: testing
+    label: Testing (Kidde)
+    value: "Kidde says to test it once a week. The test runs a spoken countdown (\"Testing, this is very loud...\"), sounds the alarm, then says \"Test Complete\"; pressing the button again before the countdown ends cancels it. The guide also says to clean it at least once a year with compressed air or a vacuum, and to use only a water-dampened cloth outside"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: nfpa-testing
+    label: NFPA on testing
+    value: "NFPA's general advice is to test smoke alarms at least once a month, which is looser than Kidde's weekly schedule for this model, and to use alarms from the same manufacturer when they are interconnected"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-02"
+  - id: disposal
+    label: Before you throw it away
+    value: "Twist it off the bracket, unplug the AC harness, break the marked tab with a screwdriver, then turn the red slotted arrow to the Permanently Disable Alarm / Discharge Battery position. This stops the chirps and drains the lithium battery. Kidde warns that it is permanent, the alarm will no longer detect smoke, and skipping it may leave a lithium battery fire hazard"
+    source_url: https://brand.kidde.com/m/7448dc3764f93df8/original/UG_P4010ACS_EN.pdf
+    source_title: "Kidde — Intelligent Smoke Alarm User Guide, Model P4010ACS (PDF, P/N 1317-7201-02 Rev A)"
+    checked: "2026-12-02"
+  - id: size
+    label: Size and packaging
+    value: "5.59 inches across, 1.91 inches deep, about 0.6 lb, rated for 40 to 100 degrees F and up to 95% humidity. The data sheet's ordering table lists it in a 4-pack (ordering number 21027537) and says it was not sold as a single unit"
+    source_url: https://brand.kidde.com/m/1141b24722902c7b/original/PDS_P4010ACS.pdf
+    source_title: "Kidde — Model P4010ACS Product Data Sheet (PDF, rev. 11-2017)"
+    checked: "2026-12-02"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The DETECT 20SA10, a hardwired photoelectric smoke alarm with a sealed 10-year backup battery, shown under \"Upgrade to\" on the P4010ACS product page"
+    source_url: https://www.kidde.com/products/smoke-alarms/ac-hardwired-photoelectric-smoke-alarm
+    source_title: "Kidde — AC Hardwired Photoelectric Smoke Alarm P4010ACS (product page)"
+    checked: "2026-12-02"
+  - id: replacement-notes
+    label: How the 20SA10 compares
+    value: "Like the P4010ACS it is a 120 V photoelectric alarm with a sealed backup battery, a plug-in quick connector and room for up to 24 Kidde devices on one line. Kidde's 20SA10 page and data sheet do not mention voice alerts, and its product page lists Voice Alerts as a separate option, so don't expect the 20SA10 to talk the way the P4010ACS did"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-hardwired-with-10-year-backup-battery
+    source_title: "Kidde — Smoke Alarm, Hardwired with 10-Year Backup Battery 20SA10 (product page)"
+    checked: "2026-12-02"
+  - id: replacement-signals
+    label: Signals change too
+    value: "The DETECT guide gives DETECT models an end-of-life signal of two chirps and two amber blinks every 60 seconds, not the P4010ACS's two chirps every 30 seconds. Read the new alarm's guide rather than going by the old one"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide (PDF)"
+    checked: "2026-12-02"
+  - id: voice-option
+    label: If you want to keep voice alerts
+    value: "The same DETECT guide covers a 20SA10-V, the 20SA10 with voice alerts and a sealed battery. Kidde's P4010ACS page names only the 20SA10, so the 20SA10-V is our pointer to a talking option, not Kidde's named replacement"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide (PDF)"
+    checked: "2026-12-02"
+  - id: adapter
+    label: Wiring adapter
+    value: "Neither the P4010ACS page nor the 20SA10 page names an adapter for this swap. The DETECT guide shows the new alarm wired through the quick connector harness that ships with it. If the old harness does not fit, see the Kidde 20-9003 adapter page and check the exact old and new model pair against Kidde's list before buying one"
+    source_url: https://brand.kidde.com/m/26fc4db04c08b156/original/PDS_20SA10.pdf
+    source_title: "Kidde — DETECT 20SA10 Product Data Sheet (PDF)"
+    checked: "2026-12-02"
+  - id: trusense-notice
+    label: Kidde's TruSense recall notice
+    value: "Kidde's TruSense recall notice (May 6, 2021, with CPSC) covers the TruSense 2040, 2050, 2060 and 2070 lines bought May 2019 through September 2020, identified by a TRUSENSE logo and/or \"Amber = Fault\" text on the alarm. It does not list the P4010ACS by name, and the P4010ACS pages do not mention TruSense. Check your own alarm's face for those markings"
+    source_url: https://www.kidde.com/product-safety-notices-trusense
+    source_title: "Kidde — TruSense Safety Recall Notice"
+    checked: "2026-12-02"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us when we checked, and we read no CPSC notice naming the P4010ACS, so this page states no recall status for it"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-02"
+related: [kidde-20sa10, kidde-20sa10-v, kidde-p4010acsco, kidde-20-9003, kidde-20sar, kidde-i12010s]

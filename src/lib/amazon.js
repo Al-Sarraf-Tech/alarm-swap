@@ -57,6 +57,7 @@ const pages = {
   "kidde-kn-cob-ic": ["kidde-kn-cob-ic"],
   "kidde-kn-cop-ic": ["kidde-kn-cop-ic"],
   "kidde-kn-cosm-iba": ["kidde-30cuar", "kidde-20-9003"],
+  "kidde-p4010acs": ["kidde-20sa10", "kidde-20sa10-v"],
   "kidde-p4010acsco": ["kidde-30cua10"],
   "kidde-20sa10-vs-20sar-vs-30cua10": ["kidde-20sa10", "kidde-20sar", "kidde-30cua10"],
   "old-smoke-alarm-plug-fit": ["kidde-20-9003", "kidde-ka-b3", "first-alert-adk-12", "first-alert-adf"],
