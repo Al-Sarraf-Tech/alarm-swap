@@ -21,6 +21,7 @@ const asins = {
 const extras = {
   "kidde-ka-b3": { brand: "Kidde", model: "KA-B3" },
   "first-alert-sc2-w10": { brand: "First Alert", model: "SC2-W10" },
+  "kidde-hd135f": { brand: "Kidde", model: "HD135F" },
 };
 
 // One entry per recommended model. A model that is only the subject of a
@@ -66,6 +67,7 @@ const pages = {
   "firex-i4618ac-replacement": ["kidde-20sar", "kidde-20-9003", "first-alert-adf"],
   "mix-brands-interconnected-alarms": ["kidde-20-9003", "kidde-ka-b3"],
   "which-kidde-adapter-20-9003-ka-f2-ka-b2-ka-b3": ["kidde-20-9003", "kidde-ka-b3"],
+  "heat-alarm-vs-smoke-alarm": ["kidde-hd135f"],
   "combo-smoke-co-vs-separate-co-alarm": ["kidde-30cua10", "kidde-kn-cob-ic", "first-alert-smico100-ac"],
 };
 

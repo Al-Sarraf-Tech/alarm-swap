@@ -1,0 +1,268 @@
+# Sources (all opened 2026-12-03): Kidde "How to Choose a Heat Alarm" support
+# article, Kidde HD135 heat alarm product page, Kidde PDS_HD135F data sheet
+# (©2025), Kidde UG_KL_HD135F user's guide (820-0917-EN Rev. D / 1000-7211-01),
+# USFA "Heat Alarms" page, NFPA smoke-alarm information page and NFPA
+# "Installing and maintaining smoke alarms" page. Neither NFPA page mentions heat
+# alarms. firstalert.com returned 403 during this run, so no First Alert heat
+# alarm facts were added. CPSC returned 403, so it is linked only as the place
+# to check.
+slug: heat-alarm-vs-smoke-alarm
+title: "Heat alarm vs smoke alarm: when is a heat alarm used instead of, or with, a smoke alarm?"
+short_title: "Heat alarm vs smoke alarm"
+description: "What Kidde and USFA say about heat alarms: garages and attics, why they never replace smoke alarms, the 135°F vs 175-250°F rating conflict, and interconnect limits."
+published: "2026-12-03"
+intro: >-
+  A heat alarm sounds when the air around it gets hot; a smoke alarm sounds
+  when it senses smoke. Kidde and the U.S. Fire Administration (USFA) both
+  point to the garage as the usual place for a heat alarm, and Kidde's own
+  manual says a heat alarm is only a supplement to smoke alarms, never a
+  substitute. This page lines up what those sources say, read on the date
+  shown, including one place where they disagree: the temperature rating.
+  It is not wiring advice.
+related_guides:
+  - hardwired-smoke-co-alarm-placement
+  - ionization-vs-photoelectric-vs-dual-sensor-smoke-alarms
+  - combo-smoke-co-vs-separate-co-alarm
+  - mix-brands-interconnected-alarms
+sections:
+  - heading: "The short answer"
+    body: >-
+      Use a heat alarm where a smoke alarm would misbehave, such as an
+      attached garage, and keep smoke alarms everywhere they are needed.
+      Neither source treats a heat alarm as a way to skip a smoke alarm.
+    facts:
+      - id: usfa-what
+        value: "USFA says heat alarms react to high temperatures rather than to smoke or fire, calls them ideal for garages, and describes them as one more part of a home fire safety plan."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/heat-alarms/
+        source_title: "USFA — Heat Alarms"
+        checked: "2026-12-03"
+      - id: kidde-choice-what
+        value: "Kidde's heat-alarm article says heat alarms are made to go off at a set temperature, and recommends its HD135F for most uses in homes and attached garages."
+        source_url: https://www.kidde.com/support/safety-accessories/heat-alarm-choice
+        source_title: "Kidde — How to Choose a Heat Alarm"
+        checked: "2026-12-03"
+      - id: kidde-not-life-safety
+        value: "The HD135F user's guide warns that the heat alarm is not designed to protect life safety against fire and smoke, and that where life safety matters it should only add to a smoke alarm installation."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: kidde-pds-supplement
+        value: "The HD135F data sheet repeats the point in a note: heat alarms should be used only as a supplement to smoke alarms where life safety is an issue."
+        source_url: https://brand.kidde.com/m/3918917a9e5c5855/original/PDS_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm Product Data Sheet (PDF)"
+        checked: "2026-12-03"
+  - heading: "Why a heat alarm can't stand in for a smoke alarm"
+    body: >-
+      The manual is blunt about what a heat alarm misses.
+    facts:
+      - id: kidde-limits-smolder
+        value: "Kidde's guide says toxic gases, smoke and heat can reach dangerous levels in most fires before a heat alarm reacts, that a slow, smoky, low-heat fire may not set it off, and that the alarm does not detect smoke, gases or flames."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: kidde-limits-reach
+        value: "The guide adds that a heat alarm only works if the heat reaches it, so a fire in a wall, chimney or roof, behind a closed door or on another floor may not be sensed."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: kidde-smoke-everywhere
+        value: "For the most protection, the guide says smoke alarms should be in each sleeping area on every level and interconnected with each other and with the heat alarms."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: nfpa-smoke-where
+        value: "NFPA's own placement advice is for smoke alarms: inside each bedroom, outside each sleeping area and on every level, including the basement. The NFPA smoke-alarm pages we read do not mention heat alarms at all."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+        source_title: "NFPA — Installing and maintaining smoke alarms"
+        checked: "2026-12-03"
+  - heading: "Garages, kitchens and attics"
+    body: >-
+      These are the spots where the sources discuss heat alarms, or say a
+      smoke alarm is a poor fit.
+    facts:
+      - id: usfa-garage-smoke
+        value: "USFA says smoke alarms are not required in garages and are not designed for them; in a garage they can go off from temperature and humidity swings, dust, fumes and insects, which heat alarms are built to ignore."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/heat-alarms/
+        source_title: "USFA — Heat Alarms"
+        checked: "2026-12-03"
+      - id: kidde-nfpa-areas
+        value: "In its NFPA section, the HD135F guide says putting smoke alarms in a kitchen, an attic (finished or not) or a garage is normally not recommended because those spaces sometimes have conditions that cause improper operation."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: kidde-calif-list
+        value: "The same guide prints a California State Fire Marshal caution that lists heat or smoke alarms for rooms including kitchens, attics, furnace rooms, basements and attached garages, with a smoke alarm in each separate sleeping area."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: nfpa-kitchen
+        value: "NFPA does not suggest a heat alarm for the kitchen on the pages we read; it says to keep smoke alarms at least 10 feet (3 meters) from a cooking appliance to cut down on cooking false alarms."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+        source_title: "NFPA — Installing and maintaining smoke alarms"
+        checked: "2026-12-03"
+      - id: kidde-attic
+        value: "Kidde's article says that if your local code requires heat detection in an attic, you need a spot-type heat detector. It does not name a model for that, and it does not say the HD135F is suitable for attics."
+        source_url: https://www.kidde.com/support/safety-accessories/heat-alarm-choice
+        source_title: "Kidde — How to Choose a Heat Alarm"
+        checked: "2026-12-03"
+      - id: kidde-ambient-limit
+        value: "The HD135F guide lists a maximum ceiling ambient temperature of 100°F and says not to install it where the temperature may drop below -20°F or rise above 100°F."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+  - heading: "Sources disagree: what temperature rating?"
+    body: >-
+      This is the main conflict on the page. USFA's advice and Kidde's
+      recommended garage model do not line up, and neither source explains
+      the gap. We show both rather than pick one; ask your local fire
+      marshal or the maker if it matters for your garage.
+    facts:
+      - id: usfa-rating
+        value: "USFA says to buy a heat alarm rated for 175 to 250°F. It explains that lower-rated alarms may go off because garages can get hotter than 100°F, and higher-rated ones may sound too late."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/heat-alarms/
+        source_title: "USFA — Heat Alarms"
+        checked: "2026-12-03"
+      - id: kidde-135
+        value: "Kidde's HD135F is a fixed 135°F alarm: the product page and data sheet say it sounds above 135°F, and the guide says it keeps sounding until the temperature falls back below 135°F. That is below USFA's 175-250°F range, yet Kidde's article recommends it for homes and attached garages."
+        source_url: https://brand.kidde.com/m/3918917a9e5c5855/original/PDS_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm Product Data Sheet (PDF)"
+        checked: "2026-12-03"
+      - id: kidde-no-higher
+        value: "On the Kidde pages we read, no higher-temperature heat alarm is offered, and Kidde does not comment on USFA's range."
+        source_url: https://www.kidde.com/support/safety-accessories/heat-alarm-choice
+        source_title: "Kidde — How to Choose a Heat Alarm"
+        checked: "2026-12-03"
+  - heading: "What Kidde prints for its HD135 / HD135F"
+    body: >-
+      The product page title uses HD135; the data sheet and user's guide
+      use HD135F. Both numbers appear on the same product page.
+    rows:
+      - brand: Kidde
+        facts:
+          - id: hd135-names
+            label: "Model number"
+            value: "The product page heading and spec table say HD135, while its description text, the data sheet and the user's guide all say HD135F."
+            source_url: https://www.kidde.com/products/safety-accessories/heat-alarm
+            source_title: "Kidde — 120VAC Wire In Heat Alarm HD135 (product page)"
+            checked: "2026-12-03"
+          - id: hd135-power
+            label: "Power"
+            value: "120 V AC, 60 Hz, with a 9V backup battery. The guide says a 9V carbon battery is used, that alkaline or lithium may also be used from its approved list, and that a fresh one should last about a year."
+            source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+            source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+            checked: "2026-12-03"
+          - id: hd135-low-batt
+            label: "Low battery"
+            value: "The guide says it chirps about every 30-40 seconds for at least seven days when the battery is low or missing."
+            source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+            source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+            checked: "2026-12-03"
+          - id: hd135-lights
+            label: "Lights"
+            value: "A steady green light means AC power; the red light blinks every 30-40 seconds in standby and about once a second in alarm. The guide's standby line calls it a smoke alarm, a leftover wording in a heat-alarm manual."
+            source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+            source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+            checked: "2026-12-03"
+          - id: hd135-replace
+            label: "Replace after"
+            value: "The guide says NFPA and Kidde recommend replacing it ten years from the date code, which is on the back of the alarm. The product page and data sheet do not state a replacement interval."
+            source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+            source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+            checked: "2026-12-03"
+          - id: hd135-warranty
+            label: "Warranty"
+            value: "5-year limited warranty (battery excluded), per the data sheet; the product page and guide also say five years."
+            source_url: https://brand.kidde.com/m/3918917a9e5c5855/original/PDS_HD135F.pdf
+            source_title: "Kidde — HD135F Heat Alarm Product Data Sheet (PDF)"
+            checked: "2026-12-03"
+          - id: hd135-coverage
+            label: "Coverage"
+            value: "The guide lists a UL recommended spacing of 50 feet, coverage of 2,500 sq ft and at most 25 feet from a wall, and notes that higher ceilings can slow its response."
+            source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+            source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+            checked: "2026-12-03"
+          - id: hd135-mount
+            label: "Mounting"
+            value: "Best spot per the guide: the ceiling at the center of the room, or at least 4 inches from a side wall; on a wall, the top edge 4 to 12 inches below the ceiling. Use an inside wall if the ceiling or outer wall runs much hotter or colder than the room. Avoid air ducts, ceiling fans and fluorescent lights."
+            source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+            source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+            checked: "2026-12-03"
+        models: []
+  - heading: "Can a heat alarm be on the same wire as my smoke alarms?"
+    body: >-
+      Yes, both sources say heat alarms can be interconnected, but only
+      with alarms the maker lists, and they count toward the interconnect
+      limit. Kidde's own documents word that limit differently.
+    facts:
+      - id: usfa-interconnect
+        value: "USFA says many heat alarms can tie into a home's alarm system so the smoke alarms sound when the heat alarm does, and advises buying one that is hardwired with battery backup and can interconnect with your smoke alarms."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/heat-alarms/
+        source_title: "USFA — Heat Alarms"
+        checked: "2026-12-03"
+      - id: kidde-only-kidde
+        value: "The HD135F guide says Kidde alarms can only be interconnected with other Kidde alarms and the brands and models it lists, and that mixing in unlisted equipment could cause nuisance alarms, failure to alarm or damage."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: kidde-limit-page
+        value: "Kidde's product page says up to 24 Kidde devices, of which 18 can be initiating devices (smoke, heat, CO and so on), plus up to 6 strobes or relay modules."
+        source_url: https://www.kidde.com/products/safety-accessories/heat-alarm
+        source_title: "Kidde — 120VAC Wire In Heat Alarm HD135 (product page)"
+        checked: "2026-12-03"
+      - id: kidde-limit-guide
+        value: "The data sheet and user's guide add a tighter cap the product page leaves out: no more than 12 smoke (or smoke/CO) alarms and 18 alarms in total, with up to 6 remote signaling devices or relay modules on top. So a heat alarm uses one of the 18 slots but not one of the 12 smoke slots."
+        source_url: https://brand.kidde.com/m/3918917a9e5c5855/original/PDS_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm Product Data Sheet (PDF)"
+        checked: "2026-12-03"
+      - id: kidde-1000ft
+        value: "The guide says all interconnected units must be on one circuit, the run from first to last unit can be at most 1,000 feet, and the circuit must not be switched or on a ground fault interrupter."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: kidde-first-alert-not-stated
+        value: "The HD135F guide describes itself as compatible with Kidde/Lifesaver alarms, and its model list holds Kidde-family model numbers only. It does not list any First Alert or BRK alarm."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+  - heading: "How often to test it"
+    body: >-
+      Kidde and NFPA give different test intervals; the stricter one is
+      Kidde's, and it is the one written for this device.
+    facts:
+      - id: kidde-weekly
+        value: "The HD135F guide says weekly testing is required: hold the test button for at least 5 seconds. Below 32°F the button may not trigger a test, and the guide says to warm the sensor with a hair dryer instead."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: nfpa-monthly
+        value: "NFPA says to test smoke alarms at least once a month with the test button. Its page is about smoke alarms and gives no interval for heat alarms."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+        source_title: "NFPA — Installing and maintaining smoke alarms"
+        checked: "2026-12-03"
+      - id: kidde-clean
+        value: "The guide says to clean the alarm at least once a year with compressed air or a vacuum around the temperature sensor, and to replace it if cleaning does not restore normal operation."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+  - heading: "Who should install it, and what about recalls?"
+    facts:
+      - id: usfa-electrician
+        value: "USFA says to have a hardwired heat alarm installed by a qualified electrician and to always follow the maker's instructions."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/heat-alarms/
+        source_title: "USFA — Heat Alarms"
+        checked: "2026-12-03"
+      - id: kidde-electrician
+        value: "Kidde's guide says all connections should be made by a qualified electrician under the National Electrical Code, NFPA 72 and local codes, and warns that square-wave or modified square-wave inverters (sometimes used off-grid) can damage the alarm."
+        source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+        source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+        checked: "2026-12-03"
+      - id: nfpa-electrician
+        value: "NFPA says only qualified electricians should install hardwired smoke alarms."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+        source_title: "NFPA — Smoke Alarm Information"
+        checked: "2026-12-03"
+      - id: cpsc-recalls
+        value: "Search CPSC's recall list for your exact model before buying or reusing an alarm. CPSC's site did not load for us on this check, so this page states no recall either way."
+        source_url: https://www.cpsc.gov/Recalls
+        source_title: "CPSC — Recalls & Product Safety Warnings"
+        checked: "2026-12-03"
