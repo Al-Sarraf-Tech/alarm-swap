@@ -1,0 +1,170 @@
+# Sources (all opened 2026-12-04): Kidde HD135 heat alarm product page, Kidde
+# PDS_HD135F data sheet (©2025), Kidde UG_KL_HD135F user's guide (820-0917-EN
+# Rev. D / 1000-7211-01), Kidde "How to Choose a Heat Alarm" article, Kidde
+# 20-9003 adapter user guide (©2026), Kidde UG_DETECT_5in_AC_EN user guide and
+# USFA "Heat Alarms" page. CPSC returned HTTP 403, so it is linked only as the
+# place to check. Not stated by Kidde: an end-of-life chirp, a discontinued
+# notice or a successor model.
+slug: kidde-hd135f
+brand: Kidde
+model: HD135F
+aliases: [HD135]
+kind: Hardwired heat alarm (135°F fixed, 9V backup)
+title: "Kidde HD135 / HD135F heat alarm: 9V battery, chirps, expiry and what replaces it"
+description: "Kidde HD135F (HD135) 120 V heat alarm: 135°F fixed sensor, 9V backup, low-battery chirp, 10-year date code, interconnect limits and what Kidde names as a replacement."
+published: "2026-12-04"
+summary: >-
+  The HD135F is Kidde's wired-in heat alarm: it runs on 120 V house power
+  with a 9V backup battery and sounds when the air around it passes 135°F.
+  It does not sense smoke, and Kidde's manual says it is only a supplement
+  to smoke alarms. Kidde's product page heads it HD135 while the data sheet
+  and guide say HD135F. The guide says to replace it ten years from the date
+  code on its back. It is still listed as a current product, and Kidde names
+  no successor.
+facts:
+  - id: model-numbers
+    label: HD135 or HD135F?
+    value: "Kidde's product page heading and its spec table say HD135, but the description on that same page, the data sheet and the user's guide all say HD135F. Kidde does not explain the two numbers; they appear to describe the same 120 V heat alarm with a 9V backup"
+    source_url: https://www.kidde.com/products/safety-accessories/heat-alarm
+    source_title: "Kidde — 120VAC Wire In with 9V Battery Back Up Heat Alarm HD135 (product page)"
+    checked: "2026-12-04"
+  - id: sensor
+    label: Sensor
+    value: "Heat only, with a fixed 135°F rating. The guide says the horn sounds once the air passes roughly 135°F and keeps sounding until it cools back below that. It does not detect smoke, gas or flames"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: supplement
+    label: Not a smoke alarm substitute
+    value: "Both the data sheet and the guide say heat alarms are not designed to protect life safety from fire and smoke and should only supplement smoke alarms. The guide adds that toxic gases and smoke can build up before a heat alarm reacts, and that smoke alarms should be on every level and interconnected with the heat alarms"
+    source_url: https://brand.kidde.com/m/3918917a9e5c5855/original/PDS_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm Product Data Sheet (PDF)"
+    checked: "2026-12-04"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, with a 9V backup battery that the data sheet says is included. The guide gives 80 mA maximum per alarm and says it must be on a non-switched circuit that is not GFCI-protected, and not on power from a square-wave or modified square-wave inverter"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: battery
+    label: Backup battery
+    value: "The guide says it uses a 9V carbon backup battery, that alkaline or lithium 9V batteries can also be used, and that a fresh battery should last about a year. It approves only listed batteries: carbon-zinc Eveready 216 or 1222 and Gold Peak 1604P or 1604S; alkaline Energizer 522, Duracell MN1604 or MX1604, Gold Peak 1604A and several Panasonic 6AM6 / 6LR61 types; lithium Ultralife U9VL-J"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: battery-access
+    label: Changing the battery
+    value: "The cover is sealed. Pull the tamper pin first if it was used (the guide suggests long-nose pliers), twist the alarm toward OFF to free it from the trim ring, squeeze the side arms to unplug the power connector, then open the battery door. A finger in the compartment stops the door from closing, and the alarm from going back on its ring, if no battery is in place"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: low-battery
+    label: Low-battery chirp
+    value: "A chirp about every 30 to 40 seconds, for at least seven days, means the battery is low or missing. Replace it when you hear that"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: lights
+    label: Lights
+    value: "Green stays on while house power is present. Red blinks once every 30 to 40 seconds in normal standby and about once a second during an alarm. On an interconnected line only the alarm that started the alarm (or is being tested) blinks red quickly; the others just sound"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: test
+    label: Testing
+    value: "Hold the test button for at least 5 seconds; it checks the circuit, horn and battery. Below 32°F the button may not trigger a test, and the guide says to warm the sensor with a hair dryer held about a foot away instead. The guide asks for a weekly test"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: date-code
+    label: Date code and replacement age
+    value: "The model number and date code are on the back of the alarm. The guide says Kidde and NFPA recommend replacing it ten years from that date code"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: end-of-life
+    label: End-of-life signal
+    value: "Not stated by the maker. The guide, data sheet and product page describe no end-of-life chirp or light, so go by the ten-year date code"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: environment
+    label: Where it can go
+    value: "Rated for -20°F to 100°F and 5% to 95% relative humidity, non-condensing. The guide says not to use it where room temperature goes over 100°F, and to keep it away from air ducts, ceiling fans and fluorescent lights"
+    source_url: https://brand.kidde.com/m/3918917a9e5c5855/original/PDS_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm Product Data Sheet (PDF)"
+    checked: "2026-12-04"
+  - id: kidde-use
+    label: What Kidde recommends it for
+    value: "Kidde's heat-alarm article says the HD135F can be used for most applications in homes and attached garages. If local code calls for heat detection in an attic, the article says to use a spot-type heat detector instead; it does not name one"
+    source_url: https://www.kidde.com/support/safety-accessories/heat-alarm-choice
+    source_title: "Kidde — How to Choose a Heat Alarm"
+    checked: "2026-12-04"
+  - id: usfa-rating
+    label: Where USFA differs
+    value: "USFA's heat-alarm page tells people to buy a garage heat alarm rated between 175°F and 250°F, warning that lower-rated alarms can sound when a garage climbs above 100°F. The HD135F is rated 135°F, yet Kidde recommends it for attached garages and limits it to 100°F ambient. Neither source comments on the other; ask your local fire marshal or electrician which fits your garage"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/heat-alarms/
+    source_title: "USFA — Heat Alarms"
+    checked: "2026-12-04"
+  - id: interconnect-page
+    label: Interconnect limit (product page)
+    value: "The product page says it links with up to 24 Kidde devices, of which 18 can be initiating devices (smoke, heat, CO and so on), plus up to 6 strobes or relay modules"
+    source_url: https://www.kidde.com/products/safety-accessories/heat-alarm
+    source_title: "Kidde — 120VAC Wire In with 9V Battery Back Up Heat Alarm HD135 (product page)"
+    checked: "2026-12-04"
+  - id: interconnect-guide
+    label: Where the data sheet and guide differ
+    value: "The data sheet and guide also allow 24 Kidde devices, but word the limit as no more than 12 smoke (or smoke/CO) alarms and 18 alarms in total, plus up to 6 remote signaling devices or relay modules, on at most 1,000 feet of interconnect wire. The product page leaves out the 12-smoke-alarm cap; follow the stricter reading"
+    source_url: https://brand.kidde.com/m/3918917a9e5c5855/original/PDS_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm Product Data Sheet (PDF)"
+    checked: "2026-12-04"
+  - id: compatible-brands
+    label: Which alarms it can share a wire with
+    value: "The guide says Kidde alarms can only be interconnected with Kidde alarms and the specific brands and models Kidde lists, and that other makers' systems can cause nuisance alarms, missed alarms or damage. It names Kidde/Lifesaver alarms as compatible"
+    source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
+    checked: "2026-12-04"
+  - id: detect-line
+    label: On a line with DETECT alarms
+    value: "Kidde's DETECT 5-inch AC user guide lists the HD135F among models that pass a smoke (fire) alarm to the other units but not a CO alarm. So when the HD135F sounds, DETECT units on the line sound their fire alarm"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT 5-inch AC smoke and smoke/CO alarms User Guide (PDF)"
+    checked: "2026-12-04"
+  - id: mounting
+    label: Mounting
+    value: "It fits a standard single-gang box up to a 4-inch octagon box and plugs into a quick-connect harness. The data sheet and guide say a tamper-resist pin comes with it"
+    source_url: https://brand.kidde.com/m/3918917a9e5c5855/original/PDS_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm Product Data Sheet (PDF)"
+    checked: "2026-12-04"
+  - id: warranty
+    label: Warranty
+    value: "5-year limited warranty from the date of purchase; the battery is not covered"
+    source_url: https://brand.kidde.com/m/3918917a9e5c5855/original/PDS_HD135F.pdf
+    source_title: "Kidde — HD135F Heat Alarm Product Data Sheet (PDF)"
+    checked: "2026-12-04"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "None. The HD135 product page was live with no discontinued notice or \"Upgrade to\" link when we checked, and Kidde's heat-alarm article still recommends the HD135F. So a ten-year-old HD135F is normally replaced with a new HD135F; Kidde's pages we read offer no other wired heat alarm"
+    source_url: https://www.kidde.com/products/safety-accessories/heat-alarm
+    source_title: "Kidde — 120VAC Wire In with 9V Battery Back Up Heat Alarm HD135 (product page)"
+    checked: "2026-12-04"
+  - id: not-smoke
+    label: Do not swap it for a smoke alarm (or the reverse) without checking
+    value: "A heat alarm is not a like-for-like swap with a smoke alarm. USFA says smoke alarms are not required or designed for garages, and Kidde says the HD135F only supplements smoke alarms. Replace a heat alarm with a heat alarm unless your local code official says otherwise"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/heat-alarms/
+    source_title: "USFA — Heat Alarms"
+    checked: "2026-12-04"
+  - id: adapter
+    label: Wiring adapter
+    value: "Kidde's 20-9003 adapter guide lists the HD135F among the older Kidde harnesses it lets a newer Kidde alarm plug into without rewiring. The HD135F pages themselves do not mention the 20-9003 or say whether a new HD135F plugs straight into an old HD135F harness"
+    source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+    source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-04"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site returned HTTP 403 during this check and we read no CPSC notice for the HD135 or HD135F, so this page states no recall status"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-04"
+related: [kidde-20-9003, kidde-20sar, kidde-20sa10, kidde-i12060]

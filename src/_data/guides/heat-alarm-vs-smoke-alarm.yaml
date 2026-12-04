@@ -187,7 +187,7 @@ sections:
             source_url: https://brand.kidde.com/m/3aae614af6bb83a3/original/UG_KL_HD135F.pdf
             source_title: "Kidde — HD135F Heat Alarm User's Guide (PDF)"
             checked: "2026-12-03"
-        models: []
+        models: [kidde-hd135f]
   - heading: "Can a heat alarm be on the same wire as my smoke alarms?"
     body: >-
       Yes, both sources say heat alarms can be interconnected, but only
