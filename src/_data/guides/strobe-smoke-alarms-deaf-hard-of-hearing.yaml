@@ -1,0 +1,252 @@
+# Sources (all opened 2026-12-04): USFA "Smoke Alarms" page, USFA "People with
+# disabilities" and "Older adults" at-risk pages, USFA carbon monoxide page (it says
+# nothing about hearing loss), NFPA smoke-alarm information page (FAQ "What if
+# someone in my home is deaf or hard of hearing?"), NFPA "Smoke and CO Alarms for
+# People who are Deaf or Hard of Hearing" tip sheet (©2021, TPSHH21), NFPA "Smoke
+# Alarms for People who are Deaf or Hard of Hearing" tip sheet (©2017), Kidde
+# 50SA10-S product page + PDS_50SA10-S data sheet, Kidde 50CUA10-S product page +
+# PDS_50CUA10-S data sheet, Kidde StarStrobe user guide (UG_Starstrobe_AC_US_En,
+# covers 50SA10-S and 50CUA10-S), Kidde SLED177i product page (marked
+# Discontinued), PDS_SL177i data sheet and UG_KL_SLED177i user guide
+# (1102-7201-00 Rev. A), Kidde P4010ACLEDS-2 product page (marked Discontinued).
+# firstalert.com returned 403, so no First Alert strobe facts. The 2017 NFPA sheet
+# names outside accessory sellers; those are not maker/NFPA/USFA/CPSC sites, so
+# they are not linked. CPSC returned 403, so it is linked only as the place to check.
+slug: strobe-smoke-alarms-deaf-hard-of-hearing
+title: "Smoke and CO alarms for people who are deaf or hard of hearing: strobes, bed shakers and low-pitch alarms"
+short_title: "Alarms for deaf or hard of hearing"
+description: "What USFA, NFPA and Kidde say about strobe smoke and CO alarms, bed shakers and low-frequency alarms, plus the limits: no strobe on battery, weekly vs monthly tests."
+published: "2026-12-04"
+intro: >-
+  A standard smoke or carbon monoxide (CO) alarm only beeps, which is not
+  enough for someone who cannot hear it. The U.S. Fire Administration (USFA)
+  and the National Fire Protection Association (NFPA) both point to strobe
+  lights, pillow or bed shakers, and low-pitched alarms. This page lines up
+  what those sources and Kidde's strobe products say, read on the date shown,
+  including where they disagree. It is not wiring advice.
+related_guides:
+  - hardwired-smoke-co-alarm-placement
+  - combo-smoke-co-vs-separate-co-alarm
+  - heat-alarm-vs-smoke-alarm
+  - mix-brands-interconnected-alarms
+sections:
+  - heading: "The short answer"
+    body: >-
+      Use alarms or add-on devices that flash, shake or use a lower-pitched
+      sound, and connect them so they go off together with the regular alarms.
+    facts:
+      - id: usfa-hearing-loss
+        value: "USFA says there are alarms made for people with hearing loss, and that they may use strobe lights that flash, vibration, or both, to warn people who cannot hear a standard smoke alarm."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+        source_title: "USFA — Smoke Alarms"
+        checked: "2026-12-04"
+      - id: usfa-disab-devices
+        value: "USFA's advice for people with disabilities: if you are deaf or hard of hearing, use smoke alarms with a vibrating pad, a flashing light or a strobe, which start when the alarm sounds."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/people-with-disabilities/
+        source_title: "USFA — People with disabilities"
+        checked: "2026-12-04"
+      - id: nfpa-faq
+        value: "NFPA's smoke-alarm FAQ says strobe lights can flash when the smoke alarm sounds, and pillow or bed shakers made to work with a smoke alarm can be bought and installed; it says to pick products listed by a qualified testing laboratory."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+        source_title: "NFPA — Smoke Alarm Information"
+        checked: "2026-12-04"
+  - heading: "Strobe, bed shaker or low-pitch alarm: what each is for"
+    body: >-
+      NFPA's tip sheets split the job by whether the person is awake or asleep.
+    facts:
+      - id: nfpa21-strobe-awake
+        value: "NFPA's 2021 tip sheet says strobe lights flash when the smoke alarm sounds to warn a deaf or hard-of-hearing person of a possible fire while they are awake."
+        source_url: https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Fire-Prevention-Week/2024/FPW24-Smoke-and-CO-Alarms-Tip-Sheet.pdf
+        source_title: "NFPA — Smoke and CO Alarms for People who are Deaf or Hard of Hearing (tip sheet PDF, ©2021)"
+        checked: "2026-12-04"
+      - id: nfpa21-shaker
+        value: "For sleep, the same sheet says a pillow or bed shaker should be used; it is set off by the sound of a standard smoke alarm, and it adds that some deaf people find a shaker paired with a high-intensity strobe helps wake them."
+        source_url: https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Fire-Prevention-Week/2024/FPW24-Smoke-and-CO-Alarms-Tip-Sheet.pdf
+        source_title: "NFPA — Smoke and CO Alarms for People who are Deaf or Hard of Hearing (tip sheet PDF, ©2021)"
+        checked: "2026-12-04"
+      - id: nfpa21-low-freq
+        value: "NFPA says smoke and CO alarms that use a low-frequency sound work better to wake a sleeping person with mild to severe hearing loss."
+        source_url: https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Fire-Prevention-Week/2024/FPW24-Smoke-and-CO-Alarms-Tip-Sheet.pdf
+        source_title: "NFPA — Smoke and CO Alarms for People who are Deaf or Hard of Hearing (tip sheet PDF, ©2021)"
+        checked: "2026-12-04"
+      - id: nfpa17-mixed-tone
+        value: "NFPA's older 2017 sheet describes the same idea for hard-of-hearing sleepers as an alert device with a loud, mixed, low-pitched sound, and says a pillow or bed shaker may also help."
+        source_url: https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Safety-tip-sheets/SmokeAlarmsDisabilitySafetyTips.pdf
+        source_title: "NFPA — Smoke Alarms for People who are Deaf or Hard of Hearing (tip sheet PDF, ©2017)"
+        checked: "2026-12-04"
+      - id: nfpa17-brands
+        value: "NFPA's 2017 sheet says BRK/First Alert, Gentex and Kidde offer strobe smoke alarms, and points to specialty sellers for shakers, transmitters and receivers. We only link maker, NFPA, USFA and CPSC pages, so those sellers are not linked here, and this page covers only Kidde's strobe products."
+        source_url: https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Safety-tip-sheets/SmokeAlarmsDisabilitySafetyTips.pdf
+        source_title: "NFPA — Smoke Alarms for People who are Deaf or Hard of Hearing (tip sheet PDF, ©2017)"
+        checked: "2026-12-04"
+      - id: usfa-older-different-sound
+        value: "USFA's advice for older adults: if you can't hear your smoke alarm, think about one with a different sound, or one that comes with a bed shaker or strobe light."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/older-adults/
+        source_title: "USFA — Older adults"
+        checked: "2026-12-04"
+      - id: nfpa21-phone
+        value: "NFPA's FAQ also calls it good practice to sleep with your mobile phone and your hearing aids or implants close to the bed."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+        source_title: "NFPA — Smoke Alarm Information"
+        checked: "2026-12-04"
+  - heading: "Can a strobe light alone wake someone up?"
+    body: >-
+      The sources do not agree on how much to rely on a strobe at night. We
+      show both views.
+    facts:
+      - id: kidde-sled-92
+        value: "Kidde's SLED177i strobe guide says that in an Underwriters Laboratories study this type of visual signaling device woke only 92% of the sleeping people tested, and that a strobe outside the bedroom or on another floor will not wake a sound sleeper."
+        source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+        source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+        checked: "2026-12-04"
+      - id: kidde-bedroom-first
+        value: "Kidde's guides for both the SLED177i and its newer strobe alarms say to put the first strobe in the bedroom where the hearing-impaired person sleeps, and the StarStrobe guide says a strobe in a sleeping room larger than 250 sq. ft. should be within 16 ft of the pillow."
+        source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+        source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (PDF)"
+        checked: "2026-12-04"
+      - id: conflict-strobe-sleep
+        value: "Where they differ: NFPA's 2021 sheet ties strobes to people who are awake and says a bed shaker should be used during sleep, while Kidde's guides plan strobes as the bedroom wake-up signal. Kidde's strobe pages we read do not mention bed shakers at all."
+        source_url: https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Fire-Prevention-Week/2024/FPW24-Smoke-and-CO-Alarms-Tip-Sheet.pdf
+        source_title: "NFPA — Smoke and CO Alarms for People who are Deaf or Hard of Hearing (tip sheet PDF, ©2021)"
+        checked: "2026-12-04"
+  - heading: "Where should strobes and alarms go?"
+    facts:
+      - id: nfpa21-where
+        value: "NFPA's sheet repeats the usual layout: smoke alarms in every bedroom, outside each sleeping area and on every level including the basement, interconnected so that when one sounds they all sound; CO alarms outside each separate sleeping area and on every level, including the basement and attic."
+        source_url: https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Fire-Prevention-Week/2024/FPW24-Smoke-and-CO-Alarms-Tip-Sheet.pdf
+        source_title: "NFPA — Smoke and CO Alarms for People who are Deaf or Hard of Hearing (tip sheet PDF, ©2021)"
+        checked: "2026-12-04"
+      - id: kidde-lived-in-rooms
+        value: "Kidde's StarStrobe guide says to add strobe lights or smoke/strobe alarms in any lived-in room where the hearing-impaired person would need to know about an alarm."
+        source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+        source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (PDF)"
+        checked: "2026-12-04"
+      - id: kidde-sled-mount
+        value: "The SLED177i guide gives mounting heights: for a primary signal, ceiling center or at least 80 in (2 m) up the wall; as a supplementary signal, more than 30 in above the floor. It says to avoid direct sunlight and bright rooms because the light may be harder to notice, high humidity, and outdoors."
+        source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+        source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+        checked: "2026-12-04"
+      - id: usfa-co-none
+        value: "USFA's carbon monoxide page gives CO alarm placement (outside each separate sleeping area and on every level) but says nothing about people who are deaf or hard of hearing."
+        source_url: https://www.usfa.fema.gov/prevention/life-safety-hazards/carbon-monoxide/
+        source_title: "USFA — Carbon Monoxide"
+        checked: "2026-12-04"
+  - heading: "What Kidde's strobe products do"
+    body: >-
+      Kidde was the only maker whose pages we could read on this check.
+      firstalert.com did not load for us, so nothing here covers First Alert
+      strobe models.
+    rows:
+      - brand: Kidde
+        facts:
+          - id: k50sa-what
+            label: "50SA10-S (smoke + strobe)"
+            value: "A current hardwired photoelectric smoke alarm with a 177 candela LED strobe and a sealed 10-year backup battery. Kidde's page says the strobe meets ADA requirements and helps people with hearing loss see the alarm."
+            source_url: https://www.kidde.com/products/smoke-alarms/star-strobe-smoke-50sa10-s
+            source_title: "Kidde — Strobe Smoke Alarm 50SA10-S (product page)"
+            checked: "2026-12-04"
+          - id: k50sa-pattern
+            label: "50SA10-S in alarm"
+            value: "The data sheet says that in a fire alarm the red LED flashes with the 3-long-beep pattern and the strobe flashes once every second; the horn is rated 85 dB at 10 ft."
+            source_url: https://brand.kidde.com/asset/77d69841-f65c-475e-bc19-25d6371d8a33/PDS_50SA10-S.pdf
+            source_title: "Kidde — 50SA10-S Strobe Smoke Alarm Product Data Sheet (PDF)"
+            checked: "2026-12-04"
+          - id: k50cua-what
+            label: "50CUA10-S (smoke + CO + strobe)"
+            value: "The combination version with a photoelectric smoke sensor, an electrochemical CO sensor and the same 177 candela strobe. Its data sheet says that in a CO alarm the strobe also flashes once every second, alongside four quick beeps repeating every 5 seconds."
+            source_url: https://brand.kidde.com/asset/037b4663-a6a6-4355-9582-332ab8e77f65/PDS_50CUA10-S.pdf
+            source_title: "Kidde — 50CUA10-S Strobe Smoke + CO Alarm Product Data Sheet (PDF)"
+            checked: "2026-12-04"
+          - id: kstar-sync
+            label: "Flashing together"
+            value: "The StarStrobe guide says these alarms sync their flashes with the 50SA10-S, 50CUA10-S, SMAC10LEDFEX and CUAC10LEDFEX, that syncing can take up to 20 seconds in alarm, and that they do not sync during a test."
+            source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+            source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (PDF)"
+            checked: "2026-12-04"
+          - id: ksled-what
+            label: "SLED177i (strobe only)"
+            value: "A 120V AC wire-in strobe with no sensor of its own; it only flashes when an interconnected Kidde smoke, heat or CO alarm triggers it. Kidde's product page now marks it Discontinued and names no replacement."
+            source_url: https://www.kidde.com/products/safety-accessories/strobe-smoke-alarm
+            source_title: "Kidde — 120VAC Dual Mode LED Strobe Light for the Hearing Impaired SLED177i (product page)"
+            checked: "2026-12-04"
+          - id: ksled-pattern
+            label: "SLED177i flash patterns"
+            value: "The data sheet lists a steady one flash per second for smoke or heat and an on-off pattern for CO (about 4 flashes, then about 5 seconds off), rated 177 candela."
+            source_url: https://brand.kidde.com/m/7997ae44cfb1ae65/original/PDS_SL177i.pdf
+            source_title: "Kidde — SLED177i Product Data Sheet (PDF)"
+            checked: "2026-12-04"
+          - id: kp4010leds-disc
+            label: "P4010ACLEDS-2"
+            value: "An older Kidde wire-in smoke alarm with a 177 candela strobe and 10-year sealed backup; its product page is marked Discontinued and does not name a replacement."
+            source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-with-strobe
+            source_title: "Kidde — Smoke Alarm with Strobe P4010ACLEDS-2 (product page)"
+            checked: "2026-12-04"
+        models: []
+  - heading: "Sources differ: telling smoke from CO by the flash"
+    body: >-
+      This difference matters if someone relies on the light alone.
+    facts:
+      - id: conflict-co-flash
+        value: "The older SLED177i strobe flashes in a different pattern for CO than for smoke, but the 50CUA10-S data sheet and StarStrobe guide say its strobe flashes once a second for both smoke and CO. Kidde does not say how a person who cannot hear the beeps should tell the two apart on the newer alarm."
+        source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+        source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (PDF)"
+        checked: "2026-12-04"
+      - id: kstar-sled-interconnect
+        value: "The StarStrobe guide lists the SL177i and SLED177i as strobes that can be interconnected with these alarms and that pass both smoke and CO signals, but it does not list them among the models it syncs flashes with."
+        source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+        source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (PDF)"
+        checked: "2026-12-04"
+      - id: ksled-old-list
+        value: "Going the other way, the SLED177i guide (dated 2013) lists only older Kidde models as compatible, such as the i12040, i12060, PE120, Pi2010, HD135F and KN-COPE-I; it does not mention the 50SA10-S or 50CUA10-S."
+        source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+        source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+        checked: "2026-12-04"
+  - heading: "Does the strobe work in a power outage?"
+    body: >-
+      On the Kidde products we read, no. The backup battery keeps the beeping
+      going, not the light.
+    facts:
+      - id: kstar-no-ac
+        value: "The StarStrobe guide says the sealed backup battery powers only the smoke and CO alarm part, and the strobe will not flash without AC power; the 50SA10-S product page and data sheet say the same."
+        source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+        source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (PDF)"
+        checked: "2026-12-04"
+      - id: ksled-no-ac
+        value: "The SLED177i guide warns that losing or disconnecting AC power makes the strobe stop working, and lists the SL177i among models with no battery backup."
+        source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+        source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+        checked: "2026-12-04"
+      - id: low-battery-signal
+        value: "NFPA's 2021 sheet says these special devices and alarms can also signal a low battery. On the 50SA10-S, Kidde's data sheet describes low battery as an amber LED blink every 6 seconds plus a chirp every 60 seconds, and does not say the strobe flashes for it."
+        source_url: https://brand.kidde.com/asset/77d69841-f65c-475e-bc19-25d6371d8a33/PDS_50SA10-S.pdf
+        source_title: "Kidde — 50SA10-S Strobe Smoke Alarm Product Data Sheet (PDF)"
+        checked: "2026-12-04"
+  - heading: "How often should you test, and who installs it?"
+    body: >-
+      Two more places where the sources don't match.
+    facts:
+      - id: nfpa-monthly
+        value: "NFPA's tip sheet says to test alarms at least once a month with the test button, and USFA's smoke-alarm page also says to test monthly."
+        source_url: https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Fire-Prevention-Week/2024/FPW24-Smoke-and-CO-Alarms-Tip-Sheet.pdf
+        source_title: "NFPA — Smoke and CO Alarms for People who are Deaf or Hard of Hearing (tip sheet PDF, ©2021)"
+        checked: "2026-12-04"
+      - id: kidde-weekly
+        value: "Kidde says weekly: the StarStrobe guide asks for a manual test every week even though the alarm self-tests, and says the strobe should flash during the test; the SLED177i guide says to test the strobe and the alarms weekly by pressing an interconnected alarm's test button."
+        source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+        source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (PDF)"
+        checked: "2026-12-04"
+      - id: nfpa21-diy
+        value: "NFPA's 2021 sheet says these special devices and alarms can easily be installed without a professional."
+        source_url: https://www.nfpa.org/-/media/Project/Storefront/Catalog/Files/Fire-Prevention-Week/2024/FPW24-Smoke-and-CO-Alarms-Tip-Sheet.pdf
+        source_title: "NFPA — Smoke and CO Alarms for People who are Deaf or Hard of Hearing (tip sheet PDF, ©2021)"
+        checked: "2026-12-04"
+      - id: electrician-hardwired
+        value: "For hardwired units that does not hold: USFA says only qualified electricians should install hardwired smoke alarms, and Kidde's SLED177i guide says all its connections should be made by a qualified electrician on a non-switched circuit without a ground fault interrupter."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+        source_title: "USFA — Smoke Alarms"
+        checked: "2026-12-04"
+      - id: cpsc-recalls
+        value: "Search CPSC's recall list for your exact model before buying or reusing an alarm or strobe. CPSC's site did not load for us on this check, so this page states no recall either way."
+        source_url: https://www.cpsc.gov/Recalls
+        source_title: "CPSC — Recalls & Product Safety Warnings"
+        checked: "2026-12-04"

@@ -22,6 +22,8 @@ const extras = {
   "kidde-ka-b3": { brand: "Kidde", model: "KA-B3" },
   "first-alert-sc2-w10": { brand: "First Alert", model: "SC2-W10" },
   "kidde-hd135f": { brand: "Kidde", model: "HD135F" },
+  "kidde-50sa10-s": { brand: "Kidde", model: "50SA10-S" },
+  "kidde-50cua10-s": { brand: "Kidde", model: "50CUA10-S" },
 };
 
 // One entry per recommended model. A model that is only the subject of a
@@ -69,6 +71,7 @@ const pages = {
   "mix-brands-interconnected-alarms": ["kidde-20-9003", "kidde-ka-b3"],
   "which-kidde-adapter-20-9003-ka-f2-ka-b2-ka-b3": ["kidde-20-9003", "kidde-ka-b3"],
   "heat-alarm-vs-smoke-alarm": ["kidde-hd135f"],
+  "strobe-smoke-alarms-deaf-hard-of-hearing": ["kidde-50sa10-s", "kidde-50cua10-s"],
   "combo-smoke-co-vs-separate-co-alarm": ["kidde-30cua10", "kidde-kn-cob-ic", "first-alert-smico100-ac"],
 };
 
