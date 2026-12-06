@@ -1,0 +1,183 @@
+# Sources (all opened 2026-12-06): Kidde 20SAR9V product page, Kidde
+# PDS_20SAR9V data sheet (©2025), Kidde 20SAR9V user guide (UG_20SAR9V_En,
+# P/N G-000179-00 EN Rev. A, ©2026), Kidde DETECT 5in AC user guide (20SAR),
+# Kidde 20-9003 adapter guide, the Kidde i4618AC, i12080, P12040 and Pi2010
+# product pages ("Upgrade to" notes), and NFPA's smoke-alarm page. CPSC
+# returned HTTP 403, so it is linked only as the place to check.
+# Not stated by Kidde: which older model the 20SAR9V replaces (older 9 V
+# pages point to the AA 20SAR instead), and whether the 20-9003 adapter is
+# approved for the 20SAR9V by name.
+slug: kidde-20sar9v
+brand: Kidde
+model: 20SAR9V
+aliases: []
+kind: Hardwired smoke alarm (replaceable 9 V backup)
+title: "Kidde 20SAR9V: 9V backup, chirps, expiry and what it replaces"
+description: "Kidde DETECT 20SAR9V hardwired photoelectric smoke alarm: one replaceable 9 V backup, chirp and LED codes, 10-year end of life, interconnect limits and upgrade notes."
+published: "2026-12-06"
+summary: >-
+  The 20SAR9V is a current Kidde DETECT hardwired photoelectric smoke alarm
+  that runs on 120 V AC with one replaceable 9 V battery as backup. It is the
+  9 V sibling of the 20SAR, which uses two AA cells. Ten years after power-up
+  it chirps twice a minute to say it must be replaced. Kidde's pages for older
+  9 V-backup models we checked point to the AA 20SAR, not to the 20SAR9V, and
+  Kidde's own pages disagree on how often to change the 9 V battery.
+facts:
+  - id: sensor
+    label: Sensor type
+    value: "Photoelectric. The user guide also calls the unit a multi-criteria device, but the data sheet and guide both list the smoke sensor as photoelectric only"
+    source_url: https://brand.kidde.com/asset/c218d973-f833-4273-b742-1f50fef80c08/PDS_20SAR9V.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR9V Product Data Sheet (PDF)"
+    checked: "2026-12-06"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz house wiring (60 mA max per the guide), with one 9 V battery as backup during short outages. The guide warns that with no AC power and a missing or badly fitted battery, the alarm does not work at all"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: backup-battery
+    label: Backup battery
+    value: "One replaceable 9 V cell, included. Approved types listed: Gold Peak 1604P or 1604A, Eveready 1222, Energizer 522, Duracell MN1604, or Panasonic 6AM6 / 6AM-6 / 6AM-6PI / 6AM6X / 6LR61 (GA). Kidde says not to use lithium batteries in this unit. The alarm will not lock onto its bracket if the battery is missing"
+    source_url: https://brand.kidde.com/asset/c218d973-f833-4273-b742-1f50fef80c08/PDS_20SAR9V.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR9V Product Data Sheet (PDF)"
+    checked: "2026-12-06"
+  - id: battery-access
+    label: Getting to the battery
+    value: "The cover is sealed and does not come off. To reach the battery compartment you unplug the wiring harness from the back of the alarm by pressing its release tab. Before first power-up, pull the battery tab; the alarm beeps once to confirm the battery is active"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: battery-change-page
+    label: When to change the battery (product page)
+    value: "The product page says to change the replaceable battery every 6 months, or when you hear the low-battery chirp"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-hardwired-9v-backup-battery-20sar9v
+    source_title: "Kidde — Smoke Alarm, Hardwired + 9V Backup Battery 20SAR9V (product page)"
+    checked: "2026-12-06"
+  - id: battery-change-docs
+    label: When to change the battery (data sheet and guide)
+    value: "The data sheet says to replace it at least once a year or when it chirps, and the guide says a fresh battery lasts at least a year and suggests changing it yearly or when the clocks change. This differs from the product page's every-6-months advice; Kidde does not explain the difference"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: date-location
+    label: Where the date is
+    value: "The guide's support fields put the date code on the back of the alarm. Before installing, Kidde asks you to write an install date and a replace-by date (10 years from first power-up) on the label on the side of the alarm. The date-code format is not explained"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: lifespan
+    label: When to replace
+    value: "Ten years after it was installed, powered up and tested. Both Kidde and NFPA recommend replacing it at ten years, and the alarm itself starts an end-of-life warning then"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: eol-signal
+    label: End-of-life signal
+    value: "Amber LED blinks twice and the alarm chirps twice every 60 seconds. One button press silences it for 24 hours, but 7 days after this mode begins it can no longer be silenced and Kidde says smoke detection can no longer be guaranteed. A new 9 V battery does not fix this; the whole alarm must be replaced"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: low-battery
+    label: Low-battery signal
+    value: "One chirp with one amber LED blink every 60 seconds. A button press silences it for 24 hours; after 7 days it cannot be silenced. Kidde says to replace the battery within 7 days of the first warning"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: false-low-battery
+    label: Chirping with no amber light
+    value: "A chirp every 60 seconds with no LED usually means the battery tab was not pulled before AC power went on, or the battery is missing or in backwards. Pulling the tab or fitting the battery correctly clears it"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: fault-signals
+    label: Fault chirps
+    value: "Three chirps a minute signal a fault: with one amber blink it is a smoke-sensor fault (clean it, press the button; replace if it stays), three amber blinks is a fatal fault, and four amber blinks is a stuck button. A constant tone with no light is a processor failure. These fault chirps cannot be silenced"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: fire-signal
+    label: Smoke alarm signal and Hush
+    value: "Three long beeps, a 1.5-second pause, then repeat, with the red LED flashing in time only on the alarm that sensed smoke. Hush silences a nuisance alarm for about 8–10 minutes (red LED blinks every 2 seconds). Alarm memory: the red LED blinks every 15 seconds for 24 hours after a smoke event"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: not-co
+    label: Carbon monoxide
+    value: "Not a CO alarm. On a hardwired loop it will receive and pass on a CO alarm from an interconnected Kidde CO or combination unit, sounding four quick beeps repeating every 5 seconds. Pressing its button does not silence an interconnected CO alarm"
+    source_url: https://brand.kidde.com/asset/c218d973-f833-4273-b742-1f50fef80c08/PDS_20SAR9V.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR9V Product Data Sheet (PDF)"
+    checked: "2026-12-06"
+  - id: interconnect
+    label: Interconnect limits
+    value: "Hardwire interconnect on the red wire, all units on one non-switched circuit, up to 1,000 ft of interconnect wire. Up to 24 Kidde devices; the data sheet says no more than 18 initiating devices, 12 of them smoke alarms, and the guide words it as 12 smoke or smoke/CO alarms and 18 alarms total, plus up to 6 strobes or relay modules. Not designed to interconnect with other brands unless stated"
+    source_url: https://brand.kidde.com/asset/c218d973-f833-4273-b742-1f50fef80c08/PDS_20SAR9V.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR9V Product Data Sheet (PDF)"
+    checked: "2026-12-06"
+  - id: compatible-list
+    label: Kidde models it lists as compatible
+    value: "The 20SAR9V guide lists smoke-and-CO interconnect models including the 20SA10, 20SAR, 30CUA10, 30CUAR, i12010S, i12010SCO, KN-COSM-IBA, P4010ACS and P4010ACSCO; smoke-only signalling with older units such as the i12040, i12060, i12020, i12080, P12040, Pi2010, i4618AC and HD135F; and the SL177i/SLED177i strobes. The 20SAR's own DETECT guide does not list the 20SAR9V, so the listing runs one way only"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: mounting
+    label: Mounting and connector
+    value: "Twist-and-click bracket and a plug-in AC quick connector. Mounts on a UL Listed box from a single gang up to a 4-inch octagon, on a wall or ceiling. Kidde says not to recess-mount it and not to run it from a square-wave or modified-sine-wave inverter"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: testing
+    label: How often to test
+    value: "Kidde says to press the test button once a week, even though the alarm self-tests. NFPA's smoke-alarm page says to test smoke alarms at least once a month. Weekly testing meets both"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-06"
+  - id: specs
+    label: Size, sound and range
+    value: "5 x 2 x 5 inches, 0.86 lb, 85 dB at 10 ft. Works from 40 °F to 100 °F and up to 95% non-condensing humidity. Not for RVs or boats, per the guide"
+    source_url: https://brand.kidde.com/asset/c218d973-f833-4273-b742-1f50fef80c08/PDS_20SAR9V.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR9V Product Data Sheet (PDF)"
+    checked: "2026-12-06"
+  - id: warranty
+    label: Warranty
+    value: "10-year limited warranty from the date of purchase; the battery is not covered"
+    source_url: https://brand.kidde.com/asset/17329a95-206c-4c26-bd4a-6939ede654eb/UG_20SAR9V_En.pdf
+    source_title: "Kidde — 20SAR9V Photoelectric Smoke Alarm User Guide (PDF, G-000179-00 EN Rev. A)"
+    checked: "2026-12-06"
+  - id: part-number
+    label: Ordering numbers
+    value: "The 20SAR9V data sheet lists the same five ordering numbers and UPCs that the 20SAR data sheet lists: 21031482 (6-pack), 21031484 (2-pack), 21032826 (3-pack), 21032827 (2-pack) and 21032828 (1-pack). Kidde does not explain the overlap, so check the model printed on the box"
+    source_url: https://brand.kidde.com/asset/c218d973-f833-4273-b742-1f50fef80c08/PDS_20SAR9V.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR9V Product Data Sheet (PDF)"
+    checked: "2026-12-06"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The 20SAR9V is a current model, and its product page did not name a successor when we checked. Kidde does not say which older model it replaces"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-hardwired-9v-backup-battery-20sar9v
+    source_title: "Kidde — Smoke Alarm, Hardwired + 9V Backup Battery 20SAR9V (product page)"
+    checked: "2026-12-06"
+  - id: older-9v-upgrades
+    label: What older 9 V models are pointed to
+    value: "The Kidde pages we checked for older 9 V-backup alarms (Firex i4618AC, i12080, P12040, Pi2010) show the AA-backup 20SAR under \"Upgrade to\", not the 20SAR9V. The i12040 page showed no upgrade at all. If you want to keep using 9 V batteries, the 20SAR9V is Kidde's 9 V option, but Kidde does not name it as the upgrade for those models"
+    source_url: https://www.kidde.com/products/smoke-alarms/firex-hardwired-smoke-alarm
+    source_title: "Kidde — Firex Hardwired Smoke Alarm i4618AC (product page)"
+    checked: "2026-12-06"
+  - id: adapter
+    label: Wiring adapter
+    value: "Kidde's 20-9003 adapter guide says it lets new Kidde alarms with the new-style connector plug into listed legacy Kidde harnesses (such as i12040, i12060, i4618AC, P12040 and Pi2010) without rewiring. It does not name the 20SAR9V, and the 20-9003 guide gives a 12-smoke-alarm limit while the 20SAR9V allows up to 24 Kidde devices (12 smoke). The 20SAR9V documents do not mention the adapter"
+    source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+    source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-06"
+  - id: electrician
+    label: Who should do the swap
+    value: "Kidde's guide says all connections should be made by a qualified electrician, and NFPA says only qualified electricians should install hardwired smoke alarms. This page reads Kidde's documents; it is not wiring advice"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-06"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site returned HTTP 403 during this check and we read no CPSC notice for the 20SAR9V, so this page states no recall status"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-06"
+related: [kidde-20sar, kidde-20sa10, kidde-i12040, kidde-i12060, kidde-20-9003, firex-i4618]
