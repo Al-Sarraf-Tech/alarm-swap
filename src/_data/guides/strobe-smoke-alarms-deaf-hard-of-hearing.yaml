@@ -181,7 +181,7 @@ sections:
             source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-with-strobe
             source_title: "Kidde — Smoke Alarm with Strobe P4010ACLEDS-2 (product page)"
             checked: "2026-12-04"
-        models: [kidde-50sa10-s]
+        models: [kidde-50sa10-s, kidde-sled177i]
   - heading: "Sources differ: telling smoke from CO by the flash"
     body: >-
       This difference matters if someone relies on the light alone.

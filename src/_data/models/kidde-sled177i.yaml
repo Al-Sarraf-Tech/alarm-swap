@@ -1,0 +1,188 @@
+# Sources (all opened 2026-12-05): Kidde SLED177i product page (marked
+# Discontinued), Kidde PDS_SL177i data sheet (P/N KL-SLED177i sheet, rev.
+# 08-2014), Kidde UG_KL_SLED177i strobe light user guide (1102-7201-00 Rev. A,
+# dated 2013), Kidde StarStrobe user guide (UG_Starstrobe_AC_US_En), Kidde
+# 20-9003 adapter guide, Kidde PDS_P4010ACLEDS-2 data sheet, and NFPA's
+# smoke-alarm page. CPSC returned HTTP 403, so it is linked only as the place
+# to check. Not stated by Kidde: a replacement model, a replacement age or
+# end-of-life signal for the strobe, where the date code is printed beyond
+# "back of device", and how the SL177i differs from the SLED177i.
+slug: kidde-sled177i
+brand: Kidde
+model: SLED177i
+aliases: [SL177i]
+kind: Hardwired strobe light for smoke, heat and CO alarms (no sensor, no battery backup), discontinued
+title: "Kidde SLED177i strobe light: flash patterns, power cuts, what it links with and what replaces it"
+description: "Kidde SLED177i wire-in strobe for deaf or hard-of-hearing people: no sensor, no backup battery, smoke vs CO flash patterns, interconnect limits, and replacement notes."
+published: "2026-12-05"
+summary: >-
+  The SLED177i is a discontinued Kidde 120 V wire-in strobe light for people
+  who are deaf or hard of hearing. It has no smoke or CO sensor and no backup
+  battery: it only flashes when a linked Kidde smoke, heat or CO alarm goes
+  off, and it goes dark if the house power is cut. Kidde's page names no
+  replacement and gives no replacement age for it.
+facts:
+  - id: what-it-is
+    label: What it is
+    value: "A 120 V AC wire-in strobe light meant to warn people who are deaf or hard of hearing. It cannot detect anything itself; Kidde says it must be used with working, interconnected smoke, heat or CO alarms. Kidde's product page now carries a Discontinued notice"
+    source_url: https://www.kidde.com/products/safety-accessories/strobe-smoke-alarm
+    source_title: "Kidde — 120VAC Dual Mode LED Strobe Light for the Hearing Impaired SLED177i (product page)"
+    checked: "2026-12-05"
+  - id: flash-patterns
+    label: Flash patterns
+    value: "Smoke or heat alarm: a steady flash about once a second. CO alarm: bursts of about 4 flashes, then about 5 seconds dark. It keeps flashing for as long as the alarm that triggered it stays in alarm"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: light-output
+    label: Light output
+    value: "177 candela minimum, measured straight on. The guide's chart shows the light getting weaker off-axis, falling to roughly a quarter of full brightness at 85 to 90 degrees, so placement matters"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: power
+    label: Power
+    value: "Regulated 120 V AC (96 to 132 V), 630 mA maximum, through a 3-wire quick-connect plug. It must share one continuous, non-switched circuit with the alarms it links to, not protected by a GFCI. The guide warns that square-wave or modified-sine-wave inverters (such as some off-grid solar setups) will damage it"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: power-cut
+    label: During a power cut
+    value: "It stops working. The guide warns that losing AC power leaves the strobe inoperative and lists it among Kidde models with no battery backup. The guide adds that on a mixed interconnect only the battery-backed models keep working in a power failure, so this light will not flash"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: green-led
+    label: Green light
+    value: "A green LED shows that AC power is reaching the unit. The guide says the strobe is ready once that light is on and a test has passed"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: testing
+    label: Testing
+    value: "It has no test button of its own. Press the test button on one of the linked alarms; the strobe should flash if it and the interconnect wire are working. If it doesn't, the guide says to check the breaker or fuse, then test from a different linked alarm. Kidde asks for the strobe and alarms to be tested weekly"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: test-nfpa
+    label: Where NFPA differs on testing
+    value: "NFPA's smoke-alarm page says to test smoke alarms at least once a month; Kidde's strobe guide says weekly. Weekly satisfies both"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-05"
+  - id: interconnect-limit-guide
+    label: Interconnect limit (user guide)
+    value: "Up to 24 Kidde devices on one interconnect, but no more than 12 smoke alarms and 18 alarms in total (smoke, heat, CO); with 18 alarms you can still add up to 6 strobes or relay modules. The longest wire run from first to last device is 1,000 ft"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: interconnect-limit-conflict
+    label: Where the product page and data sheet differ
+    value: "The product page and data sheet say up to 24 Kidde devices, of which 18 can be initiating devices, and do not repeat the guide's separate cap of 12 smoke alarms. The guide's tighter limit is the one to plan around"
+    source_url: https://brand.kidde.com/m/7997ae44cfb1ae65/original/PDS_SL177i.pdf
+    source_title: "Kidde — SLED177i Product Data Sheet (PDF)"
+    checked: "2026-12-05"
+  - id: compatible-2013
+    label: What its own guide says it links with
+    value: "Only Kidde 3-wire alarms. The 2013 guide lists older models such as the i12020, i12040, i12060, i4618, PE120, P12040, Pi2010, HD135F, KN-COSM-IB, KN-COPE-I, KN-COB-IC and KN-COP-IC, plus the SM120X and CO120X relay modules. It does not list today's 20SA10, 20SAR, 30CUA10 or 50-series strobe alarms"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: compatible-newer
+    label: What newer Kidde guides say
+    value: "The guide for Kidde's current StarStrobe alarms (50SA10-S, 50CUA10-S) lists the SL177i and SLED177i as strobes that can share their interconnect and pass on both smoke and CO alarms, with light and no sound. Its flash-sync list leaves both out, so an SLED177i on the same wire is not described as flashing in step with those alarms"
+    source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+    source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (PDF)"
+    checked: "2026-12-05"
+  - id: with-p4010acleds-2
+    label: Add-on to the P4010ACLEDS-2
+    value: "Kidde's data sheet for the older P4010ACLEDS-2 strobe smoke alarm names the SLED177i as the standalone strobe that can be added to an interconnect already holding 18 alarms (up to 6 strobes and/or relay modules)"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (PDF)"
+    checked: "2026-12-05"
+  - id: placement
+    label: Where Kidde says to put it
+    value: "First in the bedroom where the deaf or hard-of-hearing person sleeps, then in other lived-in rooms where they need to be alerted. If that bedroom door stays shut at night, a linked smoke alarm must be in the bedroom too. As a primary signal: ceiling center or at least 80 in up a wall, and within 16 ft of the pillow in sleeping rooms over 250 sq ft; as a supplementary signal, more than 30 in off the floor"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: avoid
+    label: Places to avoid
+    value: "Direct sun or bright rooms (harder to notice the flash), spots below 32°F or above 120°F, high humidity, and outdoors (it is not listed for outdoor use)"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: limits
+    label: Limits Kidde spells out
+    value: "It can only flash if a linked alarm senses smoke, heat or CO, so a fire on another floor or behind a closed door may not trigger it. Kidde's guide cites an Underwriters Laboratories study in which this type of light woke only 92% of sleeping people, and says a strobe outside the bedroom or on another floor will not wake a sound sleeper"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: nfpa-options
+    label: Other alert devices (NFPA)
+    value: "NFPA says strobe lights are one option for people who are deaf or hard of hearing, that pillow or bed shakers that work with a smoke alarm can also be bought, and that such devices should be listed by a qualified testing laboratory"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-05"
+  - id: mounting
+    label: Mounting
+    value: "Wall or ceiling, on a single-gang box up to a 4-inch octagon box, with a twist-on mounting plate and a plug-in connector. The cover is sealed and not removable. A small locking pin can be fitted to deter removal; long-nose pliers pull it out"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: date-code
+    label: Date code
+    value: "The guide says the model number and the date code are on the back of the unit. It does not say how to read the date code"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: sl177i-name
+    label: SLED177i or SL177i?
+    value: "Both names appear. The product page, guide and data sheet heading say SLED177i; the data sheet's ordering line lists SL177i in a 6-pack and says it is not sold as single units; the guide's spec list names both, and its no-battery list names SL177i and SLED177iCA. Not stated by the maker: whether SL177i and SLED177i differ in any way"
+    source_url: https://brand.kidde.com/m/7997ae44cfb1ae65/original/PDS_SL177i.pdf
+    source_title: "Kidde — SLED177i Product Data Sheet (PDF)"
+    checked: "2026-12-05"
+  - id: warranty
+    label: Warranty
+    value: "10-year limited warranty from the date of purchase. The guide says it does not cover failure caused by inadequate AC power"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "None. The SLED177i product page is marked Discontinued and did not name a replacement or upgrade when we checked"
+    source_url: https://www.kidde.com/products/safety-accessories/strobe-smoke-alarm
+    source_title: "Kidde — 120VAC Dual Mode LED Strobe Light for the Hearing Impaired SLED177i (product page)"
+    checked: "2026-12-05"
+  - id: replacement-age
+    label: When to replace it
+    value: "Not stated by the maker. The SLED177i page, data sheet and guide give no replacement age or end-of-life signal for the strobe itself; the only time figure is the 10-year warranty from purchase. The linked smoke and CO alarms have their own replacement dates in their own guides"
+    source_url: https://brand.kidde.com/m/7c86b9b73e7ad862/original/UG_KL_SLED177i.pdf
+    source_title: "Kidde — SLED177i Strobe Light User Guide (PDF, 1102-7201-00 Rev. A)"
+    checked: "2026-12-05"
+  - id: current-strobe-alarms
+    label: Kidde's current strobe products
+    value: "Kidde's current strobe models are full alarms, not add-on lights: the 50SA10-S (smoke) and 50CUA10-S (smoke + CO), each with its own sensor and a sealed backup battery, though their strobes also flash only on AC power. Kidde does not call either one the SLED177i's replacement. Swapping a sensorless strobe for a full alarm changes what is on the line, and Kidde does not address that swap"
+    source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+    source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (PDF)"
+    checked: "2026-12-05"
+  - id: harness-conflict
+    label: Old harness or new one?
+    value: "Kidde's 20-9003 adapter guide lists the SLED177i among the legacy Kidde harnesses that new Kidde alarms can plug into through the adapter. The StarStrobe guide, though, says to use the harness that comes with a 50-series strobe alarm to stay FCC-compliant, and the adapter guide does not name the 50SA10-S or 50CUA10-S. For those alarms, follow the StarStrobe guide"
+    source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+    source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-05"
+  - id: electrician
+    label: Who should do the swap
+    value: "Kidde's SLED177i guide says all connections should be made by a qualified electrician, and NFPA says only qualified electricians should install hardwired smoke alarms. This page reads Kidde's documents; it is not wiring advice"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-05"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling a strobe or alarm. CPSC's site returned HTTP 403 during this check and we read no CPSC notice for the SLED177i, so this page states no recall status"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-05"
+related: [kidde-50sa10-s, kidde-20-9003, kidde-hd135f, kidde-i12060, kidde-kn-cope-ic]
