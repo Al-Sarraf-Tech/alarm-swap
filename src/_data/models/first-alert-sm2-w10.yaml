@@ -1,0 +1,220 @@
+# Sources (all opened 2026-12-07): First Alert SM2-W10 product page, the
+# printed SC2/SM2 Series 120V guide PDF (900-00645-001-00 Rev B, 07/26,
+# ©2026), First Alert's online SM2 & SC2 installation guide (interconnect,
+# specifications and regular-maintenance pages), the SMI105-AC product page,
+# First Alert's 10-Year Battery Alarms page, and NFPA's smoke-alarm page.
+# CPSC returned HTTP 403, so it is linked only as the place to check.
+# Not stated by First Alert: what the "A" in SM2-W10A means, where on the
+# SM2-W10 the date is printed or its format, whether the included plug fits an
+# SMI105-AC's or 9120LBL's harness, and any successor to the SM2-W10.
+slug: first-alert-sm2-w10
+brand: First Alert
+model: SM2-W10
+aliases: [SM2-W10A, SM2-W10-T]
+kind: Hardwired smoke alarm (10-year sealed backup)
+title: "First Alert SM2-W10: sealed battery, chirps, expiry and what it replaces"
+description: "First Alert SM2-W10 hardwired photoelectric smoke alarm with a sealed 10-year backup: soft-tone warnings, end of life, deactivation, links and the SMI105-AC it replaces."
+published: "2026-12-07"
+summary: >-
+  The SM2-W10 is First Alert's current wired photoelectric smoke alarm with a
+  sealed 10-year backup battery that you cannot replace, and its product page
+  lists it as the replacement for the SMI105-AC, an ionization alarm. The
+  guide says to replace it after 10 years or when the low-power warning
+  sounds, whichever comes first, and to break its deactivation tab when you
+  retire it. First Alert's online compatible list names the SMI105-AC but not
+  the older 9120LBL that the SMI105-AC itself replaced.
+facts:
+  - id: sensor
+    label: Sensor type
+    value: "Photoelectric, per the product page specifications, which also name First Alert's Precision Detection as a feature meant to cut cooking nuisance alarms"
+    source_url: https://www.firstalert.com/products/hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Hardwire Smoke Alarm with 10-Year Battery Backup SM2-W10 (product page)"
+    checked: "2026-12-07"
+  - id: sensor-change
+    label: A different sensor from the SMI105-AC
+    value: "The SMI105-AC, which First Alert names as the model the SM2-W10 replaces, is listed on its own page as ionization. So the swap changes the sensor type. First Alert does not explain the change; both pages carry the same general note that using both sensor types gives the most protection"
+    source_url: https://www.firstalert.com/products/interconnect-hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Interconnect Hardwire Smoke Alarm with 10-Year Battery Backup SMI105-AC (product page)"
+    checked: "2026-12-07"
+  - id: nfpa-sensor
+    label: What NFPA says about the two sensor types
+    value: "NFPA describes ionization alarms as quicker on flaming fires and photoelectric alarms as quicker on smoldering fires, and points to photoelectric near kitchens and bathrooms to reduce nuisance alarms"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-07"
+  - id: power
+    label: Power
+    value: "Wired to an unswitched 120 V AC, 60 Hz circuit; the guide's specifications rate it at 0.7 A and say a licensed electrician must do the wiring and installation"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: battery
+    label: Backup battery
+    value: "A 10-year backup that cannot be replaced. The product page lists the battery type as lithium, 10-year life, not replaceable; the guide says the unit ships with its battery drawer locked and that under normal use you should not need to change the battery for the alarm's life"
+    source_url: https://www.firstalert.com/products/hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Hardwire Smoke Alarm with 10-Year Battery Backup SM2-W10 (product page)"
+    checked: "2026-12-07"
+  - id: battery-chemistry
+    label: Lithium-ion or lithium metal?
+    value: "The guide's specifications call the non-replaceable battery lithium-ion, the SM2-W10 product page just says lithium, and the SMI105-AC page lists its own backup as lithium metal. First Alert does not reconcile the wording; it does not change how you use the alarm"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Specifications.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Specifications"
+    checked: "2026-12-07"
+  - id: outage
+    label: Power cut
+    value: "The online interconnect page says that when power is cut only the units with battery backup on the loop keep sending and receiving signals, and AC-only alarms stop working. The SM2-W10 has backup, so it keeps working through an outage while its sealed battery lasts"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Interconnected%20Alarms.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Special Requirements for Interconnected Alarms"
+    checked: "2026-12-07"
+  - id: date-location
+    label: Where the date is
+    value: "First Alert's general alarm page says to read the manufacture date on the back of the alarm and replace it once it is 10 years old. The SM2/SC2 guide does not say where the date is printed on the SM2-W10 or in what format"
+    source_url: https://www.firstalert.com/pages/10year
+    source_title: "First Alert — 10-Year Battery Alarms (How to check your alarms)"
+    checked: "2026-12-07"
+  - id: lifespan
+    label: When to replace
+    value: "After 10 years or when the low-power warning sounds, whichever comes first, per the guide's deactivation section, which also says the sealed power cell cannot be replaced. Elsewhere the guide says to replace the alarm 10 years after installation and gives a space to write the install date"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: eol-start
+    label: When the 10-year clock starts
+    value: "The guide says the 10-year end-of-life timer starts when the pull tab is removed from the battery compartment, while its warranty wording counts 10 years from installation. If the alarm sat in a drawer before it went up, those two dates differ"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: pre-warning
+    label: Soft-tone warnings
+    value: "The guide's signal table has a column for 10-year non-replaceable models. Before the real low-battery or end-of-life chirps start, it plays a soft, descending six-tone beep: with yellow flashes every 2 seconds ahead of the low-battery cycle, or 5 yellow flashes every 6 seconds ahead of end of life. The product page calls these SoftCue replacement reminders"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: low-power
+    label: Low or missing battery signal
+    value: "One chirp a minute with one yellow flash in time with it, then one yellow flash every 6 seconds. On this sealed model there is no battery to swap: the guide's deactivation section says the alarm must be replaced once the low-power warning sounds. The online maintenance page's battery-change steps say they do not apply to the 10-year model"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-Operation%20%26%20Features/Regular%20Maintenance.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Regular Maintenance"
+    checked: "2026-12-07"
+  - id: end-of-life
+    label: End-of-life signal
+    value: "Five chirps a minute with five yellow flashes in time with them, then five yellow flashes every 6 seconds, means the alarm has reached its end of life. Pressing Test/Silence quiets it for about 2 days at a time; the guide does not say how many times you can do that"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: malfunction
+    label: Fault signal
+    value: "Three chirps a minute with three yellow flashes means the alarm is not working properly. A plain flashing yellow light with no sound means it needs cleaning"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: deactivate
+    label: Retiring the alarm
+    value: "When it is time to replace it, the guide says to push through and lift the breakaway deactivation tab. After that the alarm will not detect smoke, cannot be turned back on, and will resist going back onto its mounting bracket"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: no-lock
+    label: Battery drawer lock
+    value: "The guide's optional anti-tamper battery-compartment lock applies only to the replaceable-battery models, not to the 10-year sealed ones"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: alarm-lights
+    label: Smoke alarm and which unit started it
+    value: "Smoke sounds 3 beeps, a pause, then 3 beeps, with the red light flashing on the unit that sensed it; the others keep their red light off. Afterwards that unit blinks red (2 seconds on, 2 off) until tested, which needs AC power"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Interconnected%20Alarms.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Special Requirements for Interconnected Alarms"
+    checked: "2026-12-07"
+  - id: interconnect
+    label: Interconnect limits
+    value: "Up to 18 compatible units on one loop, no more than 12 of them smoke alarms, all on the same fuse or breaker, with under 1,000 feet of interconnect wire, inside one single-family home"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Interconnected%20Alarms.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Special Requirements for Interconnected Alarms"
+    checked: "2026-12-07"
+  - id: compatible
+    label: What it links with
+    value: "First Alert's online list names the SM100V-AC, SM110V-AC, SM300-AC, SMI100-AC, SMI105-AC and SM110LED-AC smoke alarms, the C01-W01 and CO6-W01A (Nova), the SMCO100V-AC, SMCO110V-AC, SMICO100-AC, SMICO105-AC, SMCO600NV-AC, SMCO600NV-ACA and SMCO110LED-AC combos, the RM4 relay, and the SLED177 strobe only through an RM4. Older BRK models such as the 9120B and 9120LBL are not on it, and neither are the other SM2/SC2 models or the SC5"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Interconnected%20Alarms.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Special Requirements for Interconnected Alarms"
+    checked: "2026-12-07"
+  - id: sc5
+    label: SC5 smart alarm
+    value: "The product page says the SM2-W10 works with First Alert's SC5 smart smoke and CO alarm for a linked system with phone alerts, and says to see the manual for the full compatible list. That online list does not include the SC5, so the two First Alert sources do not match"
+    source_url: https://www.firstalert.com/products/hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Hardwire Smoke Alarm with 10-Year Battery Backup SM2-W10 (product page)"
+    checked: "2026-12-07"
+  - id: plug
+    label: Wiring plug and mounting
+    value: "The product page says a quick-connect plug is included, along with an optional easy-fit mounting plate to cover old ceiling marks. Neither the page nor the guide says whether that plug fits the harness an SMI105-AC or 9120LBL left behind"
+    source_url: https://www.firstalert.com/products/hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Hardwire Smoke Alarm with 10-Year Battery Backup SM2-W10 (product page)"
+    checked: "2026-12-07"
+  - id: specs
+    label: Size and sound
+    value: "85 dB at 10 feet. The product page lists 5.2 by 5.2 inches and 1.76 inches tall and 0.48 lb; the guide's specifications give a 5-inch diameter, 1.77-inch depth and 197.2 g without the trim ring (215.8 g with it)"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Specifications.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Specifications"
+    checked: "2026-12-07"
+  - id: testing
+    label: How often to test
+    value: "The guide says to test each alarm weekly. NFPA says to test smoke alarms at least once a month. Weekly testing meets both"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-07"
+  - id: standards
+    label: Listing and warranty
+    value: "The product page says it conforms to UL 217 10th edition and lists a 10-year limited warranty"
+    source_url: https://www.firstalert.com/products/hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Hardwire Smoke Alarm with 10-Year Battery Backup SM2-W10 (product page)"
+    checked: "2026-12-07"
+  - id: model-numbers
+    label: Model numbers
+    value: "The product page shows model SM2-W10 and store SKU SM2-W10-T. The guide covers the SM2-W10 and SM2-W10A together but does not say what the A suffix means. When we checked, the SM2-W10-T showed as sold out in First Alert's store"
+    source_url: https://www.firstalert.com/products/hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Hardwire Smoke Alarm with 10-Year Battery Backup SM2-W10 (product page)"
+    checked: "2026-12-07"
+replacement:
+  - id: replaces
+    label: What it replaces
+    value: "First Alert's specifications list the SMI105-AC as the model the SM2-W10 replaces"
+    source_url: https://www.firstalert.com/products/hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Hardwire Smoke Alarm with 10-Year Battery Backup SM2-W10 (product page)"
+    checked: "2026-12-07"
+  - id: smi105-status
+    label: The SMI105-AC page now
+    value: "When we checked, the SMI105-AC store listings showed as sold out or backordered, and that page did not itself name the SM2-W10. It still lists the 9120LBL as the model the SMI105-AC replaces"
+    source_url: https://www.firstalert.com/products/interconnect-hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Interconnect Hardwire Smoke Alarm with 10-Year Battery Backup SMI105-AC (product page)"
+    checked: "2026-12-07"
+  - id: chain-gap
+    label: If you still have 9120LBL alarms
+    value: "The 9120LBL is two steps back (9120LBL, then SMI105-AC, then SM2-W10), and the SM2-W10's online compatible list names the SMI105-AC but not the 9120LBL. First Alert did not say whether an SM2-W10 can share a loop with 9120LBL units when we checked"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Interconnected%20Alarms.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Special Requirements for Interconnected Alarms"
+    checked: "2026-12-07"
+  - id: sibling
+    label: Same alarm with AA batteries
+    value: "The same guide covers the SM2-W01, which uses two replaceable AA batteries instead of the sealed backup, and the SC2-W01 and SC2-W10 smoke + CO versions"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: successor
+    label: Newer model
+    value: "The SM2-W10 is a current model; the product page did not name a newer replacement when we checked"
+    source_url: https://www.firstalert.com/products/hardwire-smoke-alarm-with-10-year-battery-backup
+    source_title: "First Alert — Hardwire Smoke Alarm with 10-Year Battery Backup SM2-W10 (product page)"
+    checked: "2026-12-07"
+  - id: electrician
+    label: Who should do the swap
+    value: "First Alert's guide says a licensed electrician must do the wiring, and NFPA says only qualified electricians should install hardwired smoke alarms. This page reads First Alert's documents; it is not wiring advice"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-07"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-07"
+related: [first-alert-smi105-ac, first-alert-sm2-w01, first-alert-smi100-ac, first-alert-smico105-ac]

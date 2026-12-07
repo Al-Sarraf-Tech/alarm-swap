@@ -38,6 +38,7 @@ const pages = {
   "first-alert-smi100-ac": ["first-alert-smi100-ac"],
   "first-alert-smi105-ac": ["first-alert-smi105-ac"],
   "first-alert-sm2-w01": ["first-alert-sm2-w01"],
+  "first-alert-sm2-w10": ["first-alert-sm2-w10"],
   "first-alert-sm100v-ac": ["first-alert-sm100v-ac"],
   "first-alert-smco100v-ac": ["first-alert-smco100v-ac"],
   "first-alert-smco110v-ac": ["first-alert-smco110v-ac"],
