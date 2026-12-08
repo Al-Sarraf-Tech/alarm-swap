@@ -20,7 +20,6 @@ const asins = {
 // Named on a page, but there is no model file for it.
 const extras = {
   "kidde-ka-b3": { brand: "Kidde", model: "KA-B3" },
-  "first-alert-sc2-w10": { brand: "First Alert", model: "SC2-W10" },
   "kidde-hd135f": { brand: "Kidde", model: "HD135F" },
   "kidde-50sa10-s": { brand: "Kidde", model: "50SA10-S" },
   "kidde-50cua10-s": { brand: "Kidde", model: "50CUA10-S" },
@@ -40,6 +39,7 @@ const pages = {
   "first-alert-sm2-w01": ["first-alert-sm2-w01"],
   "first-alert-sm2-w10": ["first-alert-sm2-w10"],
   "first-alert-sc2-w01": ["first-alert-sc2-w01"],
+  "first-alert-sc2-w10": ["first-alert-sc2-w10"],
   "first-alert-sm100v-ac": ["first-alert-sm100v-ac"],
   "first-alert-smco100v-ac": ["first-alert-smco100v-ac"],
   "first-alert-smco110v-ac": ["first-alert-smco110v-ac"],
