@@ -1,0 +1,244 @@
+# Sources (all opened 2026-12-07): First Alert SC2-W01 product page, the
+# printed SC2/SM2 Series 120V guide PDF (900-00645-001-00 Rev B, 07/26,
+# ©2026), First Alert's online SM2 & SC2 installation guide (interconnect,
+# specifications and regular-maintenance pages), the SMICO100-AC product page,
+# First Alert's 10-Year Battery Alarms page, and NFPA's carbon monoxide and
+# smoke-alarm pages. CPSC returned HTTP 403, so it is linked only as the place
+# to check.
+# Not stated by First Alert: what the "A" in SC2-W01A means (the SC2-W01-T SKU
+# was not shown on the product page text we read), where on the
+# SC2-W01 the printed replacement date sits or its format, whether the
+# included plug fits an SMICO100-AC's existing harness, which of the listed
+# compatible models have "Smart Interconnect" (so pass on the CO pattern),
+# whether an SC2-W01 can share a loop with an SC9120B, and any successor.
+slug: first-alert-sc2-w01
+brand: First Alert
+model: SC2-W01
+aliases: [SC2-W01A]
+kind: Hardwired smoke + CO alarm (replaceable AA backup)
+title: "First Alert SC2-W01: smoke + CO, AA backup, chirps, expiry and what it replaces"
+description: "First Alert SC2-W01 wired photoelectric smoke and CO alarm with two AA backups: beep patterns, soft-tone warnings, what it links with and the SMICO100-AC it replaces."
+published: "2026-12-07"
+summary: >-
+  The SC2-W01 is First Alert's current wired 2-in-1 alarm: a photoelectric
+  smoke sensor and an electrochemical carbon monoxide sensor, backed up by two
+  replaceable AA batteries. Its product page lists it as the replacement for
+  the SMICO100-AC, which pairs an ionization smoke sensor with a single 9 V
+  battery. Smoke sounds three beeps and CO sounds four, and a softer six-tone
+  warning comes before the usual low-battery and end-of-life chirps. The guide
+  says to replace the whole unit every 10 years and also points to a printed
+  replacement date on the device for the CO sensor. First Alert's online
+  compatible list names the SMICO100-AC but not the older SC9120B.
+facts:
+  - id: sensor
+    label: Sensor type
+    value: "Photoelectric for smoke and electrochemical for carbon monoxide, per the product page specifications, which also list Precision Detection among the features. The guide says every smoke sensor in the SM2/SC2 series is photoelectric"
+    source_url: https://www.firstalert.com/products/hardwire-combination-smoke-carbon-monoxide-alarm-with-battery-backup
+    source_title: "First Alert — Hardwire Combination Smoke & Carbon Monoxide Alarm with Battery Backup SC2-W01 (product page)"
+    checked: "2026-12-07"
+  - id: sensor-change
+    label: A different smoke sensor from the SMICO100-AC
+    value: "The SMICO100-AC, which First Alert says the SC2-W01 replaces, is listed on its own page as electrochemical plus ionization with one 9 V backup battery. So the swap keeps the CO sensor type but changes the smoke sensor and the battery. Both pages carry the same general note that using both smoke-sensor types gives the most protection; neither explains the change"
+    source_url: https://www.firstalert.com/products/interconnect-hardwire-2-in-1-smoke-carbon-monoxide-alarm-with-battery-backup
+    source_title: "First Alert — Interconnect Hardwire 2-in-1 Smoke and Carbon Monoxide Alarm with Battery Backup SMICO100-AC (product page)"
+    checked: "2026-12-07"
+  - id: nfpa-sensor
+    label: What NFPA says about the two smoke sensors
+    value: "NFPA says ionization alarms respond better to flaming fires and photoelectric alarms to smoldering fires, and that photoelectric is the better pick near kitchens and bathrooms to cut nuisance alarms"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-07"
+  - id: power
+    label: Power
+    value: "Wired to a 24-hour 120 V AC, 60 Hz pure sine wave circuit that a switch, dimmer or ground fault circuit interrupter cannot turn off; the specifications give 0.7 A. The guide says a licensed electrician must do the wiring and installation. If AC fails, the backup lets it sound for at least 4 minutes, and a weak battery should still give at least 7 days of protection"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: battery-types
+    label: Backup battery
+    value: "Two replaceable AA batteries. The guide names Kendal LR6, Energizer E91 or Duracell MN1500, says to use only those and never rechargeables, and the product page lists two AA alkalines. The 10-year sealed version is the SC2-W10"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-Operation%20%26%20Features/Regular%20Maintenance.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Regular Maintenance"
+    checked: "2026-12-07"
+  - id: outage
+    label: Power cut
+    value: "The guide says that on a linked loop under AC power every unit sounds when one senses smoke or CO, but during an outage only units with battery backup keep sending and receiving signals, and AC-only units stop working"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Interconnected%20Alarms.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Special Requirements for Interconnected Alarms"
+    checked: "2026-12-07"
+  - id: co-alarm
+    label: CO alarm sound
+    value: "Four beeps, a pause, then four beeps, with the red light flashing. The guide says that cycle repeats for 15 minutes and then the pause stretches to one minute. Smoke is a different pattern: three beeps, a pause, three beeps"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: co-what-to-do
+    label: If the CO alarm sounds
+    value: "The guide says to get to fresh air outdoors or at an open door or window, make sure everyone is accounted for, call 911 or the fire department, then press Test/Silence, and to stay out until responders arrive and the alarm is back to normal. If it goes off again within 24 hours, it says to have a qualified appliance technician check fuel-burning equipment. NFPA gives the same move-to-fresh-air-and-call advice"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide
+    source_title: "NFPA — Carbon Monoxide Safety"
+    checked: "2026-12-07"
+  - id: co-silence
+    label: Silencing a CO alarm
+    value: "Pressing Test/Silence quiets the CO horn for up to 5 minutes; the guide says it sounds again after that if CO stays at a dangerous level. A smoke alarm silence lasts up to about 10 minutes. The guide says silencing does not fix a CO problem"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: co-levels
+    label: CO levels that trigger it
+    value: "The guide repeats the UL 2034 alarm points: within 4 to 15 minutes at 400 ppm, 10 to 50 minutes at 150 ppm and 60 to 240 minutes at 70 ppm. It says the unit is designed not to alarm at a steady 30 ppm for 30 days and is not meant to detect CO below about 30 ppm"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: date-location
+    label: Where the date is
+    value: "The guide says a replacement date appears on the device and that past it the CO sensor may no longer be accurate, so the unit should be replaced right away. It does not say where on the SC2-W01 that date is or how it is written. First Alert's general alarm page says to look for the manufacture date on the back"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: date-back
+    label: First Alert's general date check
+    value: "First Alert's 10-year alarms page says to read the manufacture date on the back of smoke and CO alarms and replace any that are 10 years old or more"
+    source_url: https://www.firstalert.com/pages/10year
+    source_title: "First Alert — 10-Year Battery Alarms (How to check your alarms)"
+    checked: "2026-12-07"
+  - id: lifespan
+    label: When to replace
+    value: "The guide's cover says the alarm must be replaced every 10 years. Its silence section says the 10-year end-of-life timer starts when the pull tab is removed from the battery compartment; it does not say whether the AA model ships with a pull tab. Which comes first, that timer or the printed replacement date, is not stated"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: pre-warning
+    label: Soft-tone warnings
+    value: "Before the normal chirps, the alarm plays a soft, descending six-tone beep. For low battery the yellow light flashes every 2 seconds, which the guide says comes 5 to 7 days ahead of the real low-battery warning; for end of life it pairs the tone with 5 yellow flashes every 6 seconds. The product page calls these SoftCue replacement reminders"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: low-battery
+    label: Low-battery signal
+    value: "One chirp a minute with one yellow flash in time with it, then one yellow flash every 6 seconds. The guide says this should last 7 days but to change both AAs right away. With AC present, Test/Silence quiets the chirp for up to 8 hours"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-Operation%20%26%20Features/Regular%20Maintenance.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Regular Maintenance"
+    checked: "2026-12-07"
+  - id: end-of-life
+    label: End-of-life and fault signals
+    value: "Five chirps a minute with five yellow flashes means the alarm has reached end of life; Test/Silence quiets that for about 2 days at a time, and the guide does not say how many times. Three chirps a minute with three yellow flashes is the malfunction signal, meaning the unit needs replacing. A flashing yellow light with no sound means it needs cleaning"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: latch
+    label: Which unit went off
+    value: "On a linked loop only the alarm that sensed the danger flashes red. Afterwards it keeps blinking red until you test it: 4 seconds on and 4 off after CO, 2 on and 2 off after smoke. The guide says this latch only works on AC power"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: smart-interconnect
+    label: Do the other alarms sound the CO pattern?
+    value: "The guide says Smart Interconnect lets this alarm link with First Alert and BRK smoke, heat and Smart Interconnect CO alarms. On smoke every linked alarm sounds the smoke pattern; on CO only Smart Interconnect alarms sound the CO pattern, and others stay silent. It does not say which of the models on its compatible list have Smart Interconnect"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: interconnect
+    label: Interconnect limits
+    value: "Up to 18 compatible units on one loop, no more than 12 of them smoke alarms, all on the same fuse or breaker, with less than 1,000 feet of interconnect wire, in one single-family home"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Interconnected%20Alarms.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Special Requirements for Interconnected Alarms"
+    checked: "2026-12-07"
+  - id: compatible
+    label: What it links with
+    value: "First Alert's online list names the SM100V-AC, SM110V-AC, SM300-AC, SMI100-AC, SMI105-AC and SM110LED-AC smoke alarms, the C01-W01 and CO6-W01A (Nova), the SMCO100V-AC, SMCO110V-AC, SMICO100-AC, SMICO105-AC, SMCO600NV-AC, SMCO600NV-ACA and SMCO110LED-AC combos, the RM4 relay, and the SLED177 strobe through an RM4. The older SC9120B is not on it, and neither are the other SM2/SC2 models or the SC5"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Interconnected%20Alarms.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Special Requirements for Interconnected Alarms"
+    checked: "2026-12-07"
+  - id: sc5
+    label: SC5 smart alarm
+    value: "The product page says the SC2-W01 works with First Alert's SC5 smart smoke and CO alarm, so that when one sounds they all sound and you get phone alerts. The online compatible list does not include the SC5, so the two First Alert sources do not match, and the product page itself says to see the manual for compatible models"
+    source_url: https://www.firstalert.com/products/hardwire-combination-smoke-carbon-monoxide-alarm-with-battery-backup
+    source_title: "First Alert — Hardwire Combination Smoke & Carbon Monoxide Alarm with Battery Backup SC2-W01 (product page)"
+    checked: "2026-12-07"
+  - id: plug
+    label: Wiring plug and mounting
+    value: "The product page says a quick-connect plug and an optional easy-fit mounting plate are included. It does not say whether that plug fits the harness an SMICO100-AC or SC9120B left behind, so check the wiring when you swap"
+    source_url: https://www.firstalert.com/products/hardwire-combination-smoke-carbon-monoxide-alarm-with-battery-backup
+    source_title: "First Alert — Hardwire Combination Smoke & Carbon Monoxide Alarm with Battery Backup SC2-W01 (product page)"
+    checked: "2026-12-07"
+  - id: placement
+    label: Where not to put it
+    value: "The guide says to avoid garages, furnace rooms, crawl spaces and unfinished attics, to keep it at least 10 feet from stoves, furnaces, water heaters and space heaters where possible, at least 5 feet from cooking appliances, 10 feet from very humid areas and 36 inches from ceiling fans or supply registers, and out of spots colder than 40°F or hotter than 100°F"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: co-placement
+    label: How many CO alarms
+    value: "The guide relays NFPA's advice for a CO alarm centrally outside each sleeping area, with extra ones in bedrooms and on every level for added protection. NFPA's own CO page says outside each sleeping area and on every level, interconnected, and to follow the maker's mounting instructions"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide
+    source_title: "NFPA — Carbon Monoxide Safety"
+    checked: "2026-12-07"
+  - id: specs
+    label: Size, weight and sound
+    value: "85 dB at 10 feet. The product page lists 5.2 by 5.2 inches, 1.76 inches tall and 0.6 lb; the online specifications give a 5-inch diameter, 1.77-inch depth and 254.7 g with batteries (273.3 g with the 5.6-inch trim ring). First Alert does not explain the small size difference"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Specifications.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Specifications"
+    checked: "2026-12-07"
+  - id: testing
+    label: How often to test
+    value: "First Alert's guide says to test at least once a week and vacuum the cover at least once a month. NFPA says to test smoke and CO alarms at least once a month. Weekly testing meets both"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide
+    source_title: "NFPA — Carbon Monoxide Safety"
+    checked: "2026-12-07"
+  - id: standards
+    label: Listing and warranty
+    value: "The product page says it conforms to the UL 217 10th edition and UL 2034 standards and lists a 10-year limited warranty and UPC 194160017364. The guide is for single-family homes, not boats or RVs"
+    source_url: https://www.firstalert.com/products/hardwire-combination-smoke-carbon-monoxide-alarm-with-battery-backup
+    source_title: "First Alert — Hardwire Combination Smoke & Carbon Monoxide Alarm with Battery Backup SC2-W01 (product page)"
+    checked: "2026-12-07"
+  - id: model-numbers
+    label: Model numbers
+    value: "The product page shows model SC2-W01. The guide covers the SC2-W01 and SC2-W01A together but does not say what the A suffix means; First Alert's store showed the SC2-W01 as unavailable when we checked"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+  - id: sibling
+    label: Same alarm with a sealed battery
+    value: "The same guide covers the SC2-W10, which has a 10-year sealed backup instead of AAs, and the smoke-only SM2-W01 and SM2-W10"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10012/900-00645-001-00.pdf
+    source_title: "First Alert — SM2/SC2 Installation Guide (AC), 900-00645-001-00 Rev B (PDF)"
+    checked: "2026-12-07"
+replacement:
+  - id: replaces
+    label: What it replaces
+    value: "First Alert's specifications list the SMICO100-AC as the model the SC2-W01 replaces"
+    source_url: https://www.firstalert.com/products/hardwire-combination-smoke-carbon-monoxide-alarm-with-battery-backup
+    source_title: "First Alert — Hardwire Combination Smoke & Carbon Monoxide Alarm with Battery Backup SC2-W01 (product page)"
+    checked: "2026-12-07"
+  - id: smico100-status
+    label: The SMICO100-AC page now
+    value: "When we checked, the SMICO100-AC page showed it as unavailable and did not itself name the SC2-W01. It still lists the SC9120B as the model the SMICO100-AC replaces"
+    source_url: https://www.firstalert.com/products/interconnect-hardwire-2-in-1-smoke-carbon-monoxide-alarm-with-battery-backup
+    source_title: "First Alert — Interconnect Hardwire 2-in-1 Smoke and Carbon Monoxide Alarm with Battery Backup SMICO100-AC (product page)"
+    checked: "2026-12-07"
+  - id: chain-gap
+    label: If you still have SC9120B alarms
+    value: "The SC9120B is two steps back (SC9120B, then SMICO100-AC, then SC2-W01), and the SC2-W01's online compatible list names the SMICO100-AC but not the SC9120B. First Alert did not say whether a new SC2-W01 can share a loop with SC9120B units when we checked"
+    source_url: https://docs.firstalert.com/sc2-sm2-ac-im/en-us/Content/SC2-W01A_W10A/Interconnected%20Alarms.htm
+    source_title: "First Alert — SM2 & SC2 Installation Guide (online): Special Requirements for Interconnected Alarms"
+    checked: "2026-12-07"
+  - id: successor
+    label: Newer model
+    value: "The SC2-W01 is a current model; the product page did not name a newer replacement when we checked"
+    source_url: https://www.firstalert.com/products/hardwire-combination-smoke-carbon-monoxide-alarm-with-battery-backup
+    source_title: "First Alert — Hardwire Combination Smoke & Carbon Monoxide Alarm with Battery Backup SC2-W01 (product page)"
+    checked: "2026-12-07"
+  - id: electrician
+    label: Who should do the swap
+    value: "First Alert's guide says a licensed electrician must do the wiring and installation, and NFPA says only qualified electricians should install hardwired smoke alarms. This page reads First Alert's documents; it is not wiring advice"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-07"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-07"
+related: [first-alert-smico100-ac, first-alert-smico105-ac, first-alert-sm2-w01, first-alert-sm2-w10, first-alert-smi100-ac]
