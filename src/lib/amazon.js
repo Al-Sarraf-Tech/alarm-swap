@@ -77,6 +77,7 @@ const pages = {
   "firex-i4618ac-replacement": ["kidde-20sar", "kidde-20-9003", "first-alert-adf"],
   "mix-brands-interconnected-alarms": ["kidde-20-9003", "kidde-ka-b3"],
   "which-kidde-adapter-20-9003-ka-f2-ka-b2-ka-b3": ["kidde-20-9003", "kidde-ka-b3"],
+  "kidde-wire-free-interconnect-vs-hardwired-interconnect": ["kidde-20sar-vrf", "kidde-20sar"],
   "heat-alarm-vs-smoke-alarm": ["kidde-hd135f"],
   "strobe-smoke-alarms-deaf-hard-of-hearing": ["kidde-50sa10-s", "kidde-50cua10-s"],
   "combo-smoke-co-vs-separate-co-alarm": ["kidde-30cua10", "kidde-kn-cob-ic", "first-alert-smico100-ac"],

@@ -1,0 +1,260 @@
+# Guide pages: prose lives in `intro`/`body` (no numbers or claims that aren't
+# backed by a fact on the same page); every factual statement is a `facts` item
+# with its own source. `npm run check` enforces source_url/source_title/checked.
+# Sources (all opened 2026-12-09): Kidde wire-free interconnect user guide
+# UG_RF-AC-CU-SM_En (P/N G-000074-00 EN Rev. A), PDS_20SAR-VRF and
+# PDS_30CUAR-VRF data sheets, 20SAR-VRF and 30CUAR-VRF product pages, Kidde
+# hardwired interconnectivity guide (CompatGuide_Zinnia_Hardwired, ©2026),
+# Kidde "What Other Products Will Kidde Alarms Interconnect With?" and "How
+# Wireless Smoke Alarms Work" articles, NFPA smoke-alarm and
+# installing-and-maintaining pages, USFA smoke-alarms page. CPSC returned
+# HTTP 403, so it is linked only as the place to check.
+# Not stated by Kidde: the wire-free radio band or range for the VRF models,
+# a wire-free device cap in the user guide (only the product pages say 12),
+# whether an alarm that is only on the red wire has its alarm passed on by
+# radio to battery-only wire-free units, and how the listed battery wire-free
+# models (20SDR-VRF etc.) are powered (the guide lists them by number only).
+slug: kidde-wire-free-interconnect-vs-hardwired-interconnect
+title: "Kidde wire-free interconnect (VRF) vs a hardwired interconnect loop: what's different?"
+short_title: "Kidde wire-free vs hardwired interconnect"
+description: "How Kidde's VRF wire-free interconnect differs from the red-wire hardwired loop: which models join each, the limits, mixing both in one home, and what Kidde leaves unsaid."
+published: "2026-12-09"
+intro: >-
+  Kidde links its alarms two ways. The older way is the hardwired loop, where
+  the alarms share a third interconnect wire run with the house wiring. The
+  newer way is Kidde's wire-free interconnect, sold on models ending in VRF,
+  where the alarms talk by radio once you pair them. Some VRF alarms do both
+  at once. This page sets the two side by side from Kidde's own guide, data
+  sheets and support articles, plus NFPA and USFA, opened on the date shown.
+  Where Kidde does not say something, this page says so instead of guessing.
+  It is not wiring advice.
+related_guides:
+  - mix-brands-interconnected-alarms
+  - replace-hardwired-smoke-alarm-with-battery-or-wireless
+  - nfpa-72-usfa-hardwired-interconnected-smoke-alarms
+  - kidde-20sa10-vs-20sar-vs-30cua10
+sections:
+  - heading: "The short answer"
+    body: >-
+      Both methods make every linked alarm sound when one does. They differ in
+      what carries the signal, which models can join, and what has to be done
+      before the link works.
+    facts:
+      - id: two-modes
+        value: "Kidde's wire-free interconnect user guide says its VRF models can connect two ways: by radio signal between units (Wire-Free Interconnect) and through the home's AC wiring (AC hardwire interconnect)."
+        source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+        source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+        checked: "2026-12-09"
+      - id: vrf-models
+        value: "That guide covers four alarms: Kidde 20SAR-VRF (smoke) and 30CUAR-VRF (smoke + CO), and Firex SMACFEX-VRF (smoke) and CUACFEX-VRF (smoke + CO). All four run on 120 V AC with AA backup batteries and voice alerts."
+        source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+        source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+        checked: "2026-12-09"
+      - id: product-page-purpose
+        value: "Kidde's 20SAR-VRF page pitches the wire-free link for parts of a home without existing wiring, such as additions and basements, by linking the hardwired alarm to Kidde's wire-free battery alarms."
+        source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-wire-free-interconnect-hardwired-with-aa-backup-battery
+        source_title: "Kidde — Smoke Alarm, Wire-Free Interconnect, Hardwired with AA Backup Battery 20SAR-VRF (product page)"
+        checked: "2026-12-09"
+      - id: nfpa-either
+        value: "NFPA says interconnecting all smoke alarms gives the best protection and that interconnection can be done with hard-wiring or with wireless technology."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+        source_title: "NFPA — Installing and maintaining smoke alarms"
+        checked: "2026-12-09"
+      - id: usfa-rf
+        value: "USFA lists radio-frequency (wireless) smoke alarms, which pass the signal from one to the next without wires, as a type you can buy, and says smoke alarms should be interconnected so that when one sounds they all sound."
+        source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+        source_title: "USFA — Smoke alarms"
+        checked: "2026-12-09"
+  - heading: "Side by side"
+    body: >-
+      One card for each kind of link. The VRF alarms appear on both cards
+      because they can use both.
+    rows:
+      - brand: Hardwired loop (interconnect wire)
+        facts:
+          - id: hw-how
+            label: What carries the signal
+            value: "The home's wiring. The alarm harness has black (hot), white (neutral) and red wires; the red wire runs to the red wires of the other alarms in the set. For a single alarm that is not linked, Kidde says to leave the red wire capped and connected to nothing"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: hw-needs
+            label: What it needs to work
+            value: "The AC wiring has to be done correctly and the quick-connect plug attached to the alarm. All linked units must be on one circuit, the interconnect wire must run in the same cable or raceway as the power wires, and its resistance may be no more than 10 ohms"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: hw-circuit
+            label: Circuit
+            value: "The data sheet asks for a single continuous (non-switched) power line that is not protected by a ground fault interrupter, and the guide warns against power from square-wave or modified-sine-wave inverters"
+            source_url: https://brand.kidde.com/m/54d6c47ad1f81f05/original/PDS_20SAR-VRF.pdf
+            source_title: "Kidde — DETECT Series Model 20SAR-VRF Product Data Sheet (PDF)"
+            checked: "2026-12-09"
+          - id: hw-limits
+            label: Limits
+            value: "Up to 24 Kidde devices on one loop, with no more than 1000 ft of wire from first to last unit. Within that, Kidde cites an NFPA cap of 12 smoke or smoke/CO alarms and 18 alarms in total, plus up to 6 strobes or relay modules"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: hw-models
+            label: Which models can join
+            value: "Kidde's hardwired guide lists current and past Kidde and Firex AC models, including 20SA10, 20SAR, 20SAR-W, 30CUA10, 30CUAR, 30CUAR-W and the four VRF models (full signals), and older i12040, i4618AC, P12040 and RF-SM-ACDC units that pass smoke but not CO. Relay modules SM120X and CO120X answer only the smoke or only the CO signal"
+            source_url: https://brand.kidde.com/m/391fc30795fc1583/original/CompatGuide_Zinnia_Hardwired.pdf
+            source_title: "Kidde — Hardwired Interconnectivity Guide (PDF)"
+            checked: "2026-12-09"
+          - id: hw-setup
+            label: Setup after wiring
+            value: "None beyond correct wiring is described: the guide says the hardwire link works once the AC wiring is done and the plug is attached. Wire-free pairing steps are a separate process"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+        models: [kidde-20sar, kidde-30cuar, kidde-20sa10, kidde-30cua10, kidde-20sar-vrf]
+      - brand: Kidde wire-free interconnect (VRF, radio)
+        facts:
+          - id: wf-how
+            label: What carries the signal
+            value: "Radio signals between units. Kidde's guide gives no radio band or range for the VRF models; it says only that range and performance vary with the surroundings"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: wf-needs
+            label: What it needs to work
+            value: "Pairing. The wire-free link does nothing until the enrollment steps are done: put each unit in ready mode with its side button, pick one as a temporary host, let the others join, then close the network and check that the spoken device count matches what you installed. Kidde suggests doing this on a table before mounting"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: wf-models
+            label: Which models can join
+            value: "Only the ones on the guide's wire-free list: RGSDR-RW, RGCUDR-RW, 20SAR-VRF, 20SDR-VRF, 30CUAR-VRF, 30CUDR-VRF, SMACFEX-VRF, SMDCFEX-VRF, CUACFEX-VRF and CUDCFEX-VRF. The guide lists them by number and does not describe each one's power source"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: wf-legacy
+            label: Older Kidde wireless alarms
+            value: "Not compatible. The guide says these wire-free devices do not work with earlier Kidde RF or wireless legacy devices"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: wf-limits
+            label: Limits
+            value: "The 20SAR-VRF and 30CUAR-VRF product pages say the wire-free link can tie together up to 12 compatible alarms. The user guide states no wire-free count of its own"
+            source_url: https://www.kidde.com/products/combo-alarms/smoke-co-alarm-hardwired-with-aa-backup-battery
+            source_title: "Kidde — Smoke + CO Alarm, Wire-Free Interconnect, Hardwired with AA Backup Battery 30CUAR-VRF (product page)"
+            checked: "2026-12-09"
+          - id: wf-one-network
+            label: One network per home
+            value: "Kidde supports only one wire-free network in a home. If a unit will not join because of distance or obstacles, the guide says to move it rather than start a second network"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: wf-where
+            label: Where Kidde allows it
+            value: "Ordinary indoor spaces in single-family homes only. The guide says it is not designed for outdoor use, multi-family homes, apartment buildings or commercial buildings"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: wf-power-loss
+            label: During a power cut
+            value: "Once pairing is complete, Kidde says the wire-free features keep working even if AC power is lost"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: wf-lost
+            label: If the link drops
+            value: "The alarm chirps every 30 seconds, blinks amber every 30 seconds and says \"Wireless Interlink Connection Lost\" every 60 seconds (every 15 minutes after the first hour). Kidde's fixes, in order: hush for 24 hours, remount the alarm on its bracket, reset that unit's wireless settings and pair again, try another spot or swap units to test for interference or distance, then call Kidde"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: wf-battery
+            label: Batteries and the network
+            value: "Changing the AA batteries does not erase the pairing, but the alarm can take up to 15 minutes to reconnect. Kidde also notes that a poor wire-free signal may shorten battery life"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+          - id: wf-locate
+            label: Finding the alarm that started it
+            value: "Wire-free units have a Locate feature: press the button on any unit that did not start the alarm and all wire-free units except the one(s) sensing smoke or CO go quiet for two minutes"
+            source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+            source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+            checked: "2026-12-09"
+        models: [kidde-20sar-vrf]
+  - heading: "Using both in one home"
+    body: >-
+      A VRF alarm can sit on an existing red-wire loop and also pair by radio,
+      which is how Kidde pitches it for an addition or basement. Kidde's guide
+      adds a few cautions for that mixed setup.
+    facts:
+      - id: mixed-disrupt
+        value: "Kidde's guide warns that in a mixed system of hardwired and wire-free devices, a power loss or a fault in one device can disrupt communication between alarms, and points to its troubleshooting table to restore the network."
+        source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+        source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+        checked: "2026-12-09"
+      - id: mixed-locate
+        value: "Alarms without wireless cannot receive the Locate command, so a wired-only alarm on the loop keeps sounding until the alarm that started it is hushed or the smoke or CO clears."
+        source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+        source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+        checked: "2026-12-09"
+      - id: mixed-relay-not-stated
+        value: "Not stated by Kidde: the documents we read do not say in plain words whether an alarm that is only on the red wire (a 20SAR, say) has its alarm passed on by a VRF unit to battery-only wire-free units. Test the whole set after setup, as the guide asks, and ask Kidde if your layout depends on it."
+        source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+        source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+        checked: "2026-12-09"
+      - id: mixed-co
+        value: "Smoke-only models do not sense CO, but the guide says they still receive and pass on a CO alarm signal from a linked CO or combination alarm. On the hardwired list, older models such as the i12040 and RF-SM-ACDC pass smoke signals only, not CO."
+        source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+        source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+        checked: "2026-12-09"
+      - id: mixed-test
+        value: "After pairing and mounting every device, Kidde asks you to open the network with two presses of the side button on one installed unit, wait for the others to say they are connected, close it again, and confirm the spoken device count matches the number installed."
+        source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+        source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
+        checked: "2026-12-09"
+  - heading: "Does it work with First Alert, X-Sense or other brands?"
+    facts:
+      - id: other-makers
+        value: "The 20SAR-VRF and 30CUAR-VRF data sheets say the alarm is not designed to be interconnected with other manufacturers' products unless otherwise specified, and point to the user guide for the compatible list. The wire-free list in that guide has only Kidde and Firex model numbers."
+        source_url: https://brand.kidde.com/m/1f67acf0c3cde8e9/original/PDS_30CUAR-VRF.pdf
+        source_title: "Kidde — DETECT Series Model 30CUAR-VRF Product Data Sheet (PDF)"
+        checked: "2026-12-09"
+      - id: kidde-article-brk
+        value: "For the hardwired loop, Kidde's interconnect article names a short list of older First Alert and BRK models it tested with Kidde alarms (SA4121B, 4120, 4919, 5919, 86 RAC and a few others), says any unit not on its lists is not compatible, and warns that other brands' systems could cause nuisance alarms, failure to alarm or damage. The article names no other brand's wireless alarms."
+        source_url: https://www.kidde.com/support/smoke-alarms/kidde-interconnectivity
+        source_title: "Kidde — What Other Products Will Kidde Alarms Interconnect With?"
+        checked: "2026-12-09"
+      - id: nfpa-same-maker
+        value: "NFPA says interconnected alarms should all come from the same manufacturer, because alarms that are not compatible may not sound."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+        source_title: "NFPA — Installing and maintaining smoke alarms"
+        checked: "2026-12-09"
+  - heading: "Where Kidde's pages don't line up"
+    body: >-
+      Two Kidde sources disagree or leave gaps. Both versions are shown so you
+      can check your own alarm's guide.
+    facts:
+      - id: conflict-count
+        value: "The data sheets say the alarm interconnects with up to 24 Kidde devices (the hardwired figure), while the product pages say the wire-free link joins up to 12 compatible alarms. The user guide gives the 24-device figure for hardwired loops only and no number for wire-free. Planning for 12 alarms or fewer stays inside both."
+        source_url: https://brand.kidde.com/m/54d6c47ad1f81f05/original/PDS_20SAR-VRF.pdf
+        source_title: "Kidde — DETECT Series Model 20SAR-VRF Product Data Sheet (PDF)"
+        checked: "2026-12-09"
+      - id: conflict-old-wireless
+        value: "Kidde's \"How Wireless Smoke Alarms Work\" article gives a 434.3 band and about 300 ft open-air range, but it names only the older RF-SM-ACDC and RF-SM-DC with dip switches. The VRF guide says its devices do not work with earlier Kidde RF devices, so those figures should not be read as VRF specs."
+        source_url: https://www.kidde.com/support/smoke-alarms/wireless-alarms-function
+        source_title: "Kidde — How Wireless Smoke Alarms Work"
+        checked: "2026-12-09"
+      - id: conflict-rfsm-wired
+        value: "The RF-SM-ACDC is on Kidde's hardwired list (smoke signal only) even though it is a legacy wireless model the VRF guide excludes from the radio link. So it can share a red-wire loop with a VRF alarm per that list, but not pair with it by radio."
+        source_url: https://brand.kidde.com/m/391fc30795fc1583/original/CompatGuide_Zinnia_Hardwired.pdf
+        source_title: "Kidde — Hardwired Interconnectivity Guide (PDF)"
+        checked: "2026-12-09"
+  - heading: "Who should do the wiring?"
+    facts:
+      - id: electrician
+        value: "Kidde's guide says all connections should be made by a qualified electrician, and NFPA and USFA both say only qualified electricians should install hardwired smoke alarms. Pairing the wire-free link is button presses only and needs no extra wiring."
+        source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+        source_title: "NFPA — Smoke Alarm Information"
+        checked: "2026-12-09"
+      - id: recalls
+        value: "Before reusing an older alarm on a loop, search CPSC's recall list for its exact model. CPSC's site returned HTTP 403 to this check, so this page makes no recall claim."
+        source_url: https://www.cpsc.gov/Recalls
+        source_title: "CPSC — Recalls & Product Safety Warnings"
+        checked: "2026-12-09"
