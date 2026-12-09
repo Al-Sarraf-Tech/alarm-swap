@@ -1,0 +1,218 @@
+# Sources (all opened 2026-12-08): Kidde 20SAR-VRF product page, Kidde
+# PDS_20SAR-VRF data sheet (©2026), Kidde wire-free interconnect user guide
+# UG_RF-AC-CU-SM_En (P/N G-000074-00 EN Rev. A; covers 20SAR-VRF,
+# 30CUAR-VRF, SMACFEX-VRF, CUACFEX-VRF), Kidde hardwired interconnectivity
+# guide (CompatGuide_Zinnia_Hardwired, ©2026), NFPA smoke-alarm page and
+# NFPA installing-and-maintaining page. CPSC returned HTTP 403, so it is
+# linked only as the place to check.
+# Not stated by Kidde: which older model the 20SAR-VRF replaces, any
+# successor, wireless range or radio band, a cap on wire-free devices in the
+# guide (only the product page says 12), whether a wired-only alarm passes a
+# signal on to wire-free units, the date-code format, or a single-pack
+# ordering number (the data sheet lists a 3-pack only).
+slug: kidde-20sar-vrf
+brand: Kidde
+model: 20SAR-VRF
+aliases: []
+kind: Hardwired smoke alarm (AA backup, wire-free interconnect, voice)
+title: "Kidde 20SAR-VRF: wire-free interconnect smoke alarm, chirps, expiry and limits"
+description: "Kidde DETECT 20SAR-VRF: 120 V photoelectric smoke alarm with AA backup, voice, and wired plus wire-free interconnect. Chirps, expiry, pairing and limits."
+published: "2026-12-08"
+summary: >-
+  The 20SAR-VRF is a current Kidde DETECT smoke alarm that runs on 120 V house
+  power with two replaceable AA backup batteries, talks ("Fire!", "Low
+  Battery") and can link to other alarms two ways: over the red interconnect
+  wire and by radio to Kidde's wire-free interconnect models. It asks to be
+  replaced ten years after it is first powered. Kidde's pages name no model
+  it replaces and no successor. A few Kidde documents disagree on small
+  details, such as how often the amber light blinks for a low battery; both
+  versions are shown below.
+facts:
+  - id: sensor
+    label: Sensor type
+    value: "Photoelectric smoke sensor only. It does not sense carbon monoxide; the 30CUAR-VRF in the same user guide is the smoke + CO version"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, 85 mA maximum, through a plug-in quick connector, with two AA batteries as backup during outages"
+    source_url: https://brand.kidde.com/m/54d6c47ad1f81f05/original/PDS_20SAR-VRF.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR-VRF Product Data Sheet (PDF)"
+    checked: "2026-12-08"
+  - id: backup-batteries
+    label: Backup batteries
+    value: "Two replaceable AA alkaline cells, included. Kidde approves only Energizer E91, Gold Peak 15A or Golden Power GLR6A and says not to use lithium batteries. The guide adds: do not mix old and new cells or different battery types"
+    source_url: https://brand.kidde.com/m/54d6c47ad1f81f05/original/PDS_20SAR-VRF.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR-VRF Product Data Sheet (PDF)"
+    checked: "2026-12-08"
+  - id: battery-change
+    label: When to change the batteries
+    value: "Kidde's documents differ. The data sheet says every 6 months or when it chirps for low battery. The user guide says fresh cells last at least a year and suggests changing them at least once a year (or when clocks change). NFPA says alarms with replaceable batteries need a new battery at least once a year. Changing every 6 months satisfies all three"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: battery-access
+    label: Getting to the batteries
+    value: "The cover is sealed and does not come off. Kidde says to take the alarm off its bracket and release the wiring harness (press its tab) to reach the battery compartment. Swapping batteries does not erase the wire-free network, but the alarm can take up to 15 minutes to reconnect. The alarm will not lock onto the bracket if either AA cell is missing"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: date-location
+    label: Where the date is
+    value: "The guide's record box puts the date code on the back of the alarm. Before installing, Kidde asks you to write the install date and a replace-by date (10 years from first power-up) on the label on the side of the alarm with an oil-based permanent marker. The format of the date code is not stated"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: lifespan
+    label: When to replace
+    value: "Kidde says ten years after the alarm was installed, powered up and tested; it then enters End of Unit Life mode. NFPA's smoke-alarm page instead counts 10 years from the manufacturing date. If the two differ for your unit, the earlier date is the safer one to go by"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: nfpa-ten-years
+    label: What NFPA says about age
+    value: "NFPA says all smoke alarms must be replaced 10 years after their manufacturing date, and that chirping which continues after a new battery means the alarm is at end of life"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-08"
+  - id: eol-signal
+    label: End-of-life signal
+    value: "Two chirps and two amber blinks every 60 seconds, with the voice saying \"Replace Alarm\" (after the first hour the voice repeats only every 15 minutes). The Test/Hush button quiets it for 24 hours at a time during the first 7 days; after that it cannot be silenced and Kidde says to replace the alarm right away"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: low-battery
+    label: Low-battery signal
+    value: "One chirp with the voice \"Low Battery\" every 60 seconds; after an hour the voice drops to once every 15 minutes. The documents disagree on the light: the data sheet says one amber blink every 60 seconds, the user guide's troubleshooting table says the amber LED blinks every 6 seconds. Hush works for 24 hours at a time for the first 7 days only, and Kidde says to fit new batteries within 7 days"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: activate-battery
+    label: Chirping right after install
+    value: "If AC power is connected before the battery pull tab is removed, or a cell is missing or reversed, the alarm chirps and says \"Activate Battery\" every 60 seconds with an amber blink every 6 seconds. Kidde's fix is to pull the tab or install the batteries correctly; activation is confirmed by a beep"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: other-chirps
+    label: Other chirp patterns
+    value: "Three chirps every 60 seconds can mean three different things, told apart by the amber light and voice: one amber blink with \"Clean the Alarm\" (smoke sensor fault), three amber blinks with \"Replace Alarm\" (fatal fault), or four amber blinks with no voice (stuck Test/Hush or side button). Rapid nonstop chirping means the batteries are fully drained; a constant tone means an internal failure and the unit must be replaced"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: lost-link
+    label: Wire-free link lost
+    value: "One chirp and one amber blink every 30 seconds, with \"Wireless Interlink Connection Lost\" spoken every 60 seconds. Kidde's steps: hush it for 24 hours if needed, take the alarm off the bracket, turn it 90 degrees and put it back; if that fails, reset that alarm's wireless settings and re-pair it; then try another spot or swap it with another wire-free unit to check for distance or interference"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: fire-signal
+    label: Smoke/fire alarm signal
+    value: "Three long beeps, the spoken word \"Fire!\", a short pause, then repeating. The red LED flashes only on the alarm(s) that actually sensed the smoke, which is how you find the source"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: hush-locate
+    label: Hush and Locate
+    value: "Hush on the alarm that sensed smoke quiets it and the linked alarms for 8 to 10 minutes (dense smoke overrides it). Locate: pressing the button on a wire-free unit that did not sense smoke silences every wire-free unit except the source for two minutes. Kidde notes that wired-only models cannot receive Locate and keep sounding"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: interconnect-modes
+    label: Two ways to interconnect
+    value: "The guide describes two modes: wire-free (alarms talk by radio) and hardwire (alarms signal over the home's interconnect wire). The hardwire link only works if the AC quick connector is wired and attached. Once wire-free pairing is done, the wireless link keeps working during a power cut"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: wire-free-models
+    label: Wire-free partners
+    value: "The guide lists these as able to pair wire-free: RGSDR-RW, RGCUDR-RW, 20SAR-VRF, 20SDR-VRF, 30CUAR-VRF, 30CUDR-VRF and Firex SMACFEX-VRF, SMDCFEX-VRF, CUACFEX-VRF, CUDCFEX-VRF. It says these devices do not work with Kidde's earlier RF/wireless products, and that only one wire-free network per home is supported"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: hardwire-models
+    label: Wired partners
+    value: "Kidde's hardwired interconnectivity guide lists the 20SAR-VRF alongside current DETECT models such as 20SA10, 20SAR, 20SAR-W, 30CUA10 and 30CUAR as passing both smoke and CO signals over the wire, and older models such as i12040, i12060 and P12040 as passing smoke only. Kidde says its alarms are not designed to interconnect with other makers' products unless stated"
+    source_url: https://brand.kidde.com/m/391fc30795fc1583/original/CompatGuide_Zinnia_Hardwired.pdf
+    source_title: "Kidde — Interconnectivity Guide, Hardwired Interconnect Model Capability (PDF)"
+    checked: "2026-12-08"
+  - id: interconnect-limits
+    label: How many alarms
+    value: "Sources give two different numbers for two different things. The data sheet and guide allow up to 24 Kidde devices on one interconnected system, but within NFPA's limit of 12 smoke or smoke/CO alarms and 18 alarms in total, plus up to 6 strobes or relay modules; maximum interconnect wire run is 1,000 ft. The product page says the wire-free network supports up to 12 compatible alarms. The user guide does not give a separate wire-free device cap or a wireless range"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-wire-free-interconnect-hardwired-with-aa-backup-battery
+    source_title: "Kidde — Smoke Alarm, Wire-Free Interconnect, Hardwired with AA Backup Battery 20SAR-VRF (product page)"
+    checked: "2026-12-08"
+  - id: mixed-system
+    label: Mixing wired and wire-free alarms
+    value: "Kidde warns that in a mixed system a power loss or a fault in one device may disrupt communication between alarms. The guide does not say whether a wired-only alarm's signal is passed on by radio to wire-free units, or the other way round"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: pairing
+    label: Pairing the alarms
+    value: "Kidde suggests unboxing and powering all wire-free units on a table first. Press the side enrollment button once on each unit, then once more on one unit to make it the temporary host; each joining unit says \"Success, now connected\". Close the network with two quick presses on any unit and check that the spoken device count matches what you own. Holding the side button about 8 seconds resets that unit's wireless settings"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: where-not
+    label: Where it is meant to go
+    value: "Kidde limits the wireless model to ordinary indoor spots in single-family homes: not outdoors, not multi-family or apartment buildings, not commercial buildings, and not RVs or boats. The product page FAQ says it is not recommended for mobile homes, while the user guide still carries a general mobile-home installation section; the product page answer is the more specific one"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-wire-free-interconnect-hardwired-with-aa-backup-battery
+    source_title: "Kidde — Smoke Alarm, Wire-Free Interconnect, Hardwired with AA Backup Battery 20SAR-VRF (product page)"
+    checked: "2026-12-08"
+  - id: mounting
+    label: Mounting and connector
+    value: "Twist-on mounting bracket and a plug-in AC quick connector. Fits a standard single-gang box up to a 4-inch octagon junction box, on a wall or ceiling surface; Kidde says not to recess-mount. The alarm locks on in four positions, every 90 degrees. Size out of the box is 5 x 5 x 2 inches, 0.89 lb"
+    source_url: https://brand.kidde.com/m/54d6c47ad1f81f05/original/PDS_20SAR-VRF.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR-VRF Product Data Sheet (PDF)"
+    checked: "2026-12-08"
+  - id: test
+    label: How often to test
+    value: "Kidde says to press the Test/Hush button once a week, even though the alarm self-tests. NFPA says to test smoke alarms at least once a month. Weekly testing meets both"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: nfpa-interconnect
+    label: What NFPA says about linking alarms
+    value: "NFPA says interconnection can be done by hard-wiring or wireless technology, and that interconnected alarms should all come from the same manufacturer because incompatible alarms may not sound"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-08"
+  - id: warranty
+    label: Warranty
+    value: "10-year limited warranty from the date of purchase, batteries excluded. Opening the unit voids it"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-08"
+  - id: part-number
+    label: Ordering number
+    value: "The data sheet lists one ordering line: 21033921, a 3-pack (UPC 047871339211). It does not list a single-pack code"
+    source_url: https://brand.kidde.com/m/54d6c47ad1f81f05/original/PDS_20SAR-VRF.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR-VRF Product Data Sheet (PDF)"
+    checked: "2026-12-08"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The 20SAR-VRF is a current model. Its product page, data sheet and user guide do not name an older model it replaces or a newer one that replaces it. Its nearest wired-only sibling is the 20SAR, and the smoke + CO version with the same wire-free link is the 30CUAR-VRF"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-wire-free-interconnect-hardwired-with-aa-backup-battery
+    source_title: "Kidde — Smoke Alarm, Wire-Free Interconnect, Hardwired with AA Backup Battery 20SAR-VRF (product page)"
+    checked: "2026-12-08"
+  - id: adapter
+    label: Wiring adapter
+    value: "The data sheet lists only AC wiring with a plug-in quick connector and names no retrofit adapter. For an older Kidde ceiling plug, see the 20-9003 adapter page; whether that adapter is approved for the 20SAR-VRF by name is not stated in these documents"
+    source_url: https://brand.kidde.com/m/54d6c47ad1f81f05/original/PDS_20SAR-VRF.pdf
+    source_title: "Kidde — DETECT Series Model 20SAR-VRF Product Data Sheet (PDF)"
+    checked: "2026-12-08"
+  - id: who-installs
+    label: Who should do the swap
+    value: "Kidde's guide says all connections should be made by a qualified electrician, and NFPA says only qualified electricians should install hardwired smoke alarms. This page reads Kidde's documents; it is not wiring advice"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-08"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-08"
+related: [kidde-20sar, kidde-30cuar, kidde-30cuar-v, kidde-20sar9v, kidde-20sa10, kidde-20-9003, kidde-i12040, kidde-p12040]
