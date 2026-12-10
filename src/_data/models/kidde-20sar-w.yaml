@@ -1,0 +1,253 @@
+# Sources (all opened 2026-12-10, morning run): Kidde 20SAR-W product page,
+# Kidde PDS_20SAR-W data sheet (©2025), Kidde user guide UG_20SAR-W_30CUAR-W_EN
+# (P/N G-000047-00 EN Rev. A, ©2024; covers 20SAR-W and 30CUAR-W), Kidde smart
+# interconnectivity guide (CompatGuide_Smart, ©2025), NFPA smoke-alarm page and
+# NFPA installing-and-maintaining page. CPSC returned HTTP 403, so it is linked
+# only as the place to check.
+# Not stated by Kidde: which older model the 20SAR-W replaces, any successor,
+# whether the app names which wired (non-smart) alarm started an alarm, whether
+# a wired CO signal shows up in the app, the date-code format, whether the
+# 20-9003 adapter is approved for it by name, or a single-pack ordering number
+# (the data sheet lists a 3-pack only).
+slug: kidde-20sar-w
+brand: Kidde
+model: 20SAR-W
+aliases: []
+kind: Hardwired smoke alarm (AA backup, Wi-Fi, app alerts)
+title: "Kidde 20SAR-W: Wi-Fi smart smoke alarm, chirps, expiry and limits"
+description: "Kidde 20SAR-W: 120 V photoelectric smart smoke alarm with AA backup, Wi-Fi app alerts and a red-wire interconnect. Chirps, expiry, Wi-Fi limits."
+published: "2026-12-10"
+summary: >-
+  The 20SAR-W is a current Kidde smart smoke alarm. It runs on 120 V house
+  power with two replaceable AA backup batteries, links to other Kidde alarms
+  over the red interconnect wire, and sends smoke and low-battery alerts to
+  the Kidde app over 2.4 GHz Wi-Fi. It does not sense carbon monoxide and has
+  no voice (the 30CUAR-W in the same guide is the talking smoke + CO version).
+  It asks to be replaced ten years after it is first powered. Kidde's pages
+  name no model it replaces and no successor. Where Kidde's documents, or
+  Kidde and NFPA, disagree, both versions are shown below.
+facts:
+  - id: sensor
+    label: Sensor type
+    value: "Photoelectric smoke sensor only. The user guide's model table marks the 20SAR-W as smoke, no CO and no voice; the 30CUAR-W covered by the same guide is the smoke + CO model with voice"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: co-signal
+    label: CO signals from other alarms
+    value: "Even though it cannot sense CO, Kidde says it will receive and pass on a CO alarm signal from a wired CO or smoke/CO alarm on the same interconnect, sounding four quick beeps repeating every 5 seconds. Pressing its button while it is relaying a CO signal does nothing"
+    source_url: https://brand.kidde.com/m/224afaff3b947797/original/PDS_20SAR-W.pdf
+    source_title: "Kidde — Smart Smoke Alarm Model 20SAR-W Product Data Sheet (PDF)"
+    checked: "2026-12-10"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, 85 mA maximum, through a plug-in quick connector, with two AA batteries as backup. The product page FAQ says it cannot run on batteries alone for full operation: AC power is needed for Wi-Fi, and the batteries only cover outages"
+    source_url: https://www.kidde.com/products/smart/smart-smoke-alarm-hardwired-aa-battery-backup
+    source_title: "Kidde — Smart Smoke Alarm, Hardwired with AA Backup Battery 20SAR-W (product page)"
+    checked: "2026-12-10"
+  - id: wifi
+    label: Wi-Fi and the app
+    value: "Needs the Kidde app, a 2.4 GHz 802.11b/g/n router and internet. Wi-Fi setup cannot start without AC power, and once set up the Wi-Fi features stop whenever AC power is off. Kidde calls the phone alerts informational only, not a life-safety or monitoring service, and only as reliable as your home Wi-Fi"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: app-versions
+    label: Phone requirements
+    value: "Kidde's documents differ. The product page FAQ and the data sheet say iOS 14 or later or Android 9 and up; the user guide (an older 2024 print) says iOS 13 or Android 5. The guide itself says the app changes faster than the printed guide, so the newer product page is the better guide"
+    source_url: https://www.kidde.com/products/smart/smart-smoke-alarm-hardwired-aa-battery-backup
+    source_title: "Kidde — Smart Smoke Alarm, Hardwired with AA Backup Battery 20SAR-W (product page)"
+    checked: "2026-12-10"
+  - id: whole-home
+    label: Alerts for the other alarms
+    value: "The product page says adding one Kidde smart alarm to existing Kidde hardwired alarms gives phone alerts for the whole home, with a footnote that different models offer different interconnection options. The data sheet says remote hush works on the smart alarm itself, not on the other interconnected alarms, and that alarms cannot be hushed while you are away from home. Kidde does not say whether the app names which wired alarm started the alarm, or whether a CO signal from a wired alarm appears in the app"
+    source_url: https://brand.kidde.com/m/224afaff3b947797/original/PDS_20SAR-W.pdf
+    source_title: "Kidde — Smart Smoke Alarm Model 20SAR-W Product Data Sheet (PDF)"
+    checked: "2026-12-10"
+  - id: backup-batteries
+    label: Backup batteries
+    value: "Two replaceable AA cells, included. Kidde approves only Energizer E91, Gold Peak 15A or Golden Power GLR6A, says not to use lithium cells, and says not to mix old and new cells or alkaline, standard and rechargeable types"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: battery-change
+    label: When to change the batteries
+    value: "The user guide says fresh cells last at least a year and suggests changing them at least once a year or when the clocks change; NFPA also says at least once a year for replaceable batteries. The data sheet gives no change interval. Kidde says new cells must go in within 7 days of the first low-battery warning"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-10"
+  - id: battery-access
+    label: Getting to the batteries
+    value: "The cover is sealed and does not come off. Kidde says to take the alarm off its bracket and press the tab on the wiring harness to release it, which opens the way to the battery compartment. The alarm will not lock onto the bracket if either AA cell is missing"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: date-location
+    label: Where the date is
+    value: "The guide's record box puts the date code on the back of the alarm. Kidde also asks you to write the install date and a replace-by date (10 years from first power-up) on the label on the side of the alarm before installing it. The format of the date code is not stated"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: lifespan
+    label: When to replace
+    value: "Kidde says ten years after the alarm was installed, powered up and tested; it then enters End of Unit Life mode. NFPA's smoke-alarm page instead counts 10 years from the manufacturing date. If the two differ for your unit, the earlier date is the safer one to go by"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: nfpa-ten-years
+    label: What NFPA says about age
+    value: "NFPA says every smoke alarm must be replaced 10 years after its manufacturing date, and that chirping which keeps going after a new battery means the alarm has reached end of life"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-10"
+  - id: eol-signal
+    label: End-of-life signal
+    value: "Two chirps and two amber blinks every 60 seconds. The Test/Hush button quiets it for 24 hours at a time during the first 7 days; after that it cannot be silenced and Kidde says to replace the alarm right away. The app has an optional setting that mutes these chirps from 10 p.m. to 6 a.m. for up to 7 days, but only while AC power and Wi-Fi are working"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: low-battery
+    label: Low-battery signal
+    value: "One chirp every 60 seconds with the amber light blinking every 6 seconds; the data sheet and user guide agree on this. Hush works for 24 hours at a time for up to 7 days, and the app's optional night-mute setting also applies. The app also sends an early low-battery alert to your phone"
+    source_url: https://brand.kidde.com/m/224afaff3b947797/original/PDS_20SAR-W.pdf
+    source_title: "Kidde — Smart Smoke Alarm Model 20SAR-W Product Data Sheet (PDF)"
+    checked: "2026-12-10"
+  - id: activate-battery
+    label: Chirping right after install
+    value: "If AC power is connected before the battery pull tab is removed, or a cell is missing or reversed, the alarm chirps every 60 seconds with an amber blink every 6 seconds, the same as a low battery. Kidde's fix is to pull the tab or seat the batteries correctly; a beep confirms the batteries are active"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: other-chirps
+    label: Other chirp patterns
+    value: "Three chirps every 60 seconds can mean three things, told apart by the amber light: one blink is a smoke sensor fault (clean it, then press the button), three blinks is a fatal fault, four blinks is a stuck Test/Hush or side button. These cannot be hushed. A constant tone means an internal failure, and Kidde says to replace the unit"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: wifi-lights
+    label: Blue, red and amber Wi-Fi lights
+    value: "These are Wi-Fi notices, not chirps. Blue and amber taking turns once a minute means a set-up alarm lost Wi-Fi; after 10 minutes the app shows Contact Lost. Red and blue alternating means it could not join the router. A green light that turns off once a minute with a blue blink means Wi-Fi setup was never finished. Kidde's fixes: check the router, reset the wireless settings, or turn the alarm 90 degrees on its bracket and try again"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: wifi-reset
+    label: Resetting Wi-Fi
+    value: "Hold the side enrollment button 4 seconds (two beeps) to enter new network details, or 8 seconds (three beeps) for a factory reset of the wireless settings. If you do not want Wi-Fi at all, the setup mode turns itself off after about 15 minutes, or a quick press of the side button ends it"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: fire-signal
+    label: Smoke/fire alarm signal
+    value: "Three long beeps, a pause of about 1.5 seconds, then repeating, with no spoken word on this model. The red LED flashes only on the alarm(s) that sensed the smoke. A red blink every 15 seconds afterwards is alarm memory (smoke sensed in the last 24 hours); a button press clears it"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: hush
+    label: Hush
+    value: "Pressing Test/Hush on the alarm that sensed smoke, or using the app's remote hush while near the alarm, quiets it and the linked alarms for about 8 to 10 minutes; the red LED blinks every 2 seconds meanwhile. Dense smoke overrides hush"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: hardwire-models
+    label: Wired partners
+    value: "Kidde's smart interconnectivity guide lists current DETECT models such as 20SA10, 20SAR, 20SAR-W, 30CUA10, 30CUAR and 30CUAR-W, plus many older ones, as passing both smoke and CO signals over the wire, and models such as i12040, i12060, P12040 and HD135F as passing smoke only. Kidde says its alarms are not designed to interconnect with other makers' products unless stated"
+    source_url: https://brand.kidde.com/m/4d5ba9a8bc18febd/original/CompatGuide_Smart.pdf
+    source_title: "Kidde — Interconnectivity Guide, Smart Models 20SAR-W and 30CUAR-W (PDF)"
+    checked: "2026-12-10"
+  - id: list-typo
+    label: Small list mismatch
+    value: "The user guide's partner list prints Firex CUAFEX and CUAFEX-V, while Kidde's interconnectivity guide prints CUACFEX and CUACFEX-V. We read this as the same Firex combo models spelled two ways, but Kidde does not say so"
+    source_url: https://brand.kidde.com/m/4d5ba9a8bc18febd/original/CompatGuide_Smart.pdf
+    source_title: "Kidde — Interconnectivity Guide, Smart Models 20SAR-W and 30CUAR-W (PDF)"
+    checked: "2026-12-10"
+  - id: interconnect-limits
+    label: How many alarms
+    value: "Up to 24 Kidde devices on one interconnected system, within NFPA's limit of 12 smoke or smoke/CO alarms and 18 alarms in total, plus up to 6 strobes or relay modules. The longest wire run from first to last alarm is 1,000 ft, and all linked alarms must be on one circuit"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: circuit
+    label: Circuit
+    value: "Kidde asks for a continuous, non-switched 120 V line; the data sheet adds that it should not be on a ground-fault interrupter. The guide warns that square-wave or modified-sine inverters, sometimes used off-grid, will damage the alarm"
+    source_url: https://brand.kidde.com/m/224afaff3b947797/original/PDS_20SAR-W.pdf
+    source_title: "Kidde — Smart Smoke Alarm Model 20SAR-W Product Data Sheet (PDF)"
+    checked: "2026-12-10"
+  - id: kitchen-distance
+    label: Distance from cooking
+    value: "Kidde's guide says a kitchen alarm should be at least 6 ft from cooking appliances. NFPA says at least 10 ft from a cooking appliance. Ten feet satisfies both"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-10"
+  - id: mounting
+    label: Mounting and size
+    value: "Twist-on bracket and a plug-in AC quick connector. Fits a standard single-gang box up to a 4-inch octagon box, on a wall or ceiling surface; Kidde says not to recess-mount it. It locks on in four positions, every 90 degrees. Out of the box it is 5 x 5 x 1.88 inches and 0.4 lb"
+    source_url: https://brand.kidde.com/m/224afaff3b947797/original/PDS_20SAR-W.pdf
+    source_title: "Kidde — Smart Smoke Alarm Model 20SAR-W Product Data Sheet (PDF)"
+    checked: "2026-12-10"
+  - id: loudness
+    label: Loudness
+    value: "The data sheet says 85 dB at 10 ft; the user guide says 85+ dB at 10 ft, 3.0 to 3.5 kHz pulsing. A small wording difference, shown as printed"
+    source_url: https://brand.kidde.com/m/224afaff3b947797/original/PDS_20SAR-W.pdf
+    source_title: "Kidde — Smart Smoke Alarm Model 20SAR-W Product Data Sheet (PDF)"
+    checked: "2026-12-10"
+  - id: faster-claim
+    label: The "25% faster" claim
+    value: "The product page and data sheet say smoke detection is over 25% faster; their footnote gives 29% faster on average in Kidde's own tests of smoldering wood fires against a leading competitor's older-edition products. Both numbers come from Kidde, not from an outside lab"
+    source_url: https://www.kidde.com/products/smart/smart-smoke-alarm-hardwired-aa-battery-backup
+    source_title: "Kidde — Smart Smoke Alarm, Hardwired with AA Backup Battery 20SAR-W (product page)"
+    checked: "2026-12-10"
+  - id: test
+    label: How often to test
+    value: "Kidde says to test weekly, with the button or a remote test from the app while you are close enough to hear it, even though the alarm self-tests. NFPA says at least once a month. Weekly testing meets both"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: where-not
+    label: Where it is meant to go
+    value: "Not in RVs or boats, garages, or spots colder than 40°F or hotter than 100°F. The guide includes a mobile-home section (inside wall, top edge no more than 12 inches below the ceiling in poorly insulated older units). The product page did not carry a mobile-home FAQ when we checked"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: nfpa-interconnect
+    label: What NFPA says about linking alarms
+    value: "NFPA says interconnection can be done by hard-wiring or wireless technology, and that interconnected alarms should all come from the same manufacturer because incompatible alarms may not sound"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-10"
+  - id: warranty
+    label: Warranty
+    value: "10-year limited warranty from the date of purchase, batteries excluded. Taking the unit apart voids it"
+    source_url: https://brand.kidde.com/m/604b4e6d01f2550b/original/UG_20SAR-W_30CUAR-W_EN.pdf
+    source_title: "Kidde — Smart Smoke Alarm (20SAR-W) and Smart Smoke + CO Alarm (30CUAR-W) User Guide (PDF)"
+    checked: "2026-12-10"
+  - id: part-number
+    label: Ordering number
+    value: "The data sheet lists one ordering line: 21033278, a 3-pack box (UPC 47871332786). It does not list a single-pack code"
+    source_url: https://brand.kidde.com/m/224afaff3b947797/original/PDS_20SAR-W.pdf
+    source_title: "Kidde — Smart Smoke Alarm Model 20SAR-W Product Data Sheet (PDF)"
+    checked: "2026-12-10"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The 20SAR-W is a current model. Its product page, data sheet and user guide do not name an older model it replaces or a newer one that replaces it. Its nearest non-Wi-Fi sibling is the 20SAR, its smoke + CO twin is the 30CUAR-W, and the version with a radio (wire-free) link instead of Wi-Fi is the 20SAR-VRF"
+    source_url: https://www.kidde.com/products/smart/smart-smoke-alarm-hardwired-aa-battery-backup
+    source_title: "Kidde — Smart Smoke Alarm, Hardwired with AA Backup Battery 20SAR-W (product page)"
+    checked: "2026-12-10"
+  - id: adapter
+    label: Wiring adapter
+    value: "The data sheet lists only AC wiring with a plug-in quick connector and names no retrofit adapter. For an older Kidde ceiling plug, see the 20-9003 adapter page; whether that adapter is approved for the 20SAR-W by name is not stated in these documents"
+    source_url: https://brand.kidde.com/m/224afaff3b947797/original/PDS_20SAR-W.pdf
+    source_title: "Kidde — Smart Smoke Alarm Model 20SAR-W Product Data Sheet (PDF)"
+    checked: "2026-12-10"
+  - id: who-installs
+    label: Who should do the swap
+    value: "Kidde's guide says all connections should be made by a qualified electrician, and NFPA says only qualified electricians should install hardwired smoke alarms. This page reads Kidde's documents; it is not wiring advice"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-10"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-10"
+related: [kidde-20sar, kidde-20sar-vrf, kidde-30cuar, kidde-30cuar-vrf, kidde-20sa10, kidde-20sar9v, kidde-20-9003, kidde-i12040, kidde-p12040]
