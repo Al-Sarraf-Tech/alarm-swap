@@ -1,0 +1,308 @@
+# Sources (all opened 2026-12-11, morning run): First Alert SC5 Hardwire Smart
+# Smoke and CO Alarm product page, SC5 Installation & Reference Manual
+# (M08-0786-000 Rev A, 5/25), SC5 Quick Start Guide (M08-0789-000 Rev A, 5/25),
+# ADN adapter plug instructions (M08-0794-000 Rev A, 5/25), First Alert SC5
+# compatible-alarms page, NFPA smoke-alarm, installing-and-maintaining and
+# carbon monoxide pages. CPSC returned HTTP 403, so it is linked only as the
+# place to check.
+# Not stated by First Alert: where the date code is or its format, a separate
+# CO sensor life, how long the FA321 pack lasts or where to buy one, whether
+# Wi-Fi or app alerts keep working on battery during a power cut, whether
+# wired-only alarms show up in the app, and any successor model.
+slug: first-alert-smco600nv-ac
+brand: First Alert
+model: SMCO600NV-AC
+aliases: []
+kind: Hardwired smoke + CO alarm (SC5; Wi-Fi, voice, replaceable lithium pack)
+title: "First Alert SMCO600NV-AC (SC5 hardwire): smart smoke + CO alarm, signals, battery and fit"
+description: "First Alert SC5 hardwire (SMCO600NV-AC): wired smart smoke + CO alarm. Chirp codes, FA321 battery pack, interconnect list, Nest Protect swap, expiry."
+published: "2026-12-11"
+summary: >-
+  The SMCO600NV-AC is the wired version of First Alert's SC5 smart alarm. It
+  pairs a photoelectric smoke sensor with an electrochemical CO sensor, runs on
+  120 V house power with a replaceable 3 V lithium battery pack (FA321) as
+  backup, speaks the danger and room, and sends phone alerts over Wi-Fi. It
+  plugs into an existing First Alert/BRK wiring connector, ships with a second
+  connector for a Nest Protect harness, and First Alert names Google's Nest
+  Protect as the model it replaces. The manual asks for replacement about 10
+  years after installation. Where First Alert's own documents disagree with
+  each other, or with NFPA, both versions are shown below.
+facts:
+  - id: sensor
+    label: Sensor type
+    value: "Two sensors: photoelectric for smoke and electrochemical for carbon monoxide. The product page also lists First Alert's Precision Detection, which it says is meant to cut cooking nuisance alarms"
+    source_url: https://www.firstalert.com/products/sc5-hardwire-smart-smoke-carbon-monoxide-alarm
+    source_title: "First Alert — SC5 Hardwire Smart Smoke and Carbon Monoxide Alarm SMCO600NV-AC (product page)"
+    checked: "2026-12-11"
+  - id: names
+    label: SC5 vs SMCO600NV-AC
+    value: "Same product. The manual and quick start guide call it the SC5 Wired Smart Smoke & Carbon Monoxide Alarm, model SMCO600NV-AC; the store lists it under SKU FSMCO600NVACCL1. First Alert's compatibility page also lists an SMCO600NV without the -AC, which is not this wired unit"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, 0.07 A, on a 24-hour pure sine wave circuit that no switch, dimmer or GFCI can turn off. The manual warns against noisy power (big appliances or a dimmer on the same circuit, generator or solar power, nearby fluorescent lights) and says square-wave or modified-sine inverters and most battery UPS units will damage it"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: battery
+    label: Backup battery
+    value: "A replaceable 3 V lithium battery pack, First Alert part FA321 (made by Panasonic), pre-installed with a pull tab you remove at install. The quick start guide says to use only the approved pack and to contact First Alert's warranty service if low-battery conditions come up. The product page lists the backup as lithium and replaceable but leaves the battery size blank. How long the pack lasts and where to buy one are not stated"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0789-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Quick Start Guide (M08-0789-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: battery-required
+    label: Battery must be in
+    value: "The manual says this alarm must have battery power to operate and cannot operate without working batteries, so pulling the pack to stop a chirp or a nuisance alarm removes protection even with house power on"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: smoke-signal
+    label: Smoke alarm signal
+    value: "Three beeps and a pause, with the halo ring flashing red in time. The voice says \"Emergency\", \"Smoke Detected\", the room if you set one, and \"Press to Silence\" when it can be silenced, repeating about every 4 seconds"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: co-signal
+    label: CO alarm signal
+    value: "Four fast beeps and a pause, halo flashing red, with \"Emergency\", \"Carbon Monoxide Detected\" and the room, repeating about every 5.7 seconds. If a power cut lasts more than 5 minutes the CO signal drops to once a minute. The manual says to press the button, call 911 or the fire department and get to fresh air"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: co-levels
+    label: CO alarm points
+    value: "The quick start guide repeats the UL 2034 windows: at 400 ppm the alarm must sound within 4 to 15 minutes, at 150 ppm within 10 to 50 minutes, at 70 ppm within 60 to 240 minutes. It is designed not to alarm at a steady 30 ppm for 30 days and typically does not read below 30 ppm"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0789-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Quick Start Guide (M08-0789-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: co-memory
+    label: Peak CO memory
+    value: "After a CO event, once the home is aired out and the alarm is back to normal, pressing test makes it announce the highest CO level it sensed in ppm. That reading clears after it is played"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: silence
+    label: Silencing an alarm
+    value: "Press and release Test/Silence; the voice says \"Horn silenced, detector active\". Smoke stays quiet up to 10 minutes and CO up to 6 minutes, then it sounds again if the problem is still there. It will not silence if smoke is too dense. On a wired series, only the button on the alarm with the flashing red halo quiets the whole series; any other button quiets just that unit. If you silence from the app, First Alert says to check for smoke or fire at the alarm that started it"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: low-battery
+    label: Low-battery chirp
+    value: "One chirp a minute, one amber halo flash a minute, and the voice \"Replace battery in [room] now.\" On a power cut over 5 minutes the voice stops but the chirp and flash go on. The manual says the warning should last 7 days. Pressing the button silences the chirp for 8 hours, and that silence cannot be turned off early"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: malfunction
+    label: Three chirps (fault)
+    value: "Three chirps every minute and two amber halo flashes once a minute, with the voice \"Detector error in [room], please see manual.\" The manual's general rule is that an alarm that fails its test should be replaced right away"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: eol-signal
+    label: End-of-life signal
+    value: "Five chirps, five power-light flashes and one amber halo flash, repeated every minute, with the voice \"Alarm has reached the end of its life. Replace the alarm in the [room]. Replace now.\" The button quiets it for about 2 days at a time, but not after 14 days from the first end-of-life signal. An optional heads-up can warn 2 weeks earlier"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: cleaning-signal
+    label: Green light flashing twice
+    value: "If the green power light flashes twice a minute with the horn silent, the alarm wants cleaning. The manual says to vacuum the outside gently with a soft brush once a month; if the double flash keeps going after cleaning, replace the alarm. The quick start guide's cleaning steps add turning off the breaker and taking the alarm down first"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: power-light
+    label: Green power light
+    value: "Solid green means AC power is present; one green flash a minute means it is running on the backup pack; no light means no power. If the green light does not come on after install, the manual says to cut power, recheck the wiring, and replace the unit if it still stays dark"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0789-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Quick Start Guide (M08-0789-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: halo-colors
+    label: Halo ring colors
+    value: "From the quick start guide: amber pulse is a smoke or CO heads-up (early warning with voice), continuous red flashing is an alarm, amber flashing is a trouble condition, blue means ready to pair or paired with the app, white pulse is start-up, and no light is normal"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0789-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Quick Start Guide (M08-0789-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: button-holds
+    label: Reboot, re-pair and factory reset
+    value: "Hold the Test button 6 to 10 seconds for a reboot (halo turns amber), 10 to 20 seconds to start app pairing again (blue), or 20 to 30 seconds for a factory reset (red)"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0789-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Quick Start Guide (M08-0789-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: wifi
+    label: Wi-Fi
+    value: "The manual says it supports 2.4 GHz and 5 GHz Wi-Fi and suggests an 802.11 b/g/n/ac router. Setup starts in the app before mounting, by scanning the QR code on the alarm or the quick start guide. Whether Wi-Fi and phone alerts keep working on the backup pack during a power cut is not stated"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: app-name
+    label: Which app
+    value: "The product page calls it the Resideo Connect app and says it can check status, run a test and send smoke and CO alerts. The manual and quick start guide call it the First Alert by Resideo app. We could not tell from these documents whether those are two names for one app"
+    source_url: https://www.firstalert.com/products/sc5-hardwire-smart-smoke-carbon-monoxide-alarm
+    source_title: "First Alert — SC5 Hardwire Smart Smoke and Carbon Monoxide Alarm SMCO600NV-AC (product page)"
+    checked: "2026-12-11"
+  - id: wired-list-manual
+    label: Wired interconnect list (manual)
+    value: "The manual names First Alert smoke alarms SMI100AC, SM100V-AC, 9120B and 7010B; smoke/CO SMICO100-AC, SC7010BV and SC9120B; BRK CO alarm CO5120BN; heat alarm HD6135FB; Google Nest Protect; and RM4 and SLED177. It says to connect it to nothing else"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: wired-list-web
+    label: Interconnect list (web page)
+    value: "First Alert's SC5 compatibility page lists a longer set for the SMCO600NV-AC: smoke SMI100-AC, SM100V-AC, SM110V-AC, SM110LED-AC, SMI105-AC, 7010B, 9120B; CO5120BN; heat HD6135FB; smoke/CO SMCO600NV-AC, SMCO600NV, SMICO100-AC, SMCO100V-AC, SMICO105-AC, SMCO110V-AC, SMCO110LED-AC, SC7010BV, SC9120B; and wired or battery Nest Protect. It does not list the RM4 or SLED177 that the manual names, and the manual does not list the SMI105-AC, SMCO100V-AC, SMCO110V-AC or the 110 LED models. If your model is on only one list, ask First Alert before relying on it"
+    source_url: https://www.firstalert.com/pages/sc5-compatible-alarms
+    source_title: "First Alert — SC5 Compatible Smoke and Carbon Monoxide Alarms"
+    checked: "2026-12-11"
+  - id: nest-protect
+    label: Nest Protect link
+    value: "First Alert says the SC5 works with Google Nest Protect (wired and battery) and that this needs the Google Home app and a Google account. The manual says wireless interconnect, through the app, is with other SC5 alarms and Nest Protect. The quick start guide says that in a home with both wired and wireless links, a test should be started at an AC-powered SC5 so every alarm is tested. Whether a real alarm on a wired-only First Alert unit is passed on to wireless Nest Protects is not stated"
+    source_url: https://www.firstalert.com/pages/sc5-compatible-alarms
+    source_title: "First Alert — SC5 Compatible Smoke and Carbon Monoxide Alarms"
+    checked: "2026-12-11"
+  - id: smart-interconnect
+    label: CO over the wire
+    value: "On the wire, every linked alarm sounds the smoke pattern for smoke. For CO, only alarms First Alert calls \"Smart Interconnect\" sound the CO pattern; linked alarms without that feature stay silent during a CO alarm. Only the alarm that sensed the danger flashes its red halo"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: interconnect-limits
+    label: Interconnect limits
+    value: "Up to 18 linked units, no more than 12 of them smoke alarms; all on the same fuse or breaker; under 1,000 feet of interconnect wire in total; one household only. The ADN adapter sheet adds that the interconnect wire should be #18 gauge or larger, rated at least 300 V. The orange lead on the SC5 connector is the interconnect and goes to the red, orange or yellow wire in the box"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: connector-fit
+    label: Will my old plug fit?
+    value: "The manual says a currently installed legacy First Alert connector works with the SC5, and that a separate power connector is in the box for a Nest Protect swap. The quick start guide says two connectors are included (one to wire in, one for a Nest Protect) and that a Kidde or Firex harness needs an ADK-12 or ADF-12 adapter, sold separately, if you do not want to rewire"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0789-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Quick Start Guide (M08-0789-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: adn-adapter
+    label: ADN-12 adapter sheet
+    value: "The product page also links instructions for an ADN-12 adapter plug, described as fitting a Nest Protect power connector and compatible with SC5 hardwired First Alert and BRK alarms (rated 120 V AC, 100 mA). The sheet does not say whether the ADN-12 is the Nest connector packed in the SC5 box or a separate part"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0794-000_ADNAdapterPlug.pdf
+    source_title: "First Alert — Installation of Adapter Plug, ADN-12 (M08-0794-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: kitchen-distance-manual
+    label: Distance from cooking (manual)
+    value: "The manual says not within 5 feet of a cooking appliance, and to keep it at least 10 feet from stoves, furnaces, water heaters and space heaters where possible; the same paragraph then says \"where a 20-foot distance is not possible\", so the manual mixes 10 and 20 feet. It also asks for 10 feet from showers, laundry and other humid spots, and 12 inches from fluorescent lights"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: kitchen-distance-qsg
+    label: Distance from cooking (quick start)
+    value: "The quick start guide says to install it 10 feet (3 m) away from hoods or cooking appliances, double the manual's 5 feet. NFPA also says at least 10 feet from a cooking appliance. Ten feet satisfies all three"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0789-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Quick Start Guide (M08-0789-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: nfpa-kitchen
+    label: What NFPA says about kitchens
+    value: "NFPA says smoke alarms should be at least 10 feet (3 m) from a cooking appliance to cut false alarms while cooking"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-11"
+  - id: sloped-ceiling
+    label: Sloped ceilings
+    value: "The manual says to put the first alarm within 3 feet of the peak, measured horizontally; the quick start guide says 35 inches (90 cm) from the highest peak. Both mean just under a yard from the peak; neither gives a minimum distance"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: placement
+    label: Where it goes
+    value: "On a standard junction box up to 4 inches, ceiling or wall: ceiling mounts as near the center as possible and at least 4 inches from the wall; wall mounts with the top edge 4 to 12 inches below the ceiling. Avoid garages, furnace rooms, crawl spaces, unfinished attics, direct sun, fans and places below 40 °F or above 100 °F. The manual suggests an extra unit at least 15 feet from a furnace where possible. Not for RVs or boats"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: co-placement
+    label: What NFPA says about CO alarm placement
+    value: "NFPA says CO alarms belong in a central spot outside each sleeping area and on every level, and that all CO alarms in the home should be interconnected; it says to follow the maker's instructions for placement, mounting height and replacement"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide
+    source_title: "NFPA — Carbon Monoxide Safety"
+    checked: "2026-12-11"
+  - id: test
+    label: How often to test
+    value: "The manual says to test once a week with the button (a full test runs smoke, then CO, announces peak CO, then tries an interconnect test that can take a minute). NFPA says to test at least once a month. Weekly testing meets both. First Alert says never to test with a flame or car exhaust"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: nfpa-test
+    label: What NFPA says about testing
+    value: "NFPA says to test smoke alarms at least once a month with the test button and to follow the maker's instructions for cleaning"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms/installing-and-maintaining-smoke-alarms
+    source_title: "NFPA — Installing and maintaining smoke alarms"
+    checked: "2026-12-11"
+  - id: lifespan
+    label: When to replace
+    value: "The manual says the alarm gives its end-of-life signal about 10 years after installation. It gives the CO sensor no separate life. NFPA counts 10 years from the manufacturing date instead, and its CO page says to replace CO alarms by the maker's instructions. If those dates differ for your unit, the earlier one is the safer one to go by"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: nfpa-ten-years
+    label: What NFPA says about age
+    value: "NFPA says all smoke alarms must be replaced 10 years after their manufacturing date, and that chirping that continues after a new battery means the alarm is at end of life"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-11"
+  - id: date-location
+    label: Where the date is
+    value: "Neither the manual nor the quick start guide says where a manufacture date is printed on the alarm or what format it uses. Check the back of the alarm, or ask First Alert"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0786-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Installation & Reference Manual (M08-0786-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: loudness
+    label: Loudness
+    value: "85 dB at 10 feet on the product page; the quick start guide says 85 dB minimum at 10 feet (3 m). The manual says it will not alert people who are deaf or hard of hearing and suggests a strobe alarm for them"
+    source_url: https://www.firstalert.com/products/sc5-hardwire-smart-smoke-carbon-monoxide-alarm
+    source_title: "First Alert — SC5 Hardwire Smart Smoke and Carbon Monoxide Alarm SMCO600NV-AC (product page)"
+    checked: "2026-12-11"
+  - id: standards
+    label: Listings
+    value: "The product page says it conforms to UL 217 10th Edition. The quick start guide lists UL 217 and UL 2034 (the CO alarm standard) plus FCC/IC, without naming the UL 217 edition"
+    source_url: https://www.firstalert.com/products/sc5-hardwire-smart-smoke-carbon-monoxide-alarm
+    source_title: "First Alert — SC5 Hardwire Smart Smoke and Carbon Monoxide Alarm SMCO600NV-AC (product page)"
+    checked: "2026-12-11"
+  - id: size
+    label: Size and weight
+    value: "The product page lists 5.75 × 5.75 × 1.6 in and 0.93 lb. The quick start guide lists 5.750 × 5.750 × 1.678 in and 14.6 oz (0.91 lb) including the battery pack and bracket, slightly lighter than the store figure"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0789-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Quick Start Guide (M08-0789-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: warranty
+    label: Warranty
+    value: "The product page lists a 10-year limited warranty. The quick start guide points to info.firstalert.com/warranty for current terms and does not restate them"
+    source_url: https://www.firstalert.com/products/sc5-hardwire-smart-smoke-carbon-monoxide-alarm
+    source_title: "First Alert — SC5 Hardwire Smart Smoke and Carbon Monoxide Alarm SMCO600NV-AC (product page)"
+    checked: "2026-12-11"
+  - id: store-status
+    label: Availability when checked
+    value: "First Alert's own store showed the SC5 hardwire (SKU FSMCO600NVACCL1) as unavailable and backordered when we checked. It did not call the model discontinued or name a different product to buy instead"
+    source_url: https://www.firstalert.com/products/sc5-hardwire-smart-smoke-carbon-monoxide-alarm
+    source_title: "First Alert — SC5 Hardwire Smart Smoke and Carbon Monoxide Alarm SMCO600NV-AC (product page)"
+    checked: "2026-12-11"
+replacement:
+  - id: named-replacement
+    label: What it replaces, per First Alert
+    value: "The product page lists \"Google's Nest Protect Smoke & CO Alarm\" under Replaces Model and says it is compatible with and replaces Nest Protect. It names no older First Alert model it replaces and no newer model that replaces it. The manual adds that it reuses an installed legacy First Alert connector"
+    source_url: https://www.firstalert.com/products/sc5-hardwire-smart-smoke-carbon-monoxide-alarm
+    source_title: "First Alert — SC5 Hardwire Smart Smoke and Carbon Monoxide Alarm SMCO600NV-AC (product page)"
+    checked: "2026-12-11"
+  - id: kidde-firex-swap
+    label: Coming from Kidde or Firex
+    value: "The quick start guide names ADK-12 (Kidde) and ADF-12 (Firex) adapters, sold separately, for using the SC5 on an existing Kidde or Firex harness without rewiring. Linking it to Kidde or Firex alarms is a different question: neither the manual nor the compatibility page lists any Kidde or Firex model as interconnect-compatible"
+    source_url: https://digitalassets.resideo.com/damroot/Original/10016/M08-0789-000-SMCO600NV-AC.pdf
+    source_title: "First Alert — SC5 Wired Smart Smoke & CO Alarm SMCO600NV-AC Quick Start Guide (M08-0789-000 Rev A, PDF)"
+    checked: "2026-12-11"
+  - id: who-installs
+    label: Who should do the swap
+    value: "The manual says wiring and installation must be done by a licensed electrician, and NFPA says only qualified electricians should install hardwired smoke alarms. This page reads First Alert's documents; it is not wiring advice"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke Alarm Information"
+    checked: "2026-12-11"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-11"
+related: [first-alert-smco100v-ac, first-alert-smco110v-ac, first-alert-smico100-ac, first-alert-smi100-ac, first-alert-sm100v-ac, first-alert-smi105-ac, first-alert-9120b, first-alert-7010b, first-alert-adk-12, first-alert-adf]
