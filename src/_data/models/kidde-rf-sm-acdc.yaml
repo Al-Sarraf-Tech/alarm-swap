@@ -1,0 +1,277 @@
+# Sources (all opened 2026-12-11, evening run): Kidde RF-SM-ACDC product page
+# (marked discontinued), Kidde RF-SM-ACDC user's guide (Manual P/N 820-0833
+# Rev. C, ©2005), Kidde Quick Setup Guide for Kidde Wireless Alarms
+# (820-0926 Rev. A), Kidde wireless system data sheet
+# (PDS_RF-SM-AC_RF-SM-ACDC_RF-SM-DC), Kidde "How Wireless Smoke Alarms Work"
+# article, Kidde "What Other Products Will Kidde Alarms Interconnect With?"
+# article, Kidde hardwired interconnectivity guide (CompatGuide_Zinnia_Hardwired,
+# ©2026), Kidde wire-free interconnect user guide UG_RF-AC-CU-SM_En, Kidde
+# 20-9003 adapter guide and product page, Kidde 20SAR product page, Kidde Alarm
+# Replacement Guide, USFA smoke-alarms page. NFPA pages returned a maintenance
+# notice during this run, so no NFPA fact is cited. CPSC returned HTTP 403, so it
+# is linked only as the place to check.
+# Not stated by Kidde: the date-code format, which "two universal adapters"
+# come in the box (product page only; the guide names none), whether the named
+# replacement (20SAR) can talk by radio to RF-SM-DC battery units, a separate
+# data sheet for RF-SM-ACDC (the data sheet's file name includes it but its text
+# covers RF-SM-AC and RF-SM-DC only), an ordering number for RF-SM-ACDC.
+slug: kidde-rf-sm-acdc
+brand: Kidde
+model: RF-SM-ACDC
+aliases: []
+kind: Hardwired smoke alarm (9 V backup, legacy wireless interconnect, discontinued)
+title: "Kidde RF-SM-ACDC: discontinued wireless-bridge smoke alarm, chirps, expiry and what replaces it"
+description: "Kidde RF-SM-ACDC: discontinued 120 V ionization smoke alarm with 9 V backup and legacy radio link. Chirps, dip switches, one-per-loop rule, 20SAR replacement."
+published: "2026-12-11"
+summary: >-
+  The RF-SM-ACDC is a discontinued Kidde ionization smoke alarm that runs on
+  120 V house power with a 9-volt backup battery and also talks by radio to
+  Kidde's older wireless alarms. Its job was to bridge a wired alarm loop to
+  battery-only wireless units, so Kidde allows only one of them on a wired
+  interconnect loop. Kidde's product page now points to the 20SAR, a wired-only
+  DETECT alarm, as its replacement, and Kidde's newer wire-free (VRF) alarms do
+  not pair with these older radio units. Where Kidde's documents, or Kidde and
+  USFA, give different answers, both are shown below.
+facts:
+  - id: status
+    label: Still sold?
+    value: "No. Kidde's product page marks the RF-SM-ACDC as discontinued"
+    source_url: https://www.kidde.com/products/smoke-alarms/ac-hardwired-wireless-interconnect-smoke-alarm
+    source_title: "Kidde — AC Hardwired Wireless Interconnect Smoke Alarm RF-SM-ACDC (product page)"
+    checked: "2026-12-11"
+  - id: sensor
+    label: What it senses
+    value: "Smoke only, with an ionization chamber that holds 0.9 microcurie of americium-241. It has no carbon monoxide sensor. The guide notes ionization units may react sooner to flaming fires and photoelectric units sooner to smoldering ones, and Kidde suggests having both types"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, with a 9 V battery as backup. The guide warns that pulling the battery and losing AC power leaves the alarm unable to work"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: battery-required
+    label: Battery must be in
+    value: "Kidde says the unit will not function without a correctly fitted battery. A battery lockout keeps the door from closing, and the plug and bracket from attaching, if the battery is missing or wrong"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: battery-types
+    label: Backup battery
+    value: "One 9 V battery. The guide lists approved alkaline cells (for example Energizer 522, Duracell MN1604/MX1604) and one lithium cell (Ultralife U9VL-J), and says a fresh battery should last about a year in normal use"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: usfa-battery
+    label: What USFA says about backup batteries
+    value: "For hardwired alarms, USFA says to replace the backup battery at least once a year, which lines up with Kidde's one-year battery estimate"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-11"
+  - id: date-location
+    label: Where the date is
+    value: "The model number and date code are on the back of the alarm. The guide does not explain how to read the date code. There is also a \"Replace by\" label on the side for you to write the replacement date on"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: lifespan
+    label: When to replace (two answers in one guide)
+    value: "The guide's front page says Kidde and NFPA recommend replacing it ten years from the date code. Its maintenance section says the end-of-life chirp starts ten years after the alarm is first powered up and that the \"Replace by\" date should be ten years of cumulative power. If the alarm sat on a shelf before install, go by the earlier of the two"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: usfa-age
+    label: What USFA says about age
+    value: "USFA says to replace a hardwired smoke alarm every 10 years"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-11"
+  - id: end-of-life
+    label: End-of-life signal
+    value: "A chirp every 30 seconds means the alarm has reached ten years of power and should be replaced. Kidde contrasts this with the low-battery chirp, which comes about once a minute"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: low-battery
+    label: Low-battery signal
+    value: "A chirp about once a minute, with the red LED flashing, for at least seven days. The guide uses the same once-a-minute chirp for any battery failure, including a missing battery"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: low-battery-conflict
+    label: Low-battery timing on the data sheet
+    value: "Kidde's wireless-system data sheet, whose file name includes RF-SM-ACDC, gives a low-battery chirp every 30–40 seconds. Its text, though, only describes the RF-SM-AC and RF-SM-DC, not the RF-SM-ACDC. The RF-SM-ACDC's own guide says about once a minute; on this model a 30-second chirp is the end-of-life signal, so go by the guide"
+    source_url: https://brand.kidde.com/m/3d0f10371f6b3641/original/PDS_RF-SM-AC_RF-SM-ACDC_RF-SM-DC.pdf
+    source_title: "Kidde — Kidde Wireless System data sheet (PDS_RF-SM-AC_RF-SM-ACDC_RF-SM-DC, PDF)"
+    checked: "2026-12-11"
+  - id: low-battery-hush
+    label: Silencing a low-battery chirp
+    value: "Pressing the button on the chirping alarm quiets the low-battery chirp for a random period of up to 12 hours. The guide says the alarm still works normally during that time; it is a window to buy a battery, not a fix"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: hush
+    label: Hush for cooking smoke
+    value: "Pressing the button during a nuisance alarm lowers the alarm's sensitivity for about 7 minutes, with the green LED blinking every 2 seconds. Dense smoke overrides it. A Remote Hush lets you press the button on any Kidde Wireless unit to hush the one that started the alarm"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: green-led
+    label: Green light meanings
+    value: "Steady green means AC power plus battery. A green flash about every 10 seconds means it is running on the battery only. A green flash every second marks the alarm that sensed smoke, and it keeps flashing (alarm memory) until you press test/reset. If the green light is neither steady nor blinking every 10 seconds, the guide says to check the battery and plug and have an electrician check the power"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: sound
+    label: Alarm sound
+    value: "An 85 dB temporal (three-beep) pattern that keeps going until the smoke clears. The red LED flashes with each beep, chirp or error chirp"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: bridge-role
+    label: What it was for
+    value: "It was meant to tie a home's existing wired, interconnected alarms to Kidde's battery-powered wireless alarms: you swap one wired alarm for an RF-SM-ACDC, and it relays alarms between the wire and the radio units"
+    source_url: https://brand.kidde.com/m/3d0f10371f6b3641/original/PDS_RF-SM-AC_RF-SM-ACDC_RF-SM-DC.pdf
+    source_title: "Kidde — Kidde Wireless System data sheet (PDS_RF-SM-AC_RF-SM-ACDC_RF-SM-DC, PDF)"
+    checked: "2026-12-11"
+  - id: one-per-loop
+    label: Only one per wired loop
+    value: "On a loop that already uses the red interconnect wire, Kidde allows only one RF-SM-ACDC. With two on the same wire, they set each other off and keep sounding until one is disconnected from power. The troubleshooting table gives this as the cause when alarms keep sounding after the smoke is gone or more than 60 seconds after a test"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: not-interconnected-homes
+    label: Homes with wired alarms that are not linked
+    value: "If the existing hardwired alarms have no third (red) wire, Kidde says you can replace each one with an RF-SM-ACDC, up to twelve, to link them by radio. In that setup, leave the red wire unconnected and capped"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: which-wiring
+    label: Telling your wiring apart
+    value: "Kidde's quick setup guide says a hardwired alarm with only two wires (usually black and white) is not interconnected, and one with a third wire (usually red, orange or yellow) that sets off the others when tested is interconnected. It repeats the one-per-interconnected-loop and up-to-twelve rules"
+    source_url: https://brand.kidde.com/m/4316b3ebaa1d196f/original/QSG_RF-SM-ACDC.pdf
+    source_title: "Kidde — Quick Setup Guide for Kidde Wireless Alarms (820-0926 Rev. A, PDF)"
+    checked: "2026-12-11"
+  - id: dip-switch
+    label: Setting the radio ID
+    value: "An 8-position dip switch under the battery door sets the system ID. Every wireless unit must match, and Kidde says not to use the factory default pattern. The alarm reads the switches only at power-up, so after a change it must be off power (battery out too) for at least 30 seconds"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: false-alarms-radio
+    label: Alarms with no fire and no test pressed
+    value: "Kidde says this is likely interference from a similar wireless system nearby, and the fix is to pick a different dip-switch pattern on every unit. The troubleshooting table also lists nearby electrical noise and poor alarm locations"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: radio-band
+    label: Radio band and range
+    value: "Kidde's wireless article gives its own 434.3 band for the RF-SM-ACDC and RF-SM-DC (no unit stated) and a range of about 300 feet in open air between wireless models"
+    source_url: https://www.kidde.com/support/smoke-alarms/wireless-alarms-function
+    source_title: "Kidde — How Wireless Smoke Alarms Work"
+    checked: "2026-12-11"
+  - id: radio-partners
+    label: Radio partners
+    value: "The guide's compatibility list includes the battery-powered RF-SM-DC and the RF-SND smoke sounder, which the guide says is not a UL-certified accessory. Kidde's newer wire-free (VRF) guide says its devices do not work with earlier Kidde RF/wireless units, so an RF-SM-ACDC will not pair by radio with a 20SAR-VRF or 30CUAR-VRF"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Wire-Free Interconnect Smoke and Smoke/CO Alarm User Guide (UG_RF-AC-CU-SM_En, PDF)"
+    checked: "2026-12-11"
+  - id: wired-partners
+    label: Wired partners (from its own guide)
+    value: "Smoke alarms 1235, 1275, 1276, 1285, 1296, i12020, i12040, i12060, i12080, PE120, PI2000, KN-COSM-I, KN-COSM-IB; heat alarm HD135F; CO alarms KN-COB-IC and KN-COP-IC; relay modules 120X, SM120X, CO120X; strobe SL177i"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: current-wired-list
+    label: Kidde's current wired list
+    value: "Kidde's 2026 hardwired interconnect guide lists the RF-SM-ACDC as no longer in production and among models that pass along a smoke alarm signal but not a CO alarm signal. That guide's list also includes current DETECT models such as the 20SAR and 30CUAR"
+    source_url: https://brand.kidde.com/m/391fc30795fc1583/original/CompatGuide_Zinnia_Hardwired.pdf
+    source_title: "Kidde — Hardwired Interconnectivity Guide (CompatGuide_Zinnia_Hardwired, PDF)"
+    checked: "2026-12-11"
+  - id: firex-label
+    label: Kidde or Firex?
+    value: "The user guide and product page are Kidde-branded, but Kidde's interconnect article lists RF-SM-ACDC under its \"Firex Models\" heading. Kidde does not explain why"
+    source_url: https://www.kidde.com/support/smoke-alarms/kidde-interconnectivity
+    source_title: "Kidde — What Other Products Will Kidde Alarms Interconnect With?"
+    checked: "2026-12-11"
+  - id: how-many
+    label: How many on one wired loop
+    value: "Up to 24 devices hardwired together, with no more than 12 smoke alarms and 18 alarms in total (smoke, heat, CO), which the guide gives as the NFPA limit; up to 6 more remote signaling devices or relay modules can be added. All linked units must be on one circuit, and the first-to-last wire run can be no more than 1000 feet"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: wiring-rules
+    label: Circuit rules
+    value: "A qualified electrician should make the connections, on a non-switched 120 V circuit that is not GFI-protected. Kidde warns that square-wave or modified-sine inverters (used in some off-grid solar or wind setups) can damage the alarm"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: adapters-in-box
+    label: Adapters in the box
+    value: "The product page says two universal adapters came with it for use with most existing interconnected systems. The user guide does not name them or say which plugs they fit"
+    source_url: https://www.kidde.com/products/smoke-alarms/ac-hardwired-wireless-interconnect-smoke-alarm
+    source_title: "Kidde — AC Hardwired Wireless Interconnect Smoke Alarm RF-SM-ACDC (product page)"
+    checked: "2026-12-11"
+  - id: testing
+    label: Testing
+    value: "Hold the test button for at least 5 seconds; the other wireless alarms may take up to 12 seconds to sound. Kidde says to test weekly, because moved furniture or new electronics can disturb the radio link"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: usfa-testing
+    label: What USFA says about testing
+    value: "USFA says to test smoke alarms monthly. Kidde asks for weekly tests on this wireless model, so weekly meets both"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-11"
+  - id: placement
+    label: Placement notes
+    value: "On a peaked or sloped ceiling, within 3 ft of the highest point, but not within 4 in of the peak of an A-frame. Keep it at least 3 ft from kitchen and bathroom doors, supply vents and fans, out of garages, and away from spots below 40°F or above 100°F. Kidde also lists large metal surfaces, wire bundles and RF-emitting devices as places to avoid"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: cleaning
+    label: Cleaning
+    value: "At least once a year, with compressed air or a vacuum hose around the edge. The cover is sealed and does not come off. If cleaning does not bring back normal operation, the guide says to replace the alarm"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+  - id: warranty
+    label: Warranty
+    value: "Ten-year limited warranty from the date of purchase, not covering the battery"
+    source_url: https://brand.kidde.com/m/7bf6d54684b4935e/original/UG_RF-SM-ACDC.pdf
+    source_title: "Kidde — RF-SM-ACDC Wireless Smoke Alarm User's Guide (P/N 820-0833 Rev. C, PDF)"
+    checked: "2026-12-11"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The RF-SM-ACDC product page's replacement section points to the Smoke Alarm, Hardwired with AA Backup Battery, which is the DETECT 20SAR"
+    source_url: https://www.kidde.com/products/smoke-alarms/ac-hardwired-wireless-interconnect-smoke-alarm
+    source_title: "Kidde — AC Hardwired Wireless Interconnect Smoke Alarm RF-SM-ACDC (product page)"
+    checked: "2026-12-11"
+  - id: replacement-is-wired
+    label: What the 20SAR does and does not do
+    value: "The 20SAR page describes a hardwired smoke alarm with two replaceable AA backup batteries that links to other Kidde alarms over the wire. It says nothing about a radio link, and Kidde does not say whether it can take over the RF-SM-ACDC's job of relaying alarms to RF-SM-DC battery units. See \"Radio partners\" above for what Kidde says about its newer wire-free models"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-hardwired-with-aa-backup-battery
+    source_title: "Kidde — Smoke Alarm, Hardwired with AA Backup Battery 20SAR (product page)"
+    checked: "2026-12-11"
+  - id: adapter
+    label: Keep the old wiring plug
+    value: "Kidde's 20-9003 adapter guide lists RF-SM-ACDC among the legacy Kidde harnesses it can connect to a new Kidde alarm with the newer connector. If the harness in the ceiling does not match one shown in the guide, Kidde says the adapter will not work and the new harness must be wired in"
+    source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+    source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-11"
+  - id: finding-replacements
+    label: How Kidde says to find a replacement
+    value: "Kidde's replacement guide says a discontinued model's product page, found through its site search, shows the replacement model"
+    source_url: https://www.kidde.com/support/smoke-alarms/alarm-replacement-guide
+    source_title: "Kidde — Alarm Replacement Guide"
+    checked: "2026-12-11"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-11"
+related: [kidde-20sar, kidde-20-9003, kidde-20sar-vrf, kidde-i12040, kidde-i12060, kidde-i12020, kidde-hd135f, kidde-kn-cob-ic]

@@ -108,7 +108,7 @@ sections:
             source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
             source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide (PDF)"
             checked: "2026-12-09"
-        models: [kidde-20sar, kidde-30cuar, kidde-20sa10, kidde-30cua10, kidde-20sar-vrf, kidde-30cuar-vrf, kidde-20sar-w, kidde-30cuar-w]
+        models: [kidde-20sar, kidde-30cuar, kidde-20sa10, kidde-30cua10, kidde-20sar-vrf, kidde-30cuar-vrf, kidde-20sar-w, kidde-30cuar-w, kidde-rf-sm-acdc]
       - brand: Kidde wire-free interconnect (VRF, radio)
         facts:
           - id: wf-how
