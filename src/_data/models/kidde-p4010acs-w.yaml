@@ -1,0 +1,215 @@
+# Sources (all opened 2026-12-12, morning run): Kidde P4010ACS-W product page
+# (marked discontinued), Kidde Intelligent Wire-Free Smoke Alarm User Guide for
+# P4010ACS-W / P4010LACS-W (P/N 1314-7201-02 Rev A), Kidde P4010ACS-W data sheet
+# (KL_PDS_P4010ACS-W_0721), Kidde 20SAR-VRF and 20SA10-V product pages, Kidde
+# wire-free interconnect user guide UG_RF-AC-CU-SM_En, USFA smoke-alarms page.
+# NFPA pages showed a maintenance notice this run, so no NFPA page is cited.
+# CPSC returned HTTP 403, so it is linked only as the place to check.
+# Not stated by Kidde: the date-code format, whether the 20SAR-VRF pairs by radio
+# with P4010 -W units, which adapter (if any) Kidde names for this model's plug,
+# whether the RemoteLync Bridge named on the data sheet is still sold.
+slug: kidde-p4010acs-w
+brand: Kidde
+model: P4010ACS-W
+aliases: []
+kind: Hardwired smoke alarm (sealed 10-year backup, wire-free interconnect, voice, discontinued)
+title: "Kidde P4010ACS-W: discontinued wire-free smoke alarm, chirps, network errors and what replaces it"
+description: "Kidde P4010ACS-W: discontinued 120 V photoelectric smoke alarm with sealed 10-year battery and radio link. Chirps, network error fixes, limits, replacements."
+published: "2026-12-12"
+summary: >-
+  The P4010ACS-W is a discontinued Kidde photoelectric smoke alarm that runs on
+  120 V house power with a sealed 10-year lithium backup, talks to other alarms
+  over the red interconnect wire, and also links by radio to Kidde's P4010 -W
+  wire-free alarms. Kidde's product page now lists the 20SAR-VRF and 20SA10-V
+  as replacements, but Kidde does not say whether the 20SAR-VRF can pair by
+  radio with the older P4010 -W units. Where Kidde's documents, or Kidde and
+  USFA, give different answers, both are shown below.
+facts:
+  - id: status
+    label: Still sold?
+    value: "No. Kidde's product page marks the P4010ACS-W as discontinued"
+    source_url: https://www.kidde.com/products/smoke-alarms/wire-free-interconnected-ac-hardwired-smoke-alarm
+    source_title: "Kidde — Wire-Free Interconnected AC Hardwired Smoke Alarm P4010ACS-W (product page)"
+    checked: "2026-12-12"
+  - id: sensor
+    label: What it senses
+    value: "Smoke only, with a photoelectric sensor. It is not a carbon monoxide alarm, but the guide says it will receive and pass on a CO alarm signal, with the spoken warning “Warning! Carbon Monoxide”, from an interconnected CO or combination alarm"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: power
+    label: Power
+    value: "120 V AC (60 Hz, 53 mA max) through a plug-in connector, with a sealed lithium backup battery. No battery is ever fitted or replaced. Kidde says AC power must stay connected to get the full 10-year battery and alarm life"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: plug
+    label: Wiring plug
+    value: "The guide's mounting drawing shows two options: the AC connector that ships with the alarm, or an existing Kidde AC connector already in the ceiling, and says either one can be used with this model"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: activation
+    label: Turning it on
+    value: "The backup battery switches on when you twist the alarm onto its mounting bracket (or turn the red wheel on the back to ON). It is a one-time switch: the battery stays on even if the alarm is taken down. If AC power is connected before the alarm is mounted, it chirps as if the battery were low until it is mounted"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: circuit
+    label: Circuit rules
+    value: "Kidde calls for 120 V from a circuit that is not on a switch and not on a ground-fault (GFI) breaker. It warns that square-wave, modified square-wave and modified sine-wave inverters, such as some off-grid solar or wind setups, will damage the alarm"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: date-location
+    label: Where the date is
+    value: "The model number and date code are on the back. The guide does not explain how to read the date code. A label on the side of the alarm is for you to write the install date and a replace-by date"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: lifespan
+    label: When to replace (two answers in one guide)
+    value: "The guide's opening page says Kidde and NFPA recommend replacing it ten years from the date code on the back. Its introduction says the alarm goes into End of Unit Life mode ten years after it was installed, and that the replace-by date is ten years from first power-up. If the alarm sat in a box before install, go by the earlier date"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: usfa-age
+    label: What USFA says about age
+    value: "USFA says smoke alarms need to be replaced 10 years from the manufacture date"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-12"
+  - id: end-of-life
+    label: End-of-life signal
+    value: "A double chirp every 30 seconds with the amber light blinking every 5 seconds. For the first 5 minutes it also says “Replace alarm, press button to temporarily silence.” A button press quiets the chirps for 24 hours, but once the end-of-life chirps have gone on for 7 days they can no longer be silenced"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: low-battery
+    label: Low-battery signal
+    value: "A chirp every 60 seconds, with the voice saying “Replace alarm” every 30 seconds for the first 5 minutes. Because the battery is sealed, the fix is a new alarm, and the guide says to replace it within 7 days of the first low-battery warning"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: fault
+    label: Fault signal
+    value: "A single chirp every 30 seconds, with “Error, see trouble shooting guide” spoken for the first 5 minutes. Kidde says to clean the alarm and press the button once to try a reset; the red light then blinks an error code you can read out to Kidde support"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: network-error
+    label: Network error (lost radio link)
+    value: "A chime every 30 seconds, with “Connection lost, press button to temporarily silence.” The voice only plays if the network has three or more alarms. A button press quiets it for 24 hours. Kidde's first fix is to turn the problem alarm 90 degrees on its bracket and re-join it; its second is to move the network's Coordinator alarm (it fades green every 2 seconds, the others every 4) to the middle of the house"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: green-led
+    label: Green light meanings
+    value: "On AC power the green light stays on in a lit room and blinks about once a minute in the dark. On battery alone it blinks about once a minute. During an alarm, the unit that sensed smoke shows a green blink once a second between its red blinks"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: sound
+    label: Alarm sound
+    value: "Three long beeps, the word “Fire!”, a 1.5-second pause, then repeat, with the red light flashing in time"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: loudness
+    label: How loud (two answers)
+    value: "The data sheet gives 85 dB at 10 feet; the user guide says 85+ dB at 10 feet"
+    source_url: https://brand.kidde.com/m/6b5f5a154cc10e76/original/PSD_P4010ACS-W_EN.pdf
+    source_title: "Kidde — P4010ACS-W data sheet (P/N KL_PDS_P4010ACS-W_0721, PDF)"
+    checked: "2026-12-12"
+  - id: hush
+    label: Hush for cooking smoke
+    value: "Pressing the button during a nuisance alarm starts Smart Hush: the red light blinks every 2 seconds and it says “Hush Mode Activated.” If there is too much smoke, it says the alarm cannot be hushed and keeps sounding. The data sheet says hush lasts up to 10 minutes; the guide gives no time"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: memory-locate
+    label: Alarm memory and locate
+    value: "If it sounded in the last hour, red and amber lights alternate every 10 seconds, and a button press makes it say “Smoke previously detected.” Pressing the button on an alarm that did not start the alarm silences the others so only the one that sensed smoke keeps sounding"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: wired-partners
+    label: Wired interconnect partners
+    value: "The guide's wired list includes older Kidde and Firex models such as the i12020, i12040, i12060, i12080, i4618 / i4618A / i4618AC, P12040, Pi2010, KN-COSM-IBA, HD135F, i12010S, RF-SM-ACDC, P4010ACS and P4010ACSCO, plus the SM120X and CO120X relay modules. It does not list Kidde's newer DETECT models such as the 20SAR or 20SA10"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: wired-limits
+    label: Wired limits
+    value: "Up to 24 Kidde devices on one wired loop, within the NFPA limit of 12 smoke alarms and 18 alarms in total, plus up to 6 remote signaling devices or relay modules. All wired units must be on one circuit, with no more than 1,000 feet of wire from first to last"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: radio-partners
+    label: Radio (wire-free) partners
+    value: "The guide names only six models for its radio link: the hardwired P4010ACS-W, P4010LACS-W and P4010ACSCO-W, and the battery-only P4010DCS-W, P4010LDCS-W and P4010DCSCO-W. It says no home Wi-Fi is needed and gives the range between units as more than 300 feet in open air"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: bridge
+    label: Linking wired and radio alarms
+    value: "Kidde's data sheet says a single P4010ACS-W can extend an existing wired, interconnected set of alarms to Kidde wire-free alarms, so older homes can get interconnect without new interconnect wiring (house power wiring is still needed)"
+    source_url: https://brand.kidde.com/m/6b5f5a154cc10e76/original/PSD_P4010ACS-W_EN.pdf
+    source_title: "Kidde — P4010ACS-W data sheet (P/N KL_PDS_P4010ACS-W_0721, PDF)"
+    checked: "2026-12-12"
+  - id: testing
+    label: How often to test (Kidde)
+    value: "The Kidde guide says to press the test button once a week, which is more often than the monthly test in the USFA row below"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: usfa-test
+    label: What USFA says about testing
+    value: "USFA says to test smoke alarms every month"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-12"
+  - id: not-for
+    label: Where not to use it
+    value: "The guide says it is designed for homes and not for an RV or boat"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+  - id: disposal
+    label: Taking it out of service
+    value: "Before throwing it away, Kidde says to remove it, unplug the harness, break the tab on the back and turn the red arrow to the disable position. That drains the battery and stops the chirps for good; the alarm cannot be turned back on"
+    source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
+    checked: "2026-12-12"
+replacement:
+  - id: named-replacement
+    label: Replacements named by Kidde
+    value: "The P4010ACS-W product page lists two replacement products: the 20SAR-VRF (Smoke Alarm, Wire-Free Interconnect, Hardwired with AA Backup Battery) and the 20SA10-V (Smoke Alarm, Hardwired with 10-Year Backup Battery)"
+    source_url: https://www.kidde.com/products/smoke-alarms/wire-free-interconnected-ac-hardwired-smoke-alarm
+    source_title: "Kidde — Wire-Free Interconnected AC Hardwired Smoke Alarm P4010ACS-W (product page)"
+    checked: "2026-12-12"
+  - id: replacement-20sar-vrf
+    label: 20SAR-VRF in brief
+    value: "Kidde's 20SAR-VRF page describes a hardwired smoke alarm that can link to other alarms by radio. As its product name says, it uses AA backup batteries rather than a sealed 10-year battery"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-wire-free-interconnect-hardwired-with-aa-backup-battery
+    source_title: "Kidde — Smoke Alarm, Wire-Free Interconnect 20SAR-VRF (product page)"
+    checked: "2026-12-12"
+  - id: replacement-20sa10-v
+    label: 20SA10-V in brief
+    value: "Kidde's 20SA10-V page describes a hardwired smoke alarm with a 10-year backup battery and voice. The page does not describe a radio link"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-hardwired-with-10-year-backup-battery-with-voice
+    source_title: "Kidde — Smoke Alarm, Hardwired with 10-Year Backup Battery 20SA10-V (product page)"
+    checked: "2026-12-12"
+  - id: vrf-radio
+    label: Will a 20SAR-VRF pair with my other P4010 -W alarms by radio?
+    value: "Kidde does not say so. The 20SAR-VRF guide lists the P4010ACS-W among the alarms it can link to over the wire, passing both smoke and CO signals. For radio, it warns its wire-free devices do not work with “earlier Kidde RF / wireless legacy devices” without naming which ones, and the P4010ACS-W guide lists only P4010 -W models as radio partners. If battery-only P4010DCS-W units rely on this alarm's radio, ask Kidde before swapping"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 20SAR-VRF (PDF)"
+    checked: "2026-12-12"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-12"
+related: [kidde-p4010acs, kidde-20sar-vrf, kidde-20sa10-v, kidde-p4010acsco, kidde-rf-sm-acdc, kidde-20sar, kidde-i12040, kidde-i12060]
