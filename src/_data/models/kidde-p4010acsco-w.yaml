@@ -1,0 +1,256 @@
+# Sources (all opened 2026-12-13, morning run): Kidde P4010ACSCO-W product page
+# (marked discontinued, names the 30CUAR-VRF as replacement), Kidde P4010ACSCO-W
+# data sheet (P/N KL_PDS_P4010ACSCO-W_0721), Kidde Intelligent Wire-Free Smoke
+# and Carbon Monoxide Alarm User Guide for P4010ACSCO-W (P/N 2556-7201-03 Rev A),
+# Kidde 30CUAR-VRF product page, Kidde wire-free interconnect guide
+# UG_RF-AC-CU-SM_En (P/N G-000074-00 EN Rev. A, covers 30CUAR-VRF), USFA
+# smoke-alarms page. NFPA's carbon monoxide and smoke-alarm pages loaded with no
+# readable text this run, so no NFPA page is cited. CPSC returned HTTP 403, so
+# it is linked only as the place to check.
+# Not stated by Kidde: how to read the date code, a separate CO sensor life,
+# whether the 30CUAR-VRF's radio can pair with P4010 -W alarms (the VRF guide
+# only warns about unnamed "earlier" Kidde RF devices), whether the RemoteLync
+# Bridge is still sold, whether the radio link keeps working on battery power
+# alone.
+slug: kidde-p4010acsco-w
+brand: Kidde
+model: P4010ACSCO-W
+aliases: []
+kind: Hardwired smoke + CO alarm (sealed 10-year backup, wire-free interconnect, voice, discontinued)
+title: "Kidde P4010ACSCO-W: discontinued wire-free smoke + CO alarm, chirps, expiry and what replaces it"
+description: "Kidde P4010ACSCO-W: discontinued 120 V photoelectric smoke + CO alarm with sealed battery and radio link. Chirps, network errors, expiry, replacement."
+published: "2026-12-13"
+summary: >-
+  The P4010ACSCO-W is a discontinued Kidde combination alarm for 120 V house
+  wiring. It senses smoke (photoelectric) and carbon monoxide (electrochemical),
+  has a sealed lithium backup battery and voice messages, and links to other
+  alarms both by the red interconnect wire and by Kidde's P4010 radio link.
+  Kidde's product page now points to the 30CUAR-VRF, a smoke + CO alarm with
+  replaceable AA backup batteries and Kidde's newer wire-free link. Kidde does
+  not say the newer radio can talk to P4010 -W alarms. Where Kidde's own
+  documents, or Kidde and USFA, disagree, both answers are shown.
+facts:
+  - id: status
+    label: Still sold?
+    value: "No. Kidde's P4010ACSCO-W product page shows a notice that the product has been discontinued"
+    source_url: https://www.kidde.com/products/combo-alarms/hardwired-combination-smoke-and-carbon-monoxide-alarm
+    source_title: "Kidde — Intelligent Wire-Free Combo Smoke and CO Alarm, 120V AC with 10-Year Battery Backup and Wire-Free Interconnect P4010ACSCO-W (product page)"
+    checked: "2026-12-13"
+  - id: sibling
+    label: Its place in the P4010 wire-free family
+    value: "Kidde's data sheet lists six radio-linked P4010 models as one family: three hardwired (the smoke-only P4010ACS-W, the P4010LACS-W with a safety light, and this combination smoke + CO unit) and three battery-only (P4010DCS-W, P4010LDCS-W, P4010DCSCO-W). This is the only hardwired one of the six with a CO sensor"
+    source_url: https://brand.kidde.com/m/1054d704422227bc/original/PDS_P4010ACSCO-W_EN.pdf
+    source_title: "Kidde — P4010ACSCO-W data sheet (P/N KL_PDS_P4010ACSCO-W_0721, PDF)"
+    checked: "2026-12-13"
+  - id: sensor
+    label: What it senses
+    value: "Smoke with a photoelectric sensor and carbon monoxide with an electrochemical cell. The guide says that when smoke and CO are both present, the smoke alarm pattern wins. It also says the alarm is not meant for an RV or a boat"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, 53 mA at most, through a plug-in wiring harness, with a sealed 3 V lithium backup you never replace."
+    source_url: https://brand.kidde.com/m/1054d704422227bc/original/PDS_P4010ACSCO-W_EN.pdf
+    source_title: "Kidde — P4010ACSCO-W data sheet (P/N KL_PDS_P4010ACSCO-W_0721, PDF)"
+    checked: "2026-12-13"
+  - id: mounting
+    label: Box and size
+    value: "Mounts on a single-gang box up to a 4-inch octagon box. Kidde lists it at 5.59 inches across, 1.91 inches deep and 0.6 lb"
+    source_url: https://brand.kidde.com/m/1054d704422227bc/original/PDS_P4010ACSCO-W_EN.pdf
+    source_title: "Kidde — P4010ACSCO-W data sheet (P/N KL_PDS_P4010ACSCO-W_0721, PDF)"
+    checked: "2026-12-13"
+  - id: plug
+    label: Reusing the old Kidde plug
+    value: "The guide's mounting figure says either the AC connector in the box or an existing Kidde AC connector can be used with this model. It does not name which older Kidde connectors it means"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: activation
+    label: Turning it on
+    value: "The backup battery switches on when you turn the red wheel on the back to ON (with the included tool or a screwdriver) or twist the alarm onto its bracket. If house power is connected before that, it chirps every 60 seconds and says “Activate Battery.” Once on, the battery cannot be turned off again except by the permanent disable step"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: circuit
+    label: Circuit rules
+    value: "A 120 V single-phase circuit that is not switched and not on a GFCI, with all hard-wired linked alarms on that one circuit. The guide says a qualified electrician should make the connections and warns that power from square-wave or modified-sine-wave inverters (some off-grid solar or wind setups) will damage the alarm"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: date-location
+    label: Where the date is
+    value: "The owner-record box in the guide points to a date code on the back of the alarm. A label on the side has spaces to write an install date and a replace-by date. Kidde does not explain how to read the date code"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: lifespan
+    label: When to replace (two answers in one guide)
+    value: "The same guide gives two starting points. Page 2 says to replace it ten years from the date code on the back. Section 5 says the alarm counts ten years from when it was installed and first powered, then goes into End of Unit Life, and that AC power has to stay connected to reach the full 10 years. If the alarm sat in storage, the date-code answer comes first. Kidde gives no separate life for the CO sensor"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: usfa-age
+    label: What USFA says about age and batteries
+    value: "USFA says to replace a whole smoke alarm every 10 years, which matches Kidde. USFA also says hardwired alarms usually have a backup battery to change every year. That is general advice; compare the Power row above, where Kidde says this model's backup is sealed in"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-13"
+  - id: end-of-life
+    label: End-of-life signal
+    value: "Amber light, two chirps every 30 seconds, and for the first 5 minutes the voice “Replace alarm, press button to temporarily silence.” A button press quiets the chirps for 24 hours, but from 7 days after end of life starts they can no longer be silenced"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: low-battery
+    label: Low-battery signal
+    value: "One chirp every 60 seconds, plus “Replace alarm” every 30 seconds for 5 minutes. The battery is sealed, so the guide says to replace the whole alarm, within 7 days of the first warning. Low-battery chirps cannot be silenced"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: night-delay
+    label: Why it may chirp only in the daytime
+    value: "A light sensor learns day and night and holds end-of-life, low-battery and network-error chirps until morning. In a room that is always dark or always lit, it cannot learn the cycle and will chirp at night too"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: fault
+    label: Fault signal
+    value: "A chirp every 30 seconds with the voice “Error, see trouble shooting guide” for 5 minutes. One button press tries a reset and makes the red light blink an error code; Kidde asks you to report the blink count to its support line if needed"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: network-error
+    label: Network error (lost radio link)
+    value: "A chime every 30 seconds and “Connection lost, press button to temporarily silence” (the voice only plays when the network has 3 or more alarms). A press silences it for 24 hours. Kidde's fixes, in order: turn the unit 90 degrees on its bracket and rejoin it, move the network's Coordinator unit to the middle of the house, then reset and rebuild the whole network. If that fails, replace the unit"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: sound
+    label: Alarm sounds
+    value: "Smoke: three long beeps, the voice “Fire!”, a 1.5-second pause, repeating. CO: four quick beeps with “Warning! Carbon Monoxide,” repeating about every 5 seconds. The red ring flashes with either pattern"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: loudness
+    label: How loud (two answers)
+    value: "The data sheet rates the horn at 85 dB at 10 feet; the user guide says 85+ dB at 10 feet, at 3.0 to 3.5 kHz"
+    source_url: https://brand.kidde.com/m/1054d704422227bc/original/PDS_P4010ACSCO-W_EN.pdf
+    source_title: "Kidde — P4010ACSCO-W data sheet (P/N KL_PDS_P4010ACSCO-W_0721, PDF)"
+    checked: "2026-12-13"
+  - id: co-response
+    label: CO alarm timing
+    value: "The guide gives these windows: 60 to 240 minutes at 70 ppm, 10 to 50 minutes at 150 ppm, and 4 to 15 minutes at 400 ppm. Pressing the button during a CO alarm silences it and makes it re-check; if it sounds again within 6 minutes, Kidde says CO is high, so get to fresh air and call 911"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: hush
+    label: Hush for cooking smoke (two answers)
+    value: "The guide says a press on the alarm that sensed the smoke (green light blinking once a second) quiets it and the linked alarms for 8 to 10 minutes; the data sheet says up to 10 minutes. Dense smoke overrides it, and the voice says “Too Much Smoke, Alarm cannot be Hushed”"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: locate
+    label: Finding which alarm started it
+    value: "Pressing the button on any radio-linked alarm that did not start the alarm silences every radio unit except the one that did, for two minutes. Kidde notes that wired-only alarms cannot receive this and keep sounding"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: wired-partners
+    label: Wired interconnect partners (this model's guide)
+    value: "The guide's wired list covers older Kidde and Firex numbers such as the 1275, 1276, 1285, i12040, i12060, i4618AC, P12040, Pi2010, KN-COSM-IBA, KN-COB-IC, HD135F, i12010SCO, RF-SM-ACDC, P4010ACS, P4010ACSCO and the other P4010 -W models, plus the SM120X and CO120X relay modules. It predates Kidde's DETECT models and does not list them"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: wired-limits
+    label: Wired limits
+    value: "Up to 24 Kidde devices on one wired loop, but no more than 18 alarms in total and 12 smoke alarms, which the guide gives as NFPA's limits; with 18 alarms you can still add up to 6 relay modules or remote signaling devices. Wire from the first unit to the last may run up to 1,000 feet"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: radio-partners
+    label: Radio (wire-free) partners
+    value: "Only six Kidde models: the hardwired P4010ACSCO-W, P4010ACS-W and P4010LACS-W, and the battery-only P4010DCS-W, P4010LDCS-W and P4010DCSCO-W. No home Wi-Fi is needed. Kidde puts the range between units at more than 300 feet in open air, and the link is supervised: you get a warning if a unit drops off"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: wired-only-mode
+    label: Using it without the radio
+    value: "If no network is set up within 15 minutes of power-up, it says “No devices found, not connected,” turns the radio off and works as a standard hardwired alarm. The radio can be turned on again later"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: bridge
+    label: Linking wired and radio alarms
+    value: "The data sheet says a single P4010ACSCO-W added to an existing wired set lets it grow with Kidde wire-free alarms, without new interconnect wire (power wiring is still needed). It also mentions the Kidde RemoteLync Bridge for phone alerts; the page does not say whether that bridge is still sold"
+    source_url: https://brand.kidde.com/m/1054d704422227bc/original/PDS_P4010ACSCO-W_EN.pdf
+    source_title: "Kidde — P4010ACSCO-W data sheet (P/N KL_PDS_P4010ACSCO-W_0721, PDF)"
+    checked: "2026-12-13"
+  - id: testing
+    label: How often to test (Kidde)
+    value: "Kidde's guide says to press the button once a week. The test runs both the smoke and CO patterns after a voice countdown, and Kidde says to stand about 2.5 feet away or wear ear protection"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: usfa-test
+    label: What USFA says about testing
+    value: "USFA says to test smoke alarms every month, less often than Kidde's weekly test above"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-13"
+  - id: placement
+    label: Places the guide says to avoid
+    value: "Garages, within 6 feet of cooking or heating appliances, within 3 feet of a bathroom door with a tub or shower or of air supply ducts and fans, rooms below 40°F or above 100°F, and dusty or very humid spots. The guide also has placement notes for mobile homes"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: disposal
+    label: Taking it out of service
+    value: "Twist it off the bracket and unplug the harness, push a screwdriver through the marked tab on the back to break it, then turn the red slotted arrow to the disable position. That drains the sealed battery and stops the chirping; it cannot be switched back on, and Kidde says to do this before throwing it away or mailing it in"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+  - id: warranty
+    label: Warranty
+    value: "Ten-year limited warranty from the date of purchase, covering repair or replacement of the alarm (no installation). Opening the alarm voids it"
+    source_url: https://brand.kidde.com/m/72f546a47836d20a/original/UG_P4010ACSCO-W_ENG.pdf
+    source_title: "Kidde — Intelligent Wire-Free Smoke and Carbon Monoxide Alarm User Guide, P4010ACSCO-W (P/N 2556-7201-03 Rev A, PDF)"
+    checked: "2026-12-13"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The P4010ACSCO-W product page lists one replacement product: the Combo Smoke + CO Alarm, Hardwired with AA Backup Battery, whose page is the 30CUAR-VRF"
+    source_url: https://www.kidde.com/products/combo-alarms/hardwired-combination-smoke-and-carbon-monoxide-alarm
+    source_title: "Kidde — Intelligent Wire-Free Combo Smoke and CO Alarm, 120V AC with 10-Year Battery Backup and Wire-Free Interconnect P4010ACSCO-W (product page)"
+    checked: "2026-12-13"
+  - id: replacement-30cuar-vrf
+    label: 30CUAR-VRF in brief
+    value: "Kidde's 30CUAR-VRF page describes a hardwired smoke + CO alarm with voice alerts, replaceable AA backup batteries, and both wired and wire-free interconnect with up to 12 compatible alarms"
+    source_url: https://www.kidde.com/products/combo-alarms/smoke-co-alarm-hardwired-with-aa-backup-battery
+    source_title: "Kidde — Smoke + CO Alarm, Wire-Free Interconnect, Hardwired with AA Backup Battery 30CUAR-VRF (product page)"
+    checked: "2026-12-13"
+  - id: 30cuar-vrf-wired
+    label: Will a 30CUAR-VRF work on the same wire?
+    value: "Kidde's wire-free interconnect guide, which covers the 30CUAR-VRF, puts the P4010ACSCO-W on its list of models that can share the standard AC interconnect wire and pass both smoke and CO signals"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 30CUAR-VRF (P/N G-000074-00 EN Rev. A, PDF)"
+    checked: "2026-12-13"
+  - id: 30cuar-vrf-radio
+    label: Will its radio link to P4010 -W alarms?
+    value: "Kidde does not say so. The 30CUAR-VRF guide warns that its wire-free devices do not work with “earlier Kidde RF / Wireless legacy devices” without naming them, and the P4010ACSCO-W guide names only P4010 -W models as radio partners. Ask Kidde before counting on a radio link between them"
+    source_url: https://brand.kidde.com/m/bf3d21e29e171e3/original/UG_RF-AC-CU-SM_En.pdf
+    source_title: "Kidde — Smoke and Combination Smoke/CO Alarms with Wire-Free Interconnect User Guide, covers 30CUAR-VRF (P/N G-000074-00 EN Rev. A, PDF)"
+    checked: "2026-12-13"
+  - id: what-changes
+    label: What changes if you swap in a 30CUAR-VRF
+    value: "Going by Kidde's pages: the backup goes from a sealed battery to AA batteries you replace, and any battery-only P4010 -W alarms that relied on this unit's radio may no longer be linked through it. The 30CUAR-VRF page also says that model is not recommended for mobile homes"
+    source_url: https://www.kidde.com/products/combo-alarms/smoke-co-alarm-hardwired-with-aa-backup-battery
+    source_title: "Kidde — Smoke + CO Alarm, Wire-Free Interconnect, Hardwired with AA Backup Battery 30CUAR-VRF (product page)"
+    checked: "2026-12-13"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-13"
+related: [kidde-30cuar-vrf, kidde-p4010acs-w, kidde-p4010lacs-w, kidde-p4010acsco, kidde-30cuar, kidde-20sar-vrf, kidde-kn-cosm-iba, kidde-rf-sm-acdc]
