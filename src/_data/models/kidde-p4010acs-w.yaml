@@ -123,7 +123,7 @@ facts:
     checked: "2026-12-12"
   - id: hush
     label: Hush for cooking smoke
-    value: "Pressing the button during a nuisance alarm starts Smart Hush: the red light blinks every 2 seconds and it says “Hush Mode Activated.” If there is too much smoke, it says the alarm cannot be hushed and keeps sounding. The data sheet says hush lasts up to 10 minutes; the guide gives no time"
+    value: "Pressing the button during a nuisance alarm starts Smart Hush: the red light blinks every 2 seconds and it says “Hush Mode Activated.” If there is too much smoke, it says the alarm cannot be hushed and keeps sounding. The guide's nuisance-alarm section gives 8 to 10 minutes; the data sheet says up to 10 minutes"
     source_url: https://brand.kidde.com/m/3f12e87b60ed5327/original/UG_P4010ACS-W_P4010LACS-W_ENG.pdf
     source_title: "Kidde — Intelligent Wire-Free Smoke Alarm User Guide, P4010ACS-W and P4010LACS-W (P/N 1314-7201-02 Rev A, PDF)"
     checked: "2026-12-12"
@@ -212,4 +212,4 @@ replacement:
     source_url: https://www.cpsc.gov/Recalls
     source_title: "CPSC — Recalls & Product Safety Warnings"
     checked: "2026-12-12"
-related: [kidde-p4010acs, kidde-20sar-vrf, kidde-20sa10-v, kidde-p4010acsco, kidde-rf-sm-acdc, kidde-20sar, kidde-i12040, kidde-i12060]
+related: [kidde-p4010lacs-w, kidde-p4010acs, kidde-20sar-vrf, kidde-20sa10-v, kidde-p4010acsco, kidde-rf-sm-acdc, kidde-20sar, kidde-i12040, kidde-i12060]
