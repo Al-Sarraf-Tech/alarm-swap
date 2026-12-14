@@ -1,0 +1,184 @@
+# Sources (all opened 2026-12-13, evening run): Kidde P4010ACLEDS-2 product page
+# (marked Discontinued, names no replacement, links only the data sheet), Kidde
+# P4010ACLEDS-2 data sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018), Kidde
+# Alarm Replacement Guide, Kidde hardwired interconnectivity guide
+# (CompatGuide_Zinnia_Hardwired, ©2026), Kidde 50SA10-S product page, Kidde
+# StarStrobe user guide (UG_Starstrobe_AC_US_En, P/N G-000048-00 EN Rev. A),
+# Kidde 20-9003 adapter guide (Product_UG_20-9003, ©2026), USFA smoke-alarms
+# page. No P4010ACLEDS-2 user guide was linked from Kidde's page or found this
+# run. NFPA's smoke-alarm page loaded with no readable text, so it is not
+# cited. CPSC returned HTTP 403, so it is linked only as the place to check.
+# Not stated by Kidde: how to read the date code or where it is, what the
+# low-battery or end-of-life chirps sound like, whether the strobe flashes on
+# backup battery, whether its strobe syncs with the 50SA10-S, a named
+# replacement.
+slug: kidde-p4010acleds-2
+brand: Kidde
+model: P4010ACLEDS-2
+aliases: []
+kind: Hardwired smoke alarm with built-in LED strobe (sealed 10-year backup, voice, discontinued)
+title: "Kidde P4010ACLEDS-2: discontinued strobe smoke alarm, flash patterns, power cuts and what replaces it"
+description: "Kidde P4010ACLEDS-2: discontinued 120 V photoelectric smoke alarm with a 177 cd strobe and sealed backup. Flash patterns, interconnect limits, replacement."
+published: "2026-12-13"
+summary: >-
+  The P4010ACLEDS-2 is a discontinued Kidde 120 V smoke alarm with a
+  photoelectric sensor, a built-in 177 candela LED strobe for people who are
+  deaf or hard of hearing, voice messages and a sealed lithium backup battery.
+  It does not sense carbon monoxide, but it flashes and speaks a CO warning
+  when a linked Kidde CO or combination alarm goes off. Kidde's page names no
+  replacement; Kidde's current strobe smoke alarm is the 50SA10-S, but Kidde
+  does not call it the successor or say the two strobes flash in step. Where
+  Kidde's documents, or Kidde and USFA, disagree, both answers are shown.
+facts:
+  - id: status
+    label: Still sold?
+    value: "No. Kidde's P4010ACLEDS-2 product page carries a notice that the product has been discontinued"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-with-strobe
+    source_title: "Kidde — Smoke Alarm with Strobe P4010ACLEDS-2 (product page)"
+    checked: "2026-12-13"
+  - id: what-it-is
+    label: What it is
+    value: "One unit that combines a photoelectric smoke alarm and a 177 candela strobe made of 7 LEDs, so a single electrical box does the job that used to take a separate smoke alarm and strobe, with no relay. Kidde's data sheet says it meets ADA requirements for people with hearing loss"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: no-co
+    label: Does it detect CO?
+    value: "No. The data sheet says plainly that this alarm does not sense carbon monoxide. It only reacts to CO when another, interconnected Kidde CO or smoke + CO alarm sends the signal"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: fire-pattern
+    label: What it does in a fire alarm
+    value: "The strobe flashes once a second, the horn gives 3 long beeps and the voice says “Fire!”, over and over until the smoke clears. The LED ring flashes red with the beeps. The horn is rated 85 dB at 10 ft"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: co-pattern
+    label: What it does when a linked CO alarm sounds
+    value: "The strobe flashes 4 times every 5 seconds, the horn gives 4 short beeps with red LED flashes, and the voice says “Warning! Carbon Monoxide!”, repeating every 5 seconds until the alarm that started it resets or the CO is gone"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: power
+    label: Power
+    value: "Regulated 120 V AC, 60 Hz, rated 53 mA to 687 mA at most, through a plug-in connector. A sealed 3 V lithium battery is the backup, and the data sheet says it powers only the smoke alarm part"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: power-cut
+    label: Does the strobe work in a power cut?
+    value: "Kidde's data sheet only says the backup battery runs the smoke alarm, not that the strobe keeps flashing; it does not spell out what the strobe does on battery. Kidde's page for the current 50SA10-S states outright that its strobe will not flash without AC power. Plan as if the strobe needs house power"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: led-ring
+    label: The LED ring
+    value: "Green means AC power is on, red means smoke, amber means a trouble condition. A light sensor keeps the green light steady in a lit room and makes it blink once a minute in the dark; it also blinks once a minute when the alarm is running on its backup battery"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: chirps
+    label: Chirping
+    value: "The data sheet says the light sensor holds off chirps at night until daytime. It does not describe what a low-battery, end-of-life or fault chirp sounds like, and Kidde's page links no user guide that would"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: hush-test
+    label: Hush and test
+    value: "The strobe dome is the button. Pressing it during a nuisance alarm on the alarm that started it silences that unit for up to 10 minutes (smoke must already be present and not too dense); the red LED flashes every 2 seconds while hushed and the alarm resets itself. Pressing it otherwise runs a short test alarm"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: test-often
+    label: How often to test
+    value: "The data sheet gives no test schedule. USFA says to test smoke alarms every month"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-13"
+  - id: sync
+    label: Strobes flashing together
+    value: "In an alarm, its strobe lines up its flashes with other P4010ACLEDS-2 and P4010ACLEDSCO-2 units on the same interconnect, which can take up to 20 seconds. They do not sync during a button test. The data sheet names no other models it syncs with"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: interconnect-limits
+    label: Interconnect limits
+    value: "Up to 24 Kidde devices on one interconnect, but no more than 18 that can start an alarm (smoke, heat, CO), and of those no more than 12 smoke alarms. With 18 initiating devices you can still add up to 6 SLED177i strobes and/or relay modules. Total interconnect wire is limited to 1000 ft"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: interconnect-list
+    label: On Kidde's current interconnect list?
+    value: "Yes. Kidde's hardwired interconnectivity guide lists the P4010ACLEDS-2, marked as no longer in production, among AC models that pass on both smoke and CO alarms over the standard interconnect wire"
+    source_url: https://brand.kidde.com/m/391fc30795fc1583/original/CompatGuide_Zinnia_Hardwired.pdf
+    source_title: "Kidde — Hardwired Interconnectivity Guide (CompatGuide_Zinnia_Hardwired, ©2026, PDF)"
+    checked: "2026-12-13"
+  - id: circuit
+    label: Circuit rules
+    value: "All alarms must be on one continuous circuit that is not switched and not on a ground-fault interrupter, wired to local code, the National Electrical Code and NFPA 72"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: mounting
+    label: Box and size
+    value: "Fits a standard single-gang box or a 4-inch octagon box. Kidde lists it at 5.9 inches across, 1.91 inches deep and 0.6 lb, and separately says it stands 2.3 inches tall once mounted (the sheet does not explain the difference between the two depth figures). Operating range 40–100 °F, up to 95% humidity without condensation"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: listings
+    label: Listings and warranty
+    value: "The data sheet says it is UL listed and meets UL 217, UL 1971, NFPA 72, NFPA 101, California State Fire Marshal, FHA, HUD and ADA requirements, with a 10-year limited warranty. It was sold in 3-packs (order no. 21026872), not as single units"
+    source_url: https://brand.kidde.com/m/35f4eac9b1782efc/original/PDS_P4010ACLEDS-2.pdf
+    source_title: "Kidde — P4010ACLEDS-2 Product Data Sheet (P/N KL-P4010ACLEDS-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-13"
+  - id: date-code
+    label: Where the date is
+    value: "Not stated by the maker. The data sheet does not say where the date code is or how to read it, and Kidde's page links no user guide for this model"
+    source_url: https://www.kidde.com/products/smoke-alarms/smoke-alarm-with-strobe
+    source_title: "Kidde — Smoke Alarm with Strobe P4010ACLEDS-2 (product page)"
+    checked: "2026-12-13"
+  - id: life
+    label: When to replace it
+    value: "Kidde's replacement guide says to replace smoke alarms every 10 years, and the data sheet rates the sealed backup for 10 years. USFA says 10 years from the date of manufacture. Kidde does not describe an end-of-life signal for this model"
+    source_url: https://www.kidde.com/support/smoke-alarms/alarm-replacement-guide
+    source_title: "Kidde — Alarm Replacement Guide"
+    checked: "2026-12-13"
+  - id: battery-conflict
+    label: "Sources differ: the backup battery"
+    value: "USFA says hardwired alarms usually have a backup battery to replace once a year. This model's backup is sealed and rated for 10 years, so there is no battery to change; the yearly advice does not apply to it"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-13"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "None. The P4010ACLEDS-2 page shows the discontinued notice but did not name a replacement when we checked, even though Kidde's Alarm Replacement Guide says the product page is where a discontinued model's replacement is shown"
+    source_url: https://www.kidde.com/support/smoke-alarms/alarm-replacement-guide
+    source_title: "Kidde — Alarm Replacement Guide"
+    checked: "2026-12-13"
+  - id: current-strobe
+    label: Kidde's current strobe smoke alarm
+    value: "The 50SA10-S: hardwired, photoelectric, a 177 candela ADA-compliant strobe and a sealed 10-year backup. Kidde does not call it the P4010ACLEDS-2's replacement. Its page says its strobe will not flash without AC power"
+    source_url: https://www.kidde.com/products/smoke-alarms/star-strobe-smoke-50sa10-s
+    source_title: "Kidde — Strobe Smoke Alarm 50SA10-S (product page)"
+    checked: "2026-12-13"
+  - id: mixing
+    label: Mixing it with a 50SA10-S
+    value: "Kidde's StarStrobe guide (50SA10-S, 50CUA10-S) lists the P4010ACLEDS-2 among models that share its interconnect wire, so they should alarm together. But that guide names only the 50SA10-S, 50CUA10-S, SMAC10LEDFEX and CUAC10LEDFEX as strobes it flashes in step with, and the P4010ACLEDS-2 sheet names only the P4010ACLEDS-2 and P4010ACLEDSCO-2. Neither says an old and a new strobe will sync"
+    source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+    source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (P/N G-000048-00 EN Rev. A, PDF)"
+    checked: "2026-12-13"
+  - id: adapter
+    label: "Sources differ: the old plug"
+    value: "Kidde's 20-9003 adapter guide lists the P4010ACLEDS-2 among legacy Kidde harnesses a new Kidde alarm can plug into through the adapter, without rewiring. The 50SA10-S guide instead says to use the quick-connect harness that comes with the new strobe alarm. If you fit a 50SA10-S, follow its own guide"
+    source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+    source_title: "Kidde — 20-9003 Wiring Adapter User Guide (©2026, PDF)"
+    checked: "2026-12-13"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), so this page makes no recall claim"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-13"
+related: [kidde-50sa10-s, kidde-sled177i, kidde-20-9003, kidde-p4010acs, kidde-p4010acsco]
