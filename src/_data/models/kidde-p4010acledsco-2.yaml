@@ -1,0 +1,246 @@
+# Sources (all opened 2026-12-14, morning run): Kidde P4010ACLEDSCO-2 product
+# page (marked Discontinued, names no replacement, links a data sheet and a
+# user guide), Kidde P4010ACLEDSCO-2 data sheet (P/N KL-P4010ACLEDSCO-2 sheet,
+# rev. 06-2018), Kidde P4010ACLEDSCO-2 user guide (P/N 2562-7201-00 Rev A),
+# Kidde Alarm Replacement Guide, Kidde TruSense Safety Recall Notice, Kidde
+# hardwired interconnectivity guide (CompatGuide_Zinnia_Hardwired), Kidde
+# 50CUA10-S product page and data sheet (PDS_50CUA10-S), Kidde StarStrobe user
+# guide (UG_Starstrobe_AC_US_En, P/N G-000048-00 EN Rev. A), Kidde 20-9003
+# adapter guide (Product_UG_20-9003, ©2026), USFA smoke-alarms page. NFPA's
+# carbon monoxide page loaded with no readable text and USFA's CO URL returned
+# 404, so neither is cited. CPSC returned HTTP 403, so it is linked only as the
+# place to check.
+# Not stated by Kidde: how to read the date code (the guide only says it is on
+# the back), a separate CO sensor life, whether it syncs its flashes with a
+# 50CUA10-S, a named replacement.
+slug: kidde-p4010acledsco-2
+brand: Kidde
+model: P4010ACLEDSCO-2
+aliases: []
+kind: Hardwired smoke + CO alarm with built-in LED strobe (sealed 10-year backup, voice, discontinued)
+title: "Kidde P4010ACLEDSCO-2: discontinued strobe smoke + CO alarm, chirps, flash patterns and what replaces it"
+description: "Kidde P4010ACLEDSCO-2: discontinued 120 V smoke + CO alarm with a 177 cd strobe and sealed backup. Chirps, flash patterns, expiry, replacement."
+published: "2026-12-14"
+summary: >-
+  The P4010ACLEDSCO-2 is a discontinued Kidde 120 V combination alarm: a
+  photoelectric smoke sensor, an electrochemical CO sensor, a 177 candela LED
+  strobe for people who are deaf or hard of hearing, voice messages and a
+  sealed lithium backup battery. Its user guide says the strobe does not work
+  without AC power, and that the alarm calls for replacement 10 years after it
+  is first powered. Kidde's page names no replacement; Kidde's current strobe
+  combination alarm is the 50CUA10-S, but Kidde does not call it the successor,
+  and its strobe flashes a different pattern for CO. Where Kidde's own
+  documents, or Kidde and USFA, disagree, both answers are shown.
+facts:
+  - id: status
+    label: Still sold?
+    value: "No. Kidde's P4010ACLEDSCO-2 product page carries a notice that the product has been discontinued"
+    source_url: https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-strobe
+    source_title: "Kidde — 120V AC 3-in-1 LED Strobe and 10-Year Combo Smoke / CO Alarm P4010ACLEDSCO-2 (product page)"
+    checked: "2026-12-14"
+  - id: what-it-is
+    label: What it is
+    value: "A single 120 V unit that combines a photoelectric smoke alarm, an electrochemical CO alarm and a 177 candela strobe built from 7 LEDs, so one electrical box replaces what used to be a separate alarm plus a strobe, with no relay. Kidde says it meets ADA requirements for people with hearing loss"
+    source_url: https://brand.kidde.com/m/32dd66f0b17f715f/original/PDS_P4010ACLEDSCO-2.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 Product Data Sheet (P/N KL-P4010ACLEDSCO-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-14"
+  - id: page-conflict
+    label: "Sources differ: Kidde's product page text"
+    value: "The product page heading says P4010ACLEDSCO-2, but its description calls it a \"10-Year Smoke Alarm\", names a \"P4010ACLEDS-3\" and says the backup battery powers only the smoke alarm. The data sheet and user guide for the P4010ACLEDSCO-2 describe a smoke + CO alarm whose backup runs both the smoke and the CO parts. Go by the data sheet and user guide"
+    source_url: https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-strobe
+    source_title: "Kidde — 120V AC 3-in-1 LED Strobe and 10-Year Combo Smoke / CO Alarm P4010ACLEDSCO-2 (product page)"
+    checked: "2026-12-14"
+  - id: fire-pattern
+    label: What it does in a fire alarm
+    value: "Three long beeps, the voice saying “Fire!”, a pause of about 1.5 seconds, then again. The red LED blinks with the beeps and the strobe flashes once every second. If smoke and CO are both present, the smoke alarm pattern wins"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: co-pattern
+    label: What it does in a CO alarm
+    value: "Four quick beeps and the voice saying “Warning! Carbon Monoxide”, repeating every 5 seconds. The red LED blinks with the beeps and the strobe flashes 4 times every 5 seconds, so the flash rhythm differs from a fire alarm"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: power-cut
+    label: Does the strobe work in a power cut?
+    value: "No. The user guide says the sealed backup battery runs only the smoke and CO alarm parts and the strobe will not work without AC power. It also says AC power must be on for the strobe to flash during a test"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: power
+    label: Power and battery
+    value: "120 V AC, 60 Hz, 687 mA at most, through a wire-in quick connector, with a sealed lithium backup battery. The battery switches on for good the first time the alarm is turned onto its mounting bracket; it cannot be replaced or switched off afterwards, only discharged at the end of the alarm's life"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: green-light
+    label: The green light
+    value: "On AC power the green LED stays on in a lit room and blinks about once a minute in the dark. On battery only, it blinks about once a minute. On the alarm that started an interconnected alarm, the green LED blinks once a second between the red blinks"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: chirp-low-battery
+    label: "Chirp every 60 seconds + “Replace alarm”"
+    value: "Low battery. The guide pairs it with a voice saying “Replace alarm” every 30 seconds for the first 5 minutes. The battery is sealed, so the fix is a new alarm: Kidde says to replace the unit within 7 days of the first warning. Low-battery chirps cannot be silenced"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: chirp-fault
+    label: "Chirp every 30 seconds + “Error”"
+    value: "Fault. The voice says “Error, see trouble shooting guide” every 30 seconds for 5 minutes. Kidde says to clean the alarm and press the button once to try a reset; after a press the red LED blinks out an error number you can give Kidde support"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: chirp-eol
+    label: "Double chirp every 30 seconds"
+    value: "End of unit life. The voice says “Replace alarm” for the first 5 minutes. A button press quiets these chirps for 24 hours, but only during the first 7 days; after that they cannot be silenced. The guide's trouble table shows an amber LED blinking every 5 seconds beside the trouble chirps"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: night-chirps
+    label: Chirps held until morning
+    value: "A light sensor tries to learn day and night and holds low-battery and end-of-life chirps until daytime. If the alarm sits somewhere always dark or always lit, it cannot learn the cycle and chirps at night too"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: alarm-memory
+    label: Red and amber taking turns
+    value: "Alarm memory: the unit sensed smoke or CO in the last hour. The red and amber LEDs alternate for 1 second every 10 seconds. Pressing the button on the alarm that sounded makes it say which one it detected and clears the memory"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: hush
+    label: "Sources differ: how long Hush lasts"
+    value: "The user guide says pressing the button on the alarm that started it silences a nuisance smoke alarm for 8–10 minutes; the data sheet says up to 10 minutes. Both say dense smoke overrides Hush. For CO, a button press only restarts the check: if it alarms again within 6 minutes, Kidde says to get to fresh air and call 911"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: test-often
+    label: "Sources differ: how often to test"
+    value: "Kidde's user guide says to press the test button once a week. USFA says to test smoke alarms every month. Weekly meets both"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-14"
+  - id: sync
+    label: Strobes flashing together
+    value: "In an alarm its strobe lines up with other P4010ACLEDS-2 and P4010ACLEDSCO-2 units on the same wire (the user guide says \"P4010ACLEDxx\" strobes), which can take up to 20 seconds. They do not sync during a test"
+    source_url: https://brand.kidde.com/m/32dd66f0b17f715f/original/PDS_P4010ACLEDSCO-2.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 Product Data Sheet (P/N KL-P4010ACLEDSCO-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-14"
+  - id: interconnect-limits
+    label: Interconnect limits
+    value: "Up to 24 Kidde devices on one wired interconnect, with no more than 18 alarms that start an alarm and of those no more than 12 smoke alarms; up to 6 strobes or relay modules can be added on top. All units on one circuit, at most 1000 ft of interconnect wire, no more than 10 ohms"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: interconnect-models
+    label: Which models it links with
+    value: "The user guide lists older Kidde and Firex models that share its standard interconnect wire, including the i12040, i12060, i4618AC, KN-COSM-IBA, i12010S, i12010SCO, P4010ACS, P4010ACSCO, P4010ACLEDS-2, SLED177i and the SM120X / CO120X relay modules. It lists no current DETECT or StarStrobe models"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: interconnect-list
+    label: On Kidde's current interconnect list?
+    value: "Yes. Kidde's hardwired interconnectivity guide lists the P4010ACLEDSCO-2, marked as no longer in production, among AC models that link with other Kidde AC models over the standard wire"
+    source_url: https://brand.kidde.com/m/391fc30795fc1583/original/CompatGuide_Zinnia_Hardwired.pdf
+    source_title: "Kidde — Hardwired Interconnectivity Guide (CompatGuide_Zinnia_Hardwired, PDF)"
+    checked: "2026-12-14"
+  - id: circuit
+    label: Circuit rules
+    value: "120 V single-phase from a circuit that is not switched and not on a ground-fault interrupter, installed by a qualified electrician to code. The guide warns that square-wave or modified-sine inverters, as used in some off-grid solar or wind homes, can damage the alarm"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: specs
+    label: "Sources differ: loudness"
+    value: "The data sheet rates the horn at 85 dB at 10 ft; the user guide says 85+ dB at 10 ft (3.0–3.5 kHz). Both give 40–100 °F and 10–95% humidity, non-condensing. The data sheet lists 5.9 in across, 1.91 in deep and 0.6 lb, and separately says 2.3 in high once mounted"
+    source_url: https://brand.kidde.com/m/32dd66f0b17f715f/original/PDS_P4010ACLEDSCO-2.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 Product Data Sheet (P/N KL-P4010ACLEDSCO-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-14"
+  - id: listings
+    label: Listings and how it was sold
+    value: "The data sheet lists UL 217, UL 2034, UL 1971, NFPA 72, NFPA 101, California State Fire Marshal, FHA, HUD and ADA, with a 10-year limited warranty. It was not sold singly: order no. 21028057 is a pack of 3"
+    source_url: https://brand.kidde.com/m/32dd66f0b17f715f/original/PDS_P4010ACLEDSCO-2.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 Product Data Sheet (P/N KL-P4010ACLEDSCO-2 sheet, rev. 06-2018, PDF)"
+    checked: "2026-12-14"
+  - id: date-code
+    label: Where the date is
+    value: "The user guide says the date code is on the back of the alarm, and a label on the side has spaces to write the install date and a replace-by date. Kidde does not explain how to read the date code"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: life
+    label: "Sources differ: when the 10 years start"
+    value: "The same user guide says to replace the alarm 10 years from the date code on the back, and also that it goes into end-of-life mode 10 years after it was installed (first powered up). Kidde's replacement guide says combination alarms last 7–10 years depending on model; this model's guide says 10. The guide gives no separate CO sensor life"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+  - id: combo-life-kidde
+    label: Kidde's general rule
+    value: "Kidde's replacement guide says smoke and heat alarms should be replaced every 10 years and CO and combination alarms every 7–10 years, depending on the model"
+    source_url: https://www.kidde.com/support/smoke-alarms/alarm-replacement-guide
+    source_title: "Kidde — Alarm Replacement Guide"
+    checked: "2026-12-14"
+  - id: battery-conflict
+    label: "Sources differ: the backup battery"
+    value: "USFA says hardwired alarms usually have a backup battery to replace once a year. This model's backup is sealed and Kidde says no battery replacement is needed for its life, so the yearly advice does not apply"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-14"
+  - id: disposal
+    label: Taking it down for good
+    value: "Before throwing it away, Kidde says to twist it off, unplug the harness, break the tab on the back and turn the red arrow to the discharge position with a screwdriver. That drains the battery, stops the chirps and cannot be undone"
+    source_url: https://brand.kidde.com/m/51cb5a3a3dcf3b66/original/User_Guide_Kidde_P4010ACLEDSCO-2_US_Combo_Strobe.pdf
+    source_title: "Kidde — P4010ACLEDSCO-2 User Guide (P/N 2562-7201-00 Rev A, PDF)"
+    checked: "2026-12-14"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "None. The P4010ACLEDSCO-2 page shows the discontinued notice but did not name a replacement when we checked, even though Kidde's Alarm Replacement Guide says the product page is where a discontinued model's replacement is shown"
+    source_url: https://www.kidde.com/support/smoke-alarms/alarm-replacement-guide
+    source_title: "Kidde — Alarm Replacement Guide"
+    checked: "2026-12-14"
+  - id: current-strobe-combo
+    label: Kidde's current strobe smoke + CO alarm
+    value: "The 50CUA10-S: hardwired, photoelectric smoke plus electrochemical CO, a 177 candela ADA-compliant strobe and a sealed 10-year backup. Kidde does not call it the P4010ACLEDSCO-2's replacement. Its page says its strobe will not flash unless AC power is connected"
+    source_url: https://www.kidde.com/products/combo-alarms/star-strobe-combo-50cua10-s
+    source_title: "Kidde — Strobe Smoke + Carbon Monoxide Alarm 50CUA10-S (product page)"
+    checked: "2026-12-14"
+  - id: co-flash-differs
+    label: "Sources differ: the CO flash"
+    value: "The P4010ACLEDSCO-2 strobe flashes 4 times every 5 seconds for CO. Kidde's 50CUA10-S data sheet says its strobe flashes once every second for CO, the same rate it uses for fire. Someone who relies on the light alone should know the two do not signal CO the same way"
+    source_url: https://brand.kidde.com/asset/037b4663-a6a6-4355-9582-332ab8e77f65/PDS_50CUA10-S.pdf
+    source_title: "Kidde — 50CUA10-S Strobe Smoke + Carbon Monoxide Alarm Product Data Sheet (PDF)"
+    checked: "2026-12-14"
+  - id: mixing
+    label: Mixing it with a 50CUA10-S
+    value: "Kidde's StarStrobe guide (50SA10-S, 50CUA10-S) lists the P4010ACLEDSCO-2 among models that pass both smoke and CO alarms on its interconnect wire. But it names only the 50SA10-S, 50CUA10-S, SMAC10LEDFEX and CUAC10LEDFEX as strobes it flashes in step with, and the P4010ACLEDSCO-2 papers name only P4010ACLED strobes. Neither says an old and a new strobe will sync"
+    source_url: https://brand.kidde.com/asset/a3095477-345d-461d-8363-1e72b4567067/UG_Starstrobe_AC_US_En.pdf
+    source_title: "Kidde — StarStrobe Smoke and Smoke/CO Alarms with LED Strobe User Guide (P/N G-000048-00 EN Rev. A, PDF)"
+    checked: "2026-12-14"
+  - id: adapter
+    label: "Sources differ: the old plug"
+    value: "Kidde's 20-9003 adapter guide lists the P4010ACLEDSCO-2 among legacy Kidde harnesses a new Kidde alarm can plug into through the adapter. The StarStrobe guide instead says to use the quick-connect harness shipped with the new strobe alarm, not one already wired in place, to meet FCC rules. If you fit a 50CUA10-S, follow its own guide"
+    source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+    source_title: "Kidde — 20-9003 Wiring Adapter User Guide (©2026, PDF)"
+    checked: "2026-12-14"
+  - id: strobe-why
+    label: Why a strobe at all
+    value: "USFA notes there are alarms for people with hearing loss that use flashing strobe lights and/or vibration to alert people who cannot hear a standard alarm"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-14"
+  - id: trusense-notice
+    label: Kidde's TruSense recall notice
+    value: "Kidde's TruSense recall notice covers the TruSense 2040, 2050, 2060 and 2070 lines bought May 2019 through September 2020, identified by a TRUSENSE logo and/or \"Amber = Fault\" text on the alarm. It does not list the P4010ACLEDSCO-2, and the P4010ACLEDSCO-2 pages do not mention TruSense. Check your own alarm's face for those markings"
+    source_url: https://www.kidde.com/product-safety-notices-trusense
+    source_title: "Kidde — TruSense Safety Recall Notice"
+    checked: "2026-12-14"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check (HTTP 403), and we read no CPSC notice naming the P4010ACLEDSCO-2, so this page states no recall status for it"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-14"
+related: [kidde-p4010acleds-2, kidde-50sa10-s, kidde-sled177i, kidde-20-9003, kidde-p4010acsco, kidde-30cua10]
