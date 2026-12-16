@@ -1,0 +1,289 @@
+# Sources (all opened 2026-12-15, evening run): Kidde 900-CUAR-V product page
+# (marked "This product has been Discontinued", recommends the 30CUAR-V), Kidde
+# PDS_900-CUAR-V data sheet (©2022), Kidde 900-CUAR-V user guide (UG_900-CUAR-V,
+# P/N 900-7204-00 Rev. A, ©2023), Kidde 30CUAR-V product page, Kidde DETECT AC
+# user guide (UG_DETECT_5in_AC_EN, P/N G-000054-01 EN Rev. A), Kidde hardwired
+# interconnectivity guide (CompatGuide_Zinnia_Hardwired, ©2026), Kidde 20-9003
+# adapter guide (Product_UG_20-9003, ©2026), Kidde Alarm Replacement Guide,
+# Kidde TruSense Safety Recall Notice, NFPA's smoke-alarm and carbon monoxide
+# pages (text read from the page data), USFA's smoke-alarms page. CPSC returned
+# HTTP 403, so it is linked only as the place to check.
+# Not stated by Kidde: how to read the date code, what "self-testing" checks
+# exactly, a separate CO sensor life, which older model the 900-CUAR-V
+# replaced, whether a 30CUAR-V plugs into its harness, and whether the 20-9003
+# adapter is needed or approved for it.
+slug: kidde-900-cuar-v
+brand: Kidde
+model: 900-CUAR-V
+aliases: []
+kind: Hardwired smoke + CO combo alarm (self-testing, voice, AA battery backup)
+title: "Kidde 900-CUAR-V talking smoke + CO alarm: voice messages, amber codes, batteries and the 30CUAR-V swap"
+description: "Kidde 900-CUAR-V hardwired self-testing voice smoke + CO alarm: discontinued, 30CUAR-V named as replacement, spoken alerts, amber codes, AA batteries, expiry."
+published: "2026-12-15"
+summary: >-
+  The 900-CUAR-V is the talking version of Kidde's discontinued 900-CUAR: a
+  120 V combination alarm with a photoelectric smoke sensor, an
+  electrochemical CO sensor, two replaceable AA backup batteries and what
+  Kidde calls self-testing parts. Besides beeping it says "Fire!" or
+  "Warning! Carbon Monoxide". Kidde's product page now points to the DETECT
+  30CUAR-V as the replacement, and the 30CUAR-V's guide lists the 900-CUAR-V
+  as an alarm it can share an interconnect wire with. Kidde still asks for a
+  weekly button test. A CO fault and the end-of-life warning both blink the
+  amber light twice a minute; three chirps versus two tells them apart. Where
+  Kidde's own documents, or Kidde and NFPA or USFA, disagree, both answers are
+  shown.
+facts:
+  - id: what-it-is
+    label: What it is
+    value: "A 120 V hardwired smoke and carbon monoxide alarm with spoken warnings and two AA backup batteries, which can be wired to other select Kidde alarms. Kidde's product page shows the notice \"This product has been Discontinued\""
+    source_url: https://www.kidde.com/products/combo-alarms/self-testing-hardwired-smoke-carbon-monoxide-voice-alarm
+    source_title: "Kidde — Hardwired Smoke & Carbon Monoxide Voice Alarm 900-CUAR-V (product page)"
+    checked: "2026-12-15"
+  - id: sensors
+    label: Sensors
+    value: "Photoelectric for smoke and an electrochemical cell for CO. The data sheet says the unit should meet UL 217 and UL 2034, and gives a nominal smoke sensitivity of 1.74 ± 0.78 %/ft obscuration"
+    source_url: https://brand.kidde.com/m/593fc532113cc04f/original/PDS_900-CUAR-V.pdf
+    source_title: "Kidde — Hardwired Smoke & Carbon Monoxide Voice Alarm 900-CUAR-V Product Data Sheet (©2022, PDF)"
+    checked: "2026-12-15"
+  - id: power
+    label: Power
+    value: "120 V AC, 60 Hz, 42 mA at most per alarm, through a plug-in quick connector with pigtail wires, plus two replaceable AA backup batteries. The guide's cover says AC power is required"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: voice
+    label: What it says
+    value: "\"Fire!\" with the smoke pattern, \"Warning! Carbon Monoxide\" with the CO pattern, and \"Low Battery\" with the low-battery chirp. After a button press it can also say \"Caution, carbon monoxide previously detected\" (CO memory only; smoke memory has no voice), \"Hush mode activated\" or \"Hush mode cancelled\", and \"Push test button\" when the batteries are first activated. The guide's fault rows list no spoken message"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: self-testing
+    label: "What self-testing means here"
+    value: "Kidde says internal parts keep checking that the alarm works as expected and raise a fault signal if it does not. It does not list what exactly is checked. The product page, data sheet and guide all say self-testing does not replace pressing the test button once a week"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: fire-pattern
+    label: What it does in a fire alarm
+    value: "Three long beeps with the voice \"Fire!\", a pause of about 1.5 seconds, then again. The red light blinks with the beeps only on the alarm that sensed the smoke. If smoke and CO are both present, the smoke alarm takes priority"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: co-pattern
+    label: What it does in a CO alarm
+    value: "Four quick beeps with the voice \"Warning! Carbon Monoxide\", repeating every 5 seconds, with the red light blinking on the alarm that sensed the CO. On battery power only, after 4 minutes in CO alarm the pattern comes just once every 60 seconds"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: co-reset
+    label: Pressing the button during a CO alarm
+    value: "It stops the CO pattern while the alarm re-checks. The guide says another alarm within six minutes means high CO; the data sheet ties that to 70 ppm or more. Kidde's steps are to call 911, get everyone to fresh air, and call a qualified appliance technician if it alarms again within 24 hours"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: co-response-times
+    label: How fast it reacts to CO
+    value: "The guide lists the windows it must alarm in: 60 to 240 minutes at 70 ppm, 10 to 50 minutes at 150 ppm, and 4 to 15 minutes at 400 ppm. The data sheet says it will not alarm below 30 ppm and suggests people with medical problems may want a device that signals below 30 ppm"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: lights
+    label: Green, red and amber lights
+    value: "Green is steady on AC power and blinks about once a minute on batteries only. Red blinks with the alarm pattern, every 2 seconds during Hush, and once (smoke) or twice (CO) every 15 seconds as an alarm memory. Amber means low battery or a fault"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: alarm-memory
+    label: Alarm memory
+    value: "The memory blink lasts 24 hours and a button press clears it. The guide says it also starts if the alarm has detected 100 ppm of CO or more; the data sheet mentions only smoke or CO detected in the last 24 hours"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: false-low-battery
+    label: Chirping right after install
+    value: "If AC power goes on before the battery pull tab is removed, it chirps and blinks amber every 60 seconds as a false low battery. Pulling the tab activates the batteries, confirmed by a beep and the voice \"Push test button\". If neither happens, take the batteries out and put them back"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: low-battery
+    label: Low battery
+    value: "A chirp, an amber blink and the voice \"Low Battery\" every 60 seconds; after the first hour the voice comes only every 15 minutes. A button press silences it for 24 hours, but 7 days after it starts it can no longer be silenced. Kidde says to replace the batteries within those 7 days. The data sheet describes only the chirp and amber blink"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: batteries
+    label: Which AA batteries
+    value: "Energizer E91, Gold Peak 15A or Golden Power GLR6A. No lithium batteries, and no mixing of old and new or of alkaline, standard and rechargeable cells. To reach the batteries, unplug the wiring harness by pressing its release tab; the cover is sealed and does not come off"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: end-of-life
+    label: End-of-life warning
+    value: "Ten years after installation it chirps twice and blinks amber twice every 60 seconds. A button press silences it for 24 hours (it says \"Hush mode activated\" during the first 7 days); after 7 days it can no longer be silenced. Kidde says to replace the alarm as soon as possible. The guide lists no spoken \"replace alarm\" message"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: faults
+    label: Three chirps a minute (faults)
+    value: "Three chirps every 60 seconds means a fault, and the amber blinks say which: one is the smoke (photo) sensor, two the CO sensor, three memory, four a stuck button. Kidde says to press the button once to try a reset, clean it for a smoke-sensor fault, and replace it if the fault stays. A constant tone with no light is a processor failure: replace it"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: co-fault-vs-eol
+    label: CO fault or end of life?
+    value: "Both blink amber twice every 60 seconds. Count the chirps: three is a CO sensor fault, two is end of life. If a CO fault does not clear after one button press, the guide says to replace the unit, so both end the same way"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: hush
+    label: Hush for cooking smoke
+    value: "Press the button on the alarm that started it to quiet a nuisance smoke alarm for 8 to 10 minutes; interconnected alarms go quiet too, and it says \"Hush mode activated\". Dense smoke overrides Hush. During a CO alarm the button is a reset, not Hush"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: cleaning
+    label: Cleaning
+    value: "At least once a year: compressed air or a vacuum through the openings around the edge, and a cloth dampened with water only on the outside. No detergents, solvents, aerosols, hair dryer or paint, and do not take it apart. A fault may clear after cleaning and a button press; if not, Kidde says to replace it"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: date-code
+    label: Date code
+    value: "On the back of the alarm. The guide also has you write an install date and a \"replace by\" date on a label on the side. It does not explain how to read the date code itself"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: age-conflict-guide
+    label: "Sources differ: 10 years from when?"
+    value: "The same guide gives two starting points. Its opening page says NFPA and Kidde recommend replacing it ten years from the date code on the back; its introduction says the end-of-life warning comes ten years after installation, with the replace-by date counted from first power-up. The data sheet says it warns after 10 years of operation. If the alarm sat unused before it went up, the date code gives the earlier date"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: age-conflict-nfpa
+    label: "NFPA: 10 years from manufacture"
+    value: "NFPA says all smoke alarms must be replaced 10 years after their manufacturing date, which fits the guide's date-code rule rather than its install-date countdown. For CO alarms NFPA says to follow the maker's instructions"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms
+    source_title: "NFPA — Smoke alarms"
+    checked: "2026-12-15"
+  - id: age-conflict-kidde
+    label: "Kidde's general rule for combo alarms"
+    value: "Kidde's Alarm Replacement Guide says CO and combination alarms should be replaced every 7 to 10 years depending on the model. The 900-CUAR-V guide gives 10 years for this model"
+    source_url: https://www.kidde.com/support/smoke-alarms/alarm-replacement-guide
+    source_title: "Kidde — Alarm Replacement Guide"
+    checked: "2026-12-15"
+  - id: test-kidde
+    label: How often to test (Kidde)
+    value: "Once a week: press and release the button. It beeps once, then runs the smoke pattern with \"Fire!\" and the CO pattern with \"Warning, Carbon Monoxide\"; interconnected alarms sound too. If the alarm or voice is silent, erratic or quiet, Kidde says to replace the unit. Stand about 2.5 feet away, never test with a flame, and go easy with canned smoke"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: test-nfpa
+    label: "Sources differ: weekly or monthly?"
+    value: "NFPA says to test CO alarms, like smoke alarms, at least once a month. Kidde asks for a weekly test on this model. Weekly meets both"
+    source_url: https://www.nfpa.org/education-and-research/home-fire-safety/carbon-monoxide
+    source_title: "NFPA — Carbon monoxide"
+    checked: "2026-12-15"
+  - id: horn
+    label: Horn loudness
+    value: "The data sheet says 85 dB at 10 feet; the user guide says 85+ dB at 10 feet, pulsing at 3.0 to 3.5 kHz"
+    source_url: https://brand.kidde.com/m/593fc532113cc04f/original/PDS_900-CUAR-V.pdf
+    source_title: "Kidde — Hardwired Smoke & Carbon Monoxide Voice Alarm 900-CUAR-V Product Data Sheet (©2022, PDF)"
+    checked: "2026-12-15"
+  - id: not-for-deaf
+    label: Deaf or hard of hearing
+    value: "The guide says this alarm is not meant to alert people who are hearing impaired. The voice is spoken through the same unit; there is no strobe"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: interconnect-limit
+    label: Interconnect limits
+    value: "Up to 24 Kidde devices, within NFPA's limit of 18 alarms in total, of which 12 can be smoke alarms, plus up to 6 remote signals or relay modules. At most 1000 feet of wire from first to last alarm, interconnect wire resistance of 10 ohms or less, and every alarm on one non-switched circuit"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: interconnect-models
+    label: Alarms its guide says it can interconnect with
+    value: "Older Kidde and Firex hardwired models, including the i12040, i12060, i4618AC, KN-COSM-IBA, i12010S and i12010SCO, the P4010ACSCO and P4010ACS families, SLED177i, HD135F, the SM120X and CO120X relays, and the 900-CUAR. The list does not include any DETECT model such as the 20SAR or 30CUAR-V. The data sheet says it is not designed to connect to other makers' alarms unless stated"
+    source_url: https://brand.kidde.com/m/796dc8ac0243fcb5/original/UG_900-CUAR-V.pdf
+    source_title: "Kidde — 900-CUAR-V Combination Photoelectric Smoke & CO Alarm with Hardwire Interconnect & Voice User Guide (P/N 900-7204-00 Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: interconnect-conflict
+    label: "Sources differ: does it work with DETECT alarms?"
+    value: "The newer DETECT AC guide lists the 900-CUAR-V among models that pass both smoke and CO alarms over the wire, alongside the 30CUAR-V, 30CUAR and 20SAR. The 900-CUAR-V's own guide leaves the DETECT models off its list, and Kidde does not explain the gap"
+    source_url: https://brand.kidde.com/m/61163acef513f163/original/UG_DETECT_5in_AC_EN.pdf
+    source_title: "Kidde — DETECT AC Smoke and Smoke/CO Alarms User Guide (P/N G-000054-01 EN Rev. A, PDF)"
+    checked: "2026-12-15"
+  - id: compat-guide
+    label: Kidde's interconnectivity guide
+    value: "Lists the 900-CUAR-V (and 900-CUAR) as hardwired models that send both smoke and CO alarms to other Kidde AC alarms, with an asterisk meaning no longer in production. It says models differ in interconnect options and points to each user guide"
+    source_url: https://brand.kidde.com/m/391fc30795fc1583/original/CompatGuide_Zinnia_Hardwired.pdf
+    source_title: "Kidde — Hardwired Interconnectivity Guide (CompatGuide_Zinnia_Hardwired, ©2026, PDF)"
+    checked: "2026-12-15"
+  - id: placement
+    label: Where Kidde says to put it
+    value: "The data sheet says smoke alarms belong on every level and in sleeping areas, and a CO alarm on each level, ideally on any level with fuel-burning appliances and outside sleeping areas. The guide says it is not for RVs or boats, must not be recessed, and must not run on a square-wave or modified-sine-wave inverter"
+    source_url: https://brand.kidde.com/m/593fc532113cc04f/original/PDS_900-CUAR-V.pdf
+    source_title: "Kidde — Hardwired Smoke & Carbon Monoxide Voice Alarm 900-CUAR-V Product Data Sheet (©2022, PDF)"
+    checked: "2026-12-15"
+  - id: mounting
+    label: Mounting and size
+    value: "Fits a single-gang box up to a 4-inch octagon junction box, on a wall or ceiling surface; the bracket takes it in 4 positions, 90 degrees apart. The data sheet gives 5.60 inches across by 1.93 inches deep and 0.55 lb, with an operating range of 40 to 100 °F and 10 to 95% humidity"
+    source_url: https://brand.kidde.com/m/593fc532113cc04f/original/PDS_900-CUAR-V.pdf
+    source_title: "Kidde — Hardwired Smoke & Carbon Monoxide Voice Alarm 900-CUAR-V Product Data Sheet (©2022, PDF)"
+    checked: "2026-12-15"
+  - id: warranty
+    label: Warranty
+    value: "10-year limited warranty, batteries excluded. The guide says opening the unit voids it"
+    source_url: https://brand.kidde.com/m/593fc532113cc04f/original/PDS_900-CUAR-V.pdf
+    source_title: "Kidde — Hardwired Smoke & Carbon Monoxide Voice Alarm 900-CUAR-V Product Data Sheet (©2022, PDF)"
+    checked: "2026-12-15"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The 30CUAR-V. The 900-CUAR-V product page is marked Discontinued and its replacement section recommends Kidde's 30CUAR-V, a hardwired smoke + CO combo alarm with AA backup batteries and voice alerts"
+    source_url: https://www.kidde.com/products/combo-alarms/self-testing-hardwired-smoke-carbon-monoxide-voice-alarm
+    source_title: "Kidde — Hardwired Smoke & Carbon Monoxide Voice Alarm 900-CUAR-V (product page)"
+    checked: "2026-12-15"
+  - id: replacement-page
+    label: The 30CUAR-V today
+    value: "Kidde's 30CUAR-V page shows it as a DETECT combo alarm, hardwired with 2 replaceable AA batteries and voice alerts. It does not say it replaces the 900-CUAR-V; that link is made only on the 900-CUAR-V page"
+    source_url: https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-aa-backup-battery-and-voice-alerts
+    source_title: "Kidde — Combo Smoke + CO Alarm, Hardwired with AA Backup Battery and Voice Alerts 30CUAR-V (product page)"
+    checked: "2026-12-15"
+  - id: battery-schedule-conflict
+    label: "Sources differ: how often to change the AA batteries"
+    value: "The 900-CUAR-V guide suggests at least once a year (for example when the clocks change), and USFA says hardwired alarms' backup batteries need replacing once a year. Kidde's 30CUAR-V page says every 6 months or at the low-battery chirp. If you swap to a 30CUAR-V, its own schedule is the shorter one"
+    source_url: https://www.kidde.com/products/combo-alarms/hardwired-combo-alarm-with-aa-backup-battery-and-voice-alerts
+    source_title: "Kidde — Combo Smoke + CO Alarm, Hardwired with AA Backup Battery and Voice Alerts 30CUAR-V (product page)"
+    checked: "2026-12-15"
+  - id: usfa-battery
+    label: USFA on hardwired backup batteries
+    value: "USFA says hardwired alarms usually have a backup battery to replace once a year, and that the whole smoke alarm should be replaced every 10 years"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-15"
+  - id: adapter
+    label: Is an adapter needed?
+    value: "Not stated. The 900-CUAR-V uses a plug-in quick connector, and Kidde's 20-9003 adapter guide lists the legacy Kidde models whose old harness it fits; the 900-CUAR-V is not on that list. Kidde does not say whether a 30CUAR-V plugs straight into a 900-CUAR-V harness, so compare the plug or ask Kidde (1-800-880-6788)"
+    source_url: https://brand.kidde.com/m/275e008037c43807/original/Product_UG_20-9003.pdf
+    source_title: "Kidde — 20-9003 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-15"
+  - id: electrician
+    label: Who should do the swap
+    value: "NFPA and USFA both say only qualified electricians should install hardwired smoke alarms, and Kidde's guide says the connections should be made by a qualified electrician. This page reads Kidde's documents; it is not wiring advice"
+    source_url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/
+    source_title: "USFA — Smoke alarms"
+    checked: "2026-12-15"
+  - id: trusense-notice
+    label: Kidde's TruSense recall notice
+    value: "Kidde's TruSense recall notice covers the TruSense 2040, 2050, 2060 and 2070 lines bought May 2019 through September 2020, marked with a TRUSENSE logo and/or \"Amber = Fault\" text. It does not list the 900-CUAR-V"
+    source_url: https://www.kidde.com/product-safety-notices-trusense
+    source_title: "Kidde — TruSense Safety Recall Notice"
+    checked: "2026-12-15"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site returned HTTP 403 during this check and we read no CPSC notice for the 900-CUAR-V, so this page states no recall status"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-15"
+related: [kidde-30cuar-v, kidde-900-cuar, kidde-30cuar, kidde-30cua10-v, kidde-kn-cosm-iba, kidde-20-9003]
