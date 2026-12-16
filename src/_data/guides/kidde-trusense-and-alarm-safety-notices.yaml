@@ -1,0 +1,280 @@
+# Sources (all opened 2026-12-16): Kidde "Product Safety Notices" page, Kidde
+# "TruSense Safety Recall Notice" page, Kidde "Announcement on Strobe Products"
+# page, Kidde Technical Bulletin No. 101-0725 (PDF, published July 15, 2025),
+# Kidde P4010ACLEDSCO-2 product page (marked Discontinued) and data sheet
+# (rev. 06-2018), CPSC recall notices 21-130 (TruSense), 18-128 (PI2010/PI9010),
+# 17-031 (KN-COSM-IB), 14-275 (i12010S/i12010SCO/KN-COSM-IBA), CPSC's Nov. 18,
+# 2015 Home Depot warning, and the CPSC Recalls page. CPSC loaded this run with a
+# plain request (earlier runs got 403). Kidde's PI2010 entry and TruSense
+# step-by-step guide link to rsvpcomm.com recall sites; those are not maker,
+# NFPA, USFA or CPSC hosts, so they are not cited. Fire-extinguisher entries on
+# Kidde's notices page are out of scope. No Amazon links: the notices name no
+# replacement model.
+slug: kidde-trusense-and-alarm-safety-notices
+title: "Is my Kidde smoke or CO alarm recalled? What Kidde's TruSense and other alarm safety notices cover"
+short_title: "Kidde alarm safety notices"
+description: "Every smoke and CO alarm entry on Kidde's safety-notices page, checked against the CPSC recall notices: TruSense, PI2010, KN-COSM-IB, i12010S, strobes, interconnect."
+published: "2026-12-16"
+intro: >-
+  Kidde keeps one page of product safety notices. Most of the alarm entries
+  on it are recalls announced with the U.S. Consumer Product Safety
+  Commission (CPSC), but two are not recalls at all: a strobe standards
+  change and a bulletin about how mixed alarms interconnect. This page goes
+  through each smoke and carbon monoxide (CO) alarm entry, says which model
+  numbers and dates it names, and shows where Kidde's wording and the CPSC
+  notice differ. Every line comes from a Kidde or CPSC page opened on the
+  date shown. Match the model number and date on the back of your own alarm
+  before acting on any of it.
+related_guides:
+  - smoke-alarm-date-and-expiry
+  - strobe-smoke-alarms-deaf-hard-of-hearing
+  - mix-brands-interconnected-alarms
+  - combo-smoke-co-vs-separate-co-alarm
+sections:
+  - heading: "The short answer"
+    body: >-
+      A Kidde alarm is only part of a notice if its model number, and in most
+      cases its date, falls inside what that notice lists.
+    facts:
+      - id: notices-list
+        value: "Kidde's Product Safety Notices page listed seven smoke or CO alarm entries when we checked: a July 15, 2025 interconnect clarification, a May 12, 2022 strobe notice (P4010ACLEDS-2, P4010ACLEDSCO-2, SLED177i), the May 6, 2021 TruSense recall (2040, 2050, 2060 and 2070 lines), March 21, 2018 (PI2010 and PI9010), November 10, 2016 (KN-COSM-IB), November 17, 2015 (i12010SCO and KN-COSM-IBA) and September 11, 2014 (i12010S, i12010SCO and KN-COSM-IBA). The rest of the list is fire extinguishers."
+        source_url: https://www.kidde.com/product-safety-notices
+        source_title: "Kidde — Product Safety Notices"
+        checked: "2026-12-16"
+      - id: trusense-newest
+        value: "The most recent alarm recall on that page is TruSense. Kidde says it covers alarms bought from May 2019 through September 2020 that carry a TRUSENSE logo and/or the words \"Amber = Fault\"."
+        source_url: https://www.kidde.com/product-safety-notices-trusense
+        source_title: "Kidde — TruSense Safety Recall Notice"
+        checked: "2026-12-16"
+      - id: label-on-back
+        value: "In each of the four Kidde alarm recall notices we read on CPSC's site, the model number (and, where the recall depends on it, the manufacture date or date code) is printed on the back of the alarm, so you have to take the alarm down to check."
+        source_url: https://www.cpsc.gov/Recalls/2018/Kidde-Recalls-Dual-Sensor-Smoke-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire
+        source_title: "CPSC — Kidde Recalls Dual Sensor Smoke Alarms (PI2010, PI9010), recall 18-128"
+        checked: "2026-12-16"
+      - id: no-resale
+        value: "CPSC's recall pages state that federal law bars anyone from selling a product covered by a CPSC-ordered recall or by a voluntary recall done in consultation with CPSC. Do not sell an alarm that matches one of these recalls."
+        source_url: https://www.cpsc.gov/Recalls/2021/Kidde-Recalls-TruSense-Smoke-and-Combination-Smoke-Carbon-Monoxide-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire
+        source_title: "CPSC — Kidde Recalls TruSense Smoke and Combination Smoke/CO Alarms, recall 21-130"
+        checked: "2026-12-16"
+  - heading: "Notice by notice"
+    body: >-
+      Newest recall first, then the two notices that are not recalls. Each
+      card uses Kidde's page and, where one exists, the CPSC notice Kidde
+      links to.
+    rows:
+      - brand: TruSense 2040, 2050, 2060 and 2070 (recall, May 6, 2021)
+        facts:
+          - id: ts-problem
+            label: The problem
+            value: "Kidde says the alarms may be slow to sense smoke or may not sense it at all. CPSC words the hazard as the alarm failing to warn people of a fire"
+            source_url: https://www.kidde.com/product-safety-notices-trusense
+            source_title: "Kidde — TruSense Safety Recall Notice"
+            checked: "2026-12-16"
+          - id: ts-models
+            label: Models
+            value: "CPSC lists seven: 2040-DSR, 2050-DS10, 2060-ASR, 2070-VDSR and 2070-VASR (smoke only), and 2070-VDSCR and 2070-VASCR (combination smoke/CO). Only alarms with the TruSense logo or \"AMBER=FAULT\" printed on the front are included"
+            source_url: https://www.cpsc.gov/Recalls/2021/Kidde-Recalls-TruSense-Smoke-and-Combination-Smoke-Carbon-Monoxide-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire
+            source_title: "CPSC — Kidde Recalls TruSense Smoke and Combination Smoke/CO Alarms, recall 21-130"
+            checked: "2026-12-16"
+          - id: ts-when
+            label: When sold, how many
+            value: "Sold from May 2019 through September 2020 for $10 to $70, about 226,000 units, recall number 21-130. CPSC reported no incidents or injuries"
+            source_url: https://www.cpsc.gov/Recalls/2021/Kidde-Recalls-TruSense-Smoke-and-Combination-Smoke-Carbon-Monoxide-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire
+            source_title: "CPSC — Kidde Recalls TruSense Smoke and Combination Smoke/CO Alarms, recall 21-130"
+            checked: "2026-12-16"
+          - id: ts-remedy
+            label: What to do
+            value: "CPSC says to contact Kidde for a free replacement and to keep the recalled alarm in service until the replacement is installed. Kidde's page gives 1-844-796-9972 (weekdays 8 a.m. to 8 p.m. ET, Saturday 9 a.m. to 3 p.m. ET), the same number CPSC lists"
+            source_url: https://www.kidde.com/product-safety-notices-trusense
+            source_title: "Kidde — TruSense Safety Recall Notice"
+            checked: "2026-12-16"
+          - id: ts-replacement
+            label: Replacement model
+            value: "Not named. Kidde says only that the replacements have added features such as a built-in 10-year battery; CPSC names no replacement model either"
+            source_url: https://www.kidde.com/product-safety-notices-trusense
+            source_title: "Kidde — TruSense Safety Recall Notice"
+            checked: "2026-12-16"
+        models: []
+      - brand: Kidde PI2010 and PI9010 (recall, March 21, 2018)
+        facts:
+          - id: pi-problem
+            label: The problem
+            value: "A yellow cap left on during manufacturing can cover one of the alarm's two smoke sensors (photoelectric and ionization) and weaken its ability to sense smoke"
+            source_url: https://www.cpsc.gov/Recalls/2018/Kidde-Recalls-Dual-Sensor-Smoke-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire
+            source_title: "CPSC — Kidde Recalls Dual Sensor Smoke Alarms (PI2010, PI9010), recall 18-128"
+            checked: "2026-12-16"
+          - id: pi-models
+            label: Models and dates
+            value: "PI2010 (hardwired) and PI9010 (battery), both with date codes from 2016 Sep. 10 through 2017 Oct. 13. Sold September 2016 through January 2018, about 452,000 units in the U.S., recall number 18-128"
+            source_url: https://www.cpsc.gov/Recalls/2018/Kidde-Recalls-Dual-Sensor-Smoke-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire
+            source_title: "CPSC — Kidde Recalls Dual Sensor Smoke Alarms (PI2010, PI9010), recall 18-128"
+            checked: "2026-12-16"
+          - id: pi-remedy
+            label: What to do
+            value: "Take the alarm down and look through the opening on its side for a yellow cap, without opening the case or trying to remove the cap. If the cap is there, contact Kidde for a free replacement and only throw the old alarm away after the new one is up. If there is no cap, put it back; nothing else is needed"
+            source_url: https://www.cpsc.gov/Recalls/2018/Kidde-Recalls-Dual-Sensor-Smoke-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire
+            source_title: "CPSC — Kidde Recalls Dual Sensor Smoke Alarms (PI2010, PI9010), recall 18-128"
+            checked: "2026-12-16"
+          - id: pi-kidde
+            label: On Kidde's page
+            value: "Only a dated line naming the PI2010 (AC/hardwired) and PI9010 (DC/battery). Its link goes to a separate recall website, not to a kidde.com page, and we did not use that site as a source"
+            source_url: https://www.kidde.com/product-safety-notices
+            source_title: "Kidde — Product Safety Notices"
+            checked: "2026-12-16"
+        models: [kidde-pi2010]
+      - brand: Kidde KN-COSM-IB (recall, November 10, 2016)
+        facts:
+          - id: ib-problem
+            label: The problem
+            value: "This talking combination smoke/CO alarm can stop chirping at its 7-year end of life if its batteries are replaced, which can lead people to think it is still working"
+            source_url: https://www.cpsc.gov/Recalls/2017/Kidde-Recalls-Combination-Smoke-CO-Alarms
+            source_title: "CPSC — Kidde Recalls Combination Smoke/CO Alarms (KN-COSM-IB), recall 17-031"
+            checked: "2026-12-16"
+          - id: ib-models
+            label: Model and dates
+            value: "KN-COSM-IB (NightHawk, hardwired with a replaceable 9 V backup) made June 1, 2004 through December 31, 2010. About 3.6 million sold in the U.S. plus 1.5 million in Canada, recall number 17-031; CPSC listed eight incident reports and no injuries"
+            source_url: https://www.cpsc.gov/Recalls/2017/Kidde-Recalls-Combination-Smoke-CO-Alarms
+            source_title: "CPSC — Kidde Recalls Combination Smoke/CO Alarms (KN-COSM-IB), recall 17-031"
+            checked: "2026-12-16"
+          - id: ib-remedy
+            label: What to do
+            value: "Unlike the other alarm recalls here, CPSC says to stop using it at once and contact Kidde for a free replacement (depending on manufacture date) or a discount on a new alarm"
+            source_url: https://www.cpsc.gov/Recalls/2017/Kidde-Recalls-Combination-Smoke-CO-Alarms
+            source_title: "CPSC — Kidde Recalls Combination Smoke/CO Alarms (KN-COSM-IB), recall 17-031"
+            checked: "2026-12-16"
+          - id: ib-not-iba
+            label: Not the KN-COSM-IBA
+            value: "This notice names the KN-COSM-IB only. The KN-COSM-IBA (AA backup) is in the 2014 recall below, with a much narrower date range"
+            source_url: https://www.cpsc.gov/Recalls/2014/Kidde-Recalls-Smoke-and-Combination-SmokeCO-Alarms
+            source_title: "CPSC — Kidde Recalls Smoke and Combination Smoke/CO Alarms, recall 14-275"
+            checked: "2026-12-16"
+        models: []
+      - brand: Kidde i12010S, i12010SCO and KN-COSM-IBA (recall, September 11, 2014)
+        facts:
+          - id: i12-problem
+            label: The problem
+            value: "After a power outage the alarms might not warn of a fire or CO"
+            source_url: https://www.cpsc.gov/Recalls/2014/Kidde-Recalls-Smoke-and-Combination-SmokeCO-Alarms
+            source_title: "CPSC — Kidde Recalls Smoke and Combination Smoke/CO Alarms, recall 14-275"
+            checked: "2026-12-16"
+          - id: i12-models
+            label: Models and dates
+            value: "i12010S smoke alarm made Dec. 18, 2013 to May 13, 2014; i12010SCO combo made Dec. 30, 2013 to May 13, 2014; KN-COSM-IBA combo made Oct. 22, 2013 to May 13, 2014. All hardwired. About 1.2 million in the U.S. and 112,000 in Canada, sold January through July 2014, recall number 14-275"
+            source_url: https://www.cpsc.gov/Recalls/2014/Kidde-Recalls-Smoke-and-Combination-SmokeCO-Alarms
+            source_title: "CPSC — Kidde Recalls Smoke and Combination Smoke/CO Alarms, recall 14-275"
+            checked: "2026-12-16"
+          - id: i12-identify
+            label: How to tell
+            value: "The model and manufacture date are on a label on the back. The i12010S and i12010SCO have sealed 10-year batteries and \"Always On\" engraved on the front; the KN-COSM-IBA has a front compartment for AA backup batteries"
+            source_url: https://www.cpsc.gov/Recalls/2014/Kidde-Recalls-Smoke-and-Combination-SmokeCO-Alarms
+            source_title: "CPSC — Kidde Recalls Smoke and Combination Smoke/CO Alarms, recall 14-275"
+            checked: "2026-12-16"
+          - id: i12-remedy
+            label: What to do
+            value: "Contact Kidde for a free replacement and keep the recalled alarm working until the new one is installed. A note added to the CPSC page says Kidde's recall hotline became 800-880-6788 on March 27, 2024"
+            source_url: https://www.cpsc.gov/Recalls/2014/Kidde-Recalls-Smoke-and-Combination-SmokeCO-Alarms
+            source_title: "CPSC — Kidde Recalls Smoke and Combination Smoke/CO Alarms, recall 14-275"
+            checked: "2026-12-16"
+          - id: i12-2015
+            label: The 2015 entry
+            value: "Kidde's November 17, 2015 line (i12010SCO and KN-COSM-IBA) links to a CPSC warning dated November 18, 2015 that Home Depot kept selling 28 already-recalled products, including Kidde alarms from recall 14-275. It is a follow-up warning about that recall, not a new defect"
+            source_url: https://www.cpsc.gov/Recalls/2016/Recalled-Products-Sold-by-Home-Depot-After-Recalls-Were-Announced
+            source_title: "CPSC — Recalled Products Sold by Home Depot After Recalls Were Announced"
+            checked: "2026-12-16"
+        models: [kidde-i12010s, kidde-kn-cosm-iba]
+      - brand: Strobe products P4010ACLEDS-2, P4010ACLEDSCO-2, SLED177i (notice, May 12, 2022)
+        facts:
+          - id: strobe-what
+            label: What changed
+            value: "Kidde says units of these three made after October 22, 2021 meet only UL 1638 and no longer meet ADA, FHA, HUD or UL 1971, because UL 1971 changed the strobe pulse to 20 ms and Kidde's strobes pulse at about 50 ms. Kidde says it removed them from its lineup"
+            source_url: https://www.kidde.com/product-safety-notices-strobe
+            source_title: "Kidde — Announcement on Strobe Products"
+            checked: "2026-12-16"
+          - id: strobe-installed
+            label: Already installed?
+            value: "Kidde says units made before October 22, 2021 are not affected and still meet ADA, FHA, HUD and UL 1971, unless a local ordinance says otherwise"
+            source_url: https://www.kidde.com/product-safety-notices-strobe
+            source_title: "Kidde — Announcement on Strobe Products"
+            checked: "2026-12-16"
+          - id: strobe-who
+            label: Who it is aimed at
+            value: "Customers with pending or future orders for those three models. It mentions updated products in about six months but names none, and lists a business customer support line, 1-800-654-9677"
+            source_url: https://www.kidde.com/product-safety-notices-strobe
+            source_title: "Kidde — Announcement on Strobe Products"
+            checked: "2026-12-16"
+        models: [kidde-p4010acleds-2, kidde-p4010acledsco-2, kidde-sled177i]
+      - brand: Interconnect clarification, Technical Bulletin 101-0725 (July 15, 2025)
+        facts:
+          - id: tb-what
+            label: What it says
+            value: "A smoke-only alarm will not sound for CO even when it is wired to a combination alarm. Kidde's DETECT combination alarms pass both smoke and CO signals to compatible units, but older smoke-only models have no circuitry to receive or pass on a CO signal. Kidde says this is expected behavior, not a malfunction"
+            source_url: https://brand.kidde.com/m/7ec817ffc3c98e54/original/Technical-Bulletin_SMAC9V-UpdatesV1_101_0725.pdf
+            source_title: "Kidde — Technical Bulletin No. 101-0725, Clarification on Smoke and CO Alarm Interconnect Behavior (PDF)"
+            checked: "2026-12-16"
+          - id: tb-action
+            label: What Kidde advises
+            value: "Put a CO-capable alarm everywhere you want a CO warning, avoid mixing smoke-only and combination alarms where full CO coverage is expected, and check each user manual's list of models it can interconnect with. It adds that test signals from the test button still pass over the interconnect whatever the model"
+            source_url: https://brand.kidde.com/m/7ec817ffc3c98e54/original/Technical-Bulletin_SMAC9V-UpdatesV1_101_0725.pdf
+            source_title: "Kidde — Technical Bulletin No. 101-0725, Clarification on Smoke and CO Alarm Interconnect Behavior (PDF)"
+            checked: "2026-12-16"
+          - id: tb-models
+            label: Models named
+            value: "None by number; it speaks of DETECT-series combination units and legacy smoke-only SKUs. It is addressed to purchasing, installation and service staff and gives 1-800-880-6788 for questions"
+            source_url: https://brand.kidde.com/m/7ec817ffc3c98e54/original/Technical-Bulletin_SMAC9V-UpdatesV1_101_0725.pdf
+            source_title: "Kidde — Technical Bulletin No. 101-0725, Clarification on Smoke and CO Alarm Interconnect Behavior (PDF)"
+            checked: "2026-12-16"
+        models: []
+  - heading: "Where Kidde's notices and CPSC differ or say nothing"
+    body: >-
+      None of these gaps change whether a listed model is covered, but they
+      matter if you are going by Kidde's short wording alone.
+    facts:
+      - id: gap-2070-smoke
+        value: "Kidde's page describes TruSense as smoke and combination alarms in the \"2040, 2050, 2060 and 2070 lines\" and says seven models; its text does not spell the seven out. CPSC's list shows that two of the four 2070 models (2070-VDSR and 2070-VASR) are smoke-only, so a 2070 number alone does not mean the unit has a CO sensor."
+        source_url: https://www.cpsc.gov/Recalls/2021/Kidde-Recalls-TruSense-Smoke-and-Combination-Smoke-Carbon-Monoxide-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire
+        source_title: "CPSC — Kidde Recalls TruSense Smoke and Combination Smoke/CO Alarms, recall 21-130"
+        checked: "2026-12-16"
+      - id: gap-trusense-unstated
+        value: "Neither Kidde's TruSense page nor the CPSC notice gives an end date for the replacement offer, a date-code range, whether the alarms are hardwired or battery-powered, or which model Kidde sends as the replacement. Kidde ties coverage to the purchase window and the TRUSENSE or \"Amber = Fault\" markings."
+        source_url: https://www.kidde.com/product-safety-notices-trusense
+        source_title: "Kidde — TruSense Safety Recall Notice"
+        checked: "2026-12-16"
+      - id: gap-2015-date
+        value: "Kidde dates its Home Depot follow-up entry November 17, 2015 and names the i12010SCO and KN-COSM-IBA; the CPSC warning it links to is dated November 18, 2015, and the underlying recall 14-275 also covers the i12010S smoke alarm."
+        source_url: https://www.cpsc.gov/Recalls/2016/Recalled-Products-Sold-by-Home-Depot-After-Recalls-Were-Announced
+        source_title: "CPSC — Recalled Products Sold by Home Depot After Recalls Were Announced"
+        checked: "2026-12-16"
+      - id: gap-remedy-differs
+        value: "The recalls do not share one instruction: for TruSense and the 2014 recall CPSC says to keep the alarm up until its replacement is installed, for the PI2010/PI9010 it says to inspect for the yellow cap first, and for the KN-COSM-IB it says to stop using the alarm immediately."
+        source_url: https://www.cpsc.gov/Recalls/2017/Kidde-Recalls-Combination-Smoke-CO-Alarms
+        source_title: "CPSC — Kidde Recalls Combination Smoke/CO Alarms (KN-COSM-IB), recall 17-031"
+        checked: "2026-12-16"
+      - id: gap-strobe-label
+        value: "Kidde's notices page heads the strobe item \"Strobe Recall\", but the linked page is titled \"Announcement on Strobe Products\", is addressed to customers with orders, and says units made before October 22, 2021 are not affected. We read no CPSC recall notice for these strobe models."
+        source_url: https://www.kidde.com/product-safety-notices
+        source_title: "Kidde — Product Safety Notices"
+        checked: "2026-12-16"
+      - id: gap-strobe-datasheet
+        value: "The P4010ACLEDSCO-2 data sheet (rev. 06-2018), still linked from its discontinued product page, lists UL 1971, FHA, HUD and ADA without mentioning the October 22, 2021 cutoff in Kidde's strobe notice."
+        source_url: https://brand.kidde.com/m/32dd66f0b17f715f/original/PDS_P4010ACLEDSCO-2.pdf
+        source_title: "Kidde — P4010ACLEDSCO-2 Product Data Sheet (P/N KL-P4010ACLEDSCO-2 sheet, rev. 06-2018, PDF)"
+        checked: "2026-12-16"
+      - id: gap-older-text
+        value: "For the 2014 through 2018 alarm entries, Kidde's notices page carries only a date and model numbers; the details come from the CPSC notices it links to (or, for the PI2010, a separate recall website)."
+        source_url: https://www.kidde.com/product-safety-notices
+        source_title: "Kidde — Product Safety Notices"
+        checked: "2026-12-16"
+  - heading: "My Kidde alarm is not on any of these lists. Is it safe?"
+    facts:
+      - id: faq-not-listed
+        value: "These notices only tell you about the models and dates they list. Search CPSC's recall list for your exact model number as well; it loaded normally when we checked."
+        source_url: https://www.cpsc.gov/Recalls
+        source_title: "CPSC — Recalls & Product Safety Warnings"
+        checked: "2026-12-16"
+  - heading: "My combo alarm sounds for smoke but the older smoke alarms stay quiet for CO. Is that the 2025 bulletin?"
+    facts:
+      - id: faq-co-quiet
+        value: "Yes, that is the behavior the bulletin describes: on a mixed loop, only CO-capable alarms sound for CO. Kidde calls this expected rather than a defect and says CO warning in a spot needs a CO-capable alarm there."
+        source_url: https://brand.kidde.com/m/7ec817ffc3c98e54/original/Technical-Bulletin_SMAC9V-UpdatesV1_101_0725.pdf
+        source_title: "Kidde — Technical Bulletin No. 101-0725, Clarification on Smoke and CO Alarm Interconnect Behavior (PDF)"
+        checked: "2026-12-16"
