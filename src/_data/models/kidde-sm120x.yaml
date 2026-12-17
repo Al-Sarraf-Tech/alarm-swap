@@ -1,0 +1,156 @@
+slug: kidde-sm120x
+brand: Kidde
+model: SM120X
+aliases: []
+kind: Hardwired relay / power supply module (switches lights, bells or sirens on a smoke signal)
+title: "Kidde SM120X relay module: what it switches, which alarms trigger it, and its limits"
+description: "Kidde's SM120X closes or opens a relay when interconnected Kidde smoke alarms sound. Which alarms it works with, why CO won't trigger it, and its power limits."
+published: "2026-12-17"
+summary: >-
+  The SM120X is a 120 V Kidde relay module that sits in a junction box on a
+  hardwired interconnect line. When a connected smoke alarm sounds, it flips a
+  set of isolated contacts that can turn on hall lights, a bell or a siren, or
+  turn a device off. It reacts only to the smoke part of an alarm (Kidde points
+  to the CO120X for CO), it does nothing during a power cut, it counts as one
+  alarm on the loop, and Kidde says it is not for supervised life-safety use.
+facts:
+  - id: status
+    label: Status
+    value: "Kidde's SM120X page showed no discontinued notice when we checked, and it links the user guide (P/N 1201-7208-07 EN)"
+    source_url: https://www.kidde.com/products/safety-accessories/smoke-alarm-relay-module
+    source_title: "Kidde — Smoke Alarm Relay Module SM120X (product page)"
+    checked: "2026-12-17"
+  - id: what-it-does
+    label: What it does
+    value: "It switches extra warning devices, such as outside bells and sirens or hallway and stairwell lights, when the interconnected alarms go off. The relay contacts are isolated from the 120 V supply and come as both normally open and normally closed"
+    source_url: https://www.kidde.com/products/safety-accessories/smoke-alarm-relay-module
+    source_title: "Kidde — Smoke Alarm Relay Module SM120X (product page)"
+    checked: "2026-12-17"
+  - id: smoke-only
+    label: What triggers it
+    value: "Only a smoke signal on the interconnect wire. Kidde's guide says that even on a smoke + CO combination alarm, only the smoke side activates the SM120X; for a CO-triggered relay it names the CO120X module"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: co120x
+    label: The CO version
+    value: "Kidde sells a separate CO120X Carbon Monoxide Relay Module, which its page says activates only on a CO signal from an interconnected CO alarm"
+    source_url: https://www.kidde.com/products/safety-accessories/carbon-monoxide-relay-module
+    source_title: "Kidde — Carbon Monoxide Relay Module CO120X (product page)"
+    checked: "2026-12-17"
+  - id: power-supply-side
+    label: "Second job: powering add-on devices"
+    value: "The module also has a 9 V DC output (5 mA max, current limited) that the guide uses to tie spot-type heat detectors (rate-of-rise, or rate-of-rise with fixed temperature only), flow switches and manual pull stations into an interconnected alarm system, so tripping one of them sounds the alarms"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: us-list
+    label: Kidde alarms listed for the US (smoke and CO models)
+    value: "20SA10, 20SA10-V, 20SAR, 20SAR-W, 3050-VAS10-A, 3050-VASC10-A, 30CUA10, 30CUA10-V, 30CUAR, 30CUAR-V, 30CUAR-W, 900-CUAR, 900-CUAR-V, i12010S, i12010SCO, KN-COB-IC, KN-COPE-I, KN-COSM-I, KN-COSM-IB, KN-COSM-IBA, KN-SMFM-I, P4010ACLEDS, P4010ACLEDS-2, P4010ACLEDSCO, P4010ACLEDSCO-2, P4010ACS, P4010ACSAQ-WF, P4010ACSCO, P4010ACSCOAQ-WF, P4010ACSCO-W, P4010ACSCO-WF, P4010ACS-W, P4010ACS-WF, P4010LACS-W, RF-SM-ACDC, RGCUAR-RW, RGSAR-RW, SMACFEX, SMAC10YFEX, CUAFEX, CUAFEX-V, CUAC10YFEX, CUAC10YFEX-V, CUACFEX-VRF, SMACFEX-VRF, 20SAR-VRF, 30CUAR-VRF, SMAC9VFEX and MECOACFEX. The guide files them under a heading for models with remote smoke and CO, though several (20SAR, 20SA10, P4010ACS) are smoke-only; the product page lists them without that heading"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: older-list
+    label: Older smoke-only models listed
+    value: "HD135F, i12020, i12020A, i12040, i12040A, i12060, i12060A, i12080, i12080A, i4618A, i4618AC, P12040, PE120, Pi2000 and Pi2010. Strobe-only models SL177i and SLED177i are listed separately. The product page and guide give the same lists"
+    source_url: https://www.kidde.com/products/safety-accessories/smoke-alarm-relay-module
+    source_title: "Kidde — Smoke Alarm Relay Module SM120X (product page)"
+    checked: "2026-12-17"
+  - id: not-listed
+    label: Alarms not on the list
+    value: "Not stated by the maker. Current Kidde hardwired models such as the 20SAR9V, 50SA10-S and 50CUA10-S do not appear on either list, and neither the page nor the guide says whether they work with the SM120X. No First Alert, BRK or other brand appears"
+    source_url: https://www.kidde.com/products/safety-accessories/smoke-alarm-relay-module
+    source_title: "Kidde — Smoke Alarm Relay Module SM120X (product page)"
+    checked: "2026-12-17"
+  - id: power-cut
+    label: During a power cut
+    value: "It runs only on 120 V AC and will not work when the power is out, even if the alarms on the line have backup batteries. Kidde says its circuit must be on all the time, not behind a wall switch or a GFCI"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: inverters
+    label: Off-grid and generator power
+    value: "Kidde warns it cannot run on square-wave, modified square-wave or modified sine-wave inverters (used in some solar or wind setups), and that some engine-driven generators can also damage it"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: ratings
+    label: Ratings
+    value: "Guide: electrical rating 120 V AC, 60 Hz, 0.03 A; contacts 10 A at 120 V AC (non-inductive) or 5 A at 30 V DC. Kidde says not to use it for inductive loads whose inrush would exceed those ratings. The product page instead lists the power source as 0.08 A; neither source explains the difference"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: loop-count
+    label: How it counts on the loop
+    value: "Each SM120X counts as one interconnected alarm, so take one off the maximum for every module added; the guide sends you to each alarm's own user guide for that maximum. All alarms and modules must share one circuit"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: wiring-limits
+    label: Wiring limits Kidde states
+    value: "Listed #18 AWG wire or larger, no more than 1,000 ft between the first and last device, interconnect wire resistance no more than 10 ohms, mounted in a listed junction box, and all connections by a qualified electrician. We do not give wiring steps here"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: environment
+    label: Temperature and humidity
+    value: "Keep the module and alarms between 40°F and 100°F and under 95% relative humidity; the guide names garages and unfinished attics as places that can go outside that range"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: not-supervision
+    label: Not a monitored fire alarm
+    value: "Kidde says the SM120X should not be used to supervise an alarm for life-safety purposes; if an area needs supervision, use a smoke detector on a fire alarm panel. The wiring to the triggering devices is not supervised, and with several alarms on one module there is no way to tell which one tripped it"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: no-latch
+    label: How long it stays on
+    value: "Home alarms reset themselves, so the module is active only while an alarm is sounding. A test-button press or a brief alarm switches it for just that long"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: testing
+    label: Testing
+    value: "Each time you test the alarms, check that every device the module controls responds. After installing, set off each input (alarm, pull station, flow switch, heat detector) and confirm all alarms sound. For rate-of-rise heat detectors the guide describes warm air from about 1 ft away and warns to stop as soon as the alarms sound, because a tripped fixed-temperature element does not reset and the detector must be replaced"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: specs-page
+    label: Size and weight
+    value: "The product page lists 7 x 14 x 7 in and 3 lb and files it under adapters; it does not say whether that is the module or its box. The guide gives no size"
+    source_url: https://www.kidde.com/products/safety-accessories/smoke-alarm-relay-module
+    source_title: "Kidde — Smoke Alarm Relay Module SM120X (product page)"
+    checked: "2026-12-17"
+  - id: warranty
+    label: Warranty
+    value: "One-year limited warranty from the date of purchase. The product page and the guide agree"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: life
+    label: Replacement interval
+    value: "Not stated by the maker. Neither the page nor the guide gives a service life or replace-by date for the module, unlike the 10-year rule for the alarms themselves"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "None. The SM120X is still listed as a current product, and the page names no predecessor or successor"
+    source_url: https://www.kidde.com/products/safety-accessories/smoke-alarm-relay-module
+    source_title: "Kidde — Smoke Alarm Relay Module SM120X (product page)"
+    checked: "2026-12-17"
+  - id: when-swapping-alarms
+    label: When you replace the alarms on the line
+    value: "Check that each new alarm's model number is on the SM120X list before relying on the relay, and test the controlled lights or bells afterwards. For CO-triggered switching, Kidde points to the CO120X instead"
+    source_url: https://brand.kidde.com/asset/41511c28-402c-4f32-9578-cd07a9b7010b/UG_SM120X_En.pdf
+    source_title: "Kidde — SM120X Relay / Power Supply Module User Guide (PDF, P/N 1201-7208-07 EN)"
+    checked: "2026-12-17"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for SM120X and your alarm models; we did not read a CPSC notice naming the SM120X"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-17"
+related: [kidde-20sar, kidde-hd135f, kidde-30cua10, kidde-sled177i]
