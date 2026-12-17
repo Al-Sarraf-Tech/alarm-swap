@@ -112,8 +112,8 @@ replacement:
     checked: "2026-11-04"
   - id: recalls
     label: Recalls
-    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm"
-    source_url: https://www.cpsc.gov/Recalls
-    source_title: "CPSC — Recalls & Product Safety Warnings"
-    checked: "2026-11-04"
+    value: "Yes, for some units. CPSC recall 14-275 (Sept. 11, 2014) covers KN-COSM-IBA alarms made Oct. 22, 2013 through May 13, 2014, because they could fail to alarm for fire or CO after a power outage. CPSC says to contact Kidde for a free replacement and keep using the alarm until the replacement is installed. The model number and manufacture date are on a label on the back. Check CPSC's recall list for anything newer"
+    source_url: https://www.cpsc.gov/Recalls/2014/Kidde-Recalls-Smoke-and-Combination-SmokeCO-Alarms
+    source_title: "CPSC — Kidde Recalls Smoke and Combination Smoke/CO Alarms (recall 14-275, Sept. 11, 2014)"
+    checked: "2026-12-16"
 related: [kidde-30cuar, kidde-30cuar-v, kidde-i12010s, kidde-i12040, kidde-p4010acsco, kidde-kn-cob-ic]

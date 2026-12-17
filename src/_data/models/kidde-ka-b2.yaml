@@ -1,0 +1,120 @@
+slug: kidde-ka-b2
+brand: Kidde
+model: KA-B2
+aliases: []
+kind: Wiring adapter plug (old First Alert or BRK harness → listed Kidde alarm), discontinued
+title: "Kidde KA-B2 adapter: which old First Alert and BRK plugs it fits, and what to do now it is discontinued"
+description: "Kidde's KA-B2 joined pre-June 2003 First Alert and BRK wiring plugs to listed Kidde alarms. It is discontinued, names no current alarm, and Kidde names no successor."
+published: "2026-12-16"
+summary: >-
+  The KA-B2 is a small Kidde plug adapter for one job: putting a listed Kidde
+  alarm onto the ceiling plug left by a First Alert SA4121B or a BRK 4120,
+  4919, 5919 or 86RAC made before June 1, 2003. Kidde's page now marks it
+  discontinued and names no replacement. Its guide lists only older Kidde
+  alarms, and the current KA-B3 pages do not say they cover the same old
+  plugs, so check exact model numbers or wire in the new alarm's own harness.
+facts:
+  - id: status
+    label: Status
+    value: "Kidde's KA-B2 page shows a \"This product has been Discontinued\" banner"
+    source_url: https://www.kidde.com/products/safety-accessories/quick-convert-adapter-ka-b2
+    source_title: "Kidde — Quick Convert Adapter KA-B2 (product page)"
+    checked: "2026-12-16"
+  - id: what-it-does
+    label: What it does
+    value: "It lets a new Kidde alarm plug straight into the First Alert or BRK wiring plug already in the ceiling, so the power harness packed with the Kidde alarm goes unused. Kidde's page adds that it also lets the listed old models be interconnected with other Kidde products"
+    source_url: https://www.kidde.com/products/safety-accessories/quick-convert-adapter-ka-b2
+    source_title: "Kidde — Quick Convert Adapter KA-B2 (product page)"
+    checked: "2026-12-16"
+  - id: old-side
+    label: Old alarms it is for
+    value: "Only First Alert SA4121B and BRK 4120, 4919, 5919 and 86RAC with a plug-in connector, made before June 1, 2003. The product page and the user guide give the same five models and the same date"
+    source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+    source_title: "Kidde — KA-B2 / KA-F2 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+  - id: orange-wire
+    label: How to tell the plug is right
+    value: "The guide shows a photo of the matching harness and says the plug must have an orange interconnect wire. If the harness in your ceiling does not match that photo, Kidde says the KA-B2 is the wrong adapter. The product page does not mention the orange wire"
+    source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+    source_title: "Kidde — KA-B2 / KA-F2 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+  - id: date-code
+    label: Where to find the June 2003 date
+    value: "Not stated by the maker. Neither the KA-B2 page nor its guide says where the manufacture date is printed on the old First Alert or BRK alarm"
+    source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+    source_title: "Kidde — KA-B2 / KA-F2 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+  - id: new-side
+    label: Kidde alarms it was tested with
+    value: "1235, 1275, 1276, 1285, i12020, i12020A, i12040, i12040A, i12060, i12060A, i12080, i12080A, i4618, i4618A, i4618AC, KN-SMFM-I, RF-SM-ACDC, PE120, P12040, Pi2000, Pi2010, KN-COSM-I, KN-COSM-IB, KN-COSM-IBA, KN-COPE-I, KN-COPE-IC, i12010S, i12010SCO, P4010ACSCO, P4010ACSCO-W, P4010LACS-W, P4010ACS and P4010ACS-W"
+    source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+    source_title: "Kidde — KA-B2 / KA-F2 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+  - id: no-current-model
+    label: Current Kidde alarms on the list?
+    value: "None that we could match. Current models such as the 20SAR, 20SA10 and 30CUA10 are not on the KA-B2 list, and the guide (its file data says 2018) does not say whether newer Kidde alarms work with it. Kidde's current hardwired interconnect guide does not mention the KA-B2 or any First Alert or BRK model"
+    source_url: https://brand.kidde.com/m/391fc30795fc1583/original/CompatGuide_Zinnia_Hardwired.pdf
+    source_title: "Kidde — Hardwired Interconnectivity Guide (PDF)"
+    checked: "2026-12-16"
+  - id: longer-than-ka-f2
+    label: Longer list than its sister adapter
+    value: "The same PDF also carries the KA-F2 (for old Firex plugs). The KA-B2 list adds six models the KA-F2 list leaves out: i12040A, i12080A, RF-SM-ACDC, P12040, Pi2010 and KN-COPE-IC. The guide does not explain the difference"
+    source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+    source_title: "Kidde — KA-B2 / KA-F2 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+  - id: install
+    label: How it goes on
+    value: "Take down the old First Alert or BRK mounting plate and put up the plate that comes with the Kidde alarm. Plug the KA-B2 into the old harness, pinch the tabs on its sides to push it into the socket on the Kidde alarm, then fix the alarm to its plate. The guide does not tell you to switch the power off, though Kidde's interconnect page says to turn off power at the panel before taking down an installed alarm"
+    source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+    source_title: "Kidde — KA-B2 / KA-F2 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+  - id: interconnect-page
+    label: What Kidde's interconnect page says
+    value: "Kidde's interconnect article lists SA4121B, 4120, 4919, 5919 and 86 RAC under First Alert and BRK models tested for interconnect with or without a Kidde wiring adapter, and says a model not listed is not compatible. The same heading also lists 1235, 1275, 1276, 1285, PE120, PI2000, i12020, i12040, i12060 and i12080, which other Kidde pages treat as Kidde or Firex numbers; the article does not explain why"
+    source_url: https://www.kidde.com/support/smoke-alarms/kidde-interconnectivity
+    source_title: "Kidde — What Other Products Will Kidde Alarms Interconnect With?"
+    checked: "2026-12-16"
+  - id: interconnect-limit
+    label: How many on one loop
+    value: "No more than 12 smoke alarms on the interconnect, which the guide calls the NFPA limit. The KA-B2 product page lists no specifications"
+    source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+    source_title: "Kidde — KA-B2 / KA-F2 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+  - id: after
+    label: After fitting it
+    value: "Make sure the new alarm's AC power light is on, then press test on each alarm and confirm every interconnected alarm sounds"
+    source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+    source_title: "Kidde — KA-B2 / KA-F2 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+  - id: warranty
+    label: Warranty
+    value: "Five-year limited warranty from the date of purchase, per the user guide. The product page does not state a warranty term"
+    source_url: https://brand.kidde.com/m/6512464e66448ee5/original/UG_KL_KA-F_KA-B2.pdf
+    source_title: "Kidde — KA-B2 / KA-F2 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+replacement:
+  - id: named-replacement
+    label: Replacement named by Kidde
+    value: "The KA-B2 page did not name a replacement adapter when we checked"
+    source_url: https://www.kidde.com/products/safety-accessories/quick-convert-adapter-ka-b2
+    source_title: "Kidde — Quick Convert Adapter KA-B2 (product page)"
+    checked: "2026-12-16"
+  - id: ka-b3
+    label: Is the KA-B3 the same thing?
+    value: "Kidde sells the KA-B3 for select First Alert and BRK harnesses going to new Kidde alarms, with a 10-year limited warranty. But its page, guide and data sheet name no First Alert or BRK model numbers and no June 2003 cutoff, and none of them says it replaces the KA-B2. Its page says to confirm the exact old and new model numbers before buying"
+    source_url: https://www.kidde.com/products/safety-accessories/quick-connect-adapter-for-select-first-alert-brk-hardwired-smoke-smoke-carbon-monoxide-alarms
+    source_title: "Kidde — Quick Connect Adapter KA-B3 (product page)"
+    checked: "2026-12-16"
+  - id: rewire-route
+    label: If no adapter fits
+    value: "The KA-B3 guide says that when the harness in the ceiling does not match the adapter, the harness shipped with the new Kidde alarm has to be wired in its place, with AC power off first"
+    source_url: https://brand.kidde.com/asset/66d9b85d-47b0-4ac5-bc19-ea325d79668e/UG_KA-B3.pdf
+    source_title: "Kidde — KA-B3 Wiring Adapter User Guide (PDF)"
+    checked: "2026-12-16"
+  - id: recalls
+    label: Recalls
+    value: "Search CPSC's recall list for your exact alarm models before reusing an old alarm or adapter"
+    source_url: https://www.cpsc.gov/Recalls
+    source_title: "CPSC — Recalls & Product Safety Warnings"
+    checked: "2026-12-16"
+related: [kidde-ka-f2, kidde-20-9003, kidde-pi2010, first-alert-adk-12]

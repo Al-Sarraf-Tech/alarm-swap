@@ -185,8 +185,8 @@ replacement:
     checked: "2026-11-29"
   - id: recalls
     label: Recalls
-    value: "Search CPSC's recall list for your exact model before reusing or reselling an alarm. CPSC's site did not load for us on this check, so this page states no recall either way"
-    source_url: https://www.cpsc.gov/Recalls
-    source_title: "CPSC — Recalls & Product Safety Warnings"
-    checked: "2026-11-29"
-related: [kidde-p12040, kidde-20sar, kidde-20-9003, kidde-i12040]
+    value: "Yes, for some units. CPSC recall 18-128 (March 21, 2018) covers Pi2010 alarms with date codes from Sept. 10, 2016 through Oct. 13, 2017: a yellow cap left on at the factory can cover one of the two smoke sensors. CPSC says to take the alarm down and look through the side opening for a yellow cap without opening the case; if one is there, contact Kidde for a free replacement and keep the old alarm up until the new one is in. With no yellow cap, put it back. The model number and date code are on the back. Check CPSC's recall list for anything newer"
+    source_url: https://www.cpsc.gov/Recalls/2018/Kidde-Recalls-Dual-Sensor-Smoke-Alarms-Due-to-Risk-of-Failure-to-Alert-Consumers-to-a-Fire
+    source_title: "CPSC — Kidde Recalls Dual Sensor Smoke Alarms (recall 18-128, March 21, 2018)"
+    checked: "2026-12-16"
+related: [kidde-p12040, kidde-20sar, kidde-20-9003, kidde-i12040, kidde-ka-b2]
